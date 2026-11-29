@@ -1244,9 +1244,9 @@ A partir de esta primera entrevista, se puede observar que el padre de familia b
 
 ### 2.3. Needfinding
 #### 2.3.1. User Personas
-En esta sección se presentan los arquetipos de usuario diseñados para representar los segmentos objetivo de **KidTrack**: el conductor de transporte escolar independiente y el padre de familia/apoderado.
+En esta sección se presentan los arquetipos de usuario diseñados para representar los segmentos objetivo de **KidTrack** (padres de familia/apoderados y transportistas/conductores), enmarcados dentro de los roles operativos del sistema (**Administrador**, **Conductor** y **Apoderado**).
 
-La elaboración de estas fichas es el resultado de una síntesis detallada entre el análisis de la competencia y el proceso de Needfinding. Se han identificado características críticas como la alta dependencia de herramientas informales (como grupos de WhatsApp y llamadas telefónicas durante la conducción), la ansiedad generada en los padres por la incertidumbre del tráfico en Lima y la necesidad operativa de profesionalizar y digitalizar un sector mayoritariamente no estructurado.
+La elaboración de estas fichas es el resultado de una síntesis detallada entre el análisis de la competencia y el proceso de *Needfinding*. Se han identificado características críticas como la alta dependencia de herramientas informales (como grupos de WhatsApp y llamadas telefónicas durante la conducción), la ansiedad generada en los apoderados por la incertidumbre del tráfico en Lima y la necesidad operativa de profesionalizar y digitalizar un sector mayoritariamente no estructurado.
 
 #### Persona 1: Drivers
 
@@ -1259,11 +1259,11 @@ La elaboración de estas fichas es el resultado de una síntesis detallada entre
 ![Padre - Fernando Nery](assets/images/Chapter2/Fernando%20Nery%20Segmento.png)
 
 #### 2.3.2. User Task Matrix
-En esta sección se presenta la matriz de tareas de usuario, la cual consolida las actividades fundamentales que tanto el conductor (Arturo Núñez) como el padre de familia (Fernando Nery) ejecutan para asegurar un traslado escolar exitoso.
+En esta sección se presenta la matriz de tareas de usuario, la cual consolida las actividades fundamentales que tanto el conductor (**Arturo Núñez**) como el padre de familia/apoderado (**Fernando Nery**) ejecutan para asegurar un traslado escolar exitoso, junto con las tareas de gestión administrativa que en la plataforma corresponden al rol de **Administrador**.
 
-Es importante destacar que estas tareas representan necesidades y procesos intrínsecos del servicio que existen independientemente de la presencia de una solución de software; el objetivo de **KidTrack** es optimizar y digitalizar estas interacciones para reducir la carga operativa, las distracciones al volante y la incertidumbre.
+Es importante destacar que estas tareas representan necesidades y procesos intrínsecos del servicio que existen independientemente de la presencia de una solución de software; el objetivo de **KidTrack** es optimizar y digitalizar estas interacciones para reducir la carga operativa, las distracciones al volante y la incertidumbre dentro del alcance base del MVP.
 
-| Tarea (*User Task*) | Conductor - Frecuencia | Conductor - Importancia | Padre - Frecuencia | Padre - Importancia |
+| Tarea (*User Task*) | Conductor - Frecuencia | Conductor - Importancia | Padre / Apoderado - Frecuencia | Padre / Apoderado - Importancia |
 | :--- | :---: | :---: | :---: | :---: |
 | Verificar lista de asistencia de alumnos | Alta | Alta | N/A | N/A |
 | Identificar alumnos en el punto de recojo | Alta | Alta | N/A | N/A |
@@ -1286,9 +1286,9 @@ Es importante destacar que estas tareas representan necesidades y procesos intr�
 Tras el análisis de la matriz, se desprenden las siguientes conclusiones clave sobre el comportamiento y necesidades de los segmentos:
 
 * **Coincidencias en Tareas Críticas:** Existe una convergencia total en las tareas de *"Confirmar abordaje"*, *"Confirmar llegada"* y *"Registrar entrega"*. Para ambos segmentos, estas acciones representan la columna vertebral de la confianza en el servicio, manteniendo una importancia **Crítica** debido a que involucran directamente la seguridad e integridad del menor.
-* **Diferencias de Rol:** La carga operativa de planificación y ejecución (verificación de listas y organización de rutas) recae exclusivamente en el conductor. Por el contrario, el padre de familia se enfoca en tareas de supervisión pasiva como *"Monitorear el progreso"*, la cual mantiene una frecuencia alta debido a la ansiedad constante que genera la congestión vehicular en la ciudad.
-* **Gestión de Incidencias:** Se observa que tareas como *"Reportar incidencias"* tienen una frecuencia baja, pero su importancia es **Crítica**. Esto valida la necesidad de que **KidTrack** ofrezca canales de notificación prioritarios e instantáneos que garanticen que, ante un imprevisto, la información fluya sin errores ni demoras.
-* **Fricción en la Comunicación:** La tarea de *"Notificar retrasos"* es de frecuencia media para el conductor pero de importancia crítica para el padre, lo que resalta el mayor punto de fricción actual: la necesidad de información automatizada en tiempo real para reducir el estrés parental sin distraer al conductor mientras maneja.
+* **Diferencias de Rol:** La carga operativa de planificación y ejecución (verificación de listas y organización de rutas) recae en el conductor y en la gestión administrativa del servicio (**Administrador**). Por el contrario, el padre de familia o **Apoderado** se enfoca en tareas de seguimiento como *"Monitorear el progreso"* y *"Consultar el estado actual del servicio"*, las cuales tienen alta frecuencia debido a la congestión vehicular en la ciudad.
+* **Gestión de Incidencias:** Se observa que tareas como *"Reportar incidencias"* tienen una frecuencia baja, pero su importancia es **Crítica**. Esto valida la necesidad de que **KidTrack** ofrezca canales de notificación prioritarios y claros que garanticen que, ante un imprevisto, la información fluya sin errores ni demoras.
+* **Fricción en la Comunicación:** La tarea de *"Notificar retrasos"* es de frecuencia media para el conductor pero de importancia crítica para el apoderado, lo que resalta el mayor punto de fricción actual: la necesidad de avisos estructurados y registro oportuno en el alcance base (MVP) para reducir el estrés del apoderado sin distraer al conductor mientras maneja, reservando el rastreo GPS continuo en tiempo real para planes superiores.
 
 #### 2.3.3. User Journey Mapping
 
