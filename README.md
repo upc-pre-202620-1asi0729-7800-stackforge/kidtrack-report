@@ -773,45 +773,51 @@ En esta sección se han definido preguntas para nuestros segmentos objetivo (tra
 
  ![foto](./assets/images/Chapter2/Entrevista1.png) 
 
-### Resumen Descriptivo de la Entrevista
+#### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
+##### Características Objetivas y Entorno
 
 Eduardo Martinez tiene 28 años y vive en Surco. Es un conductor joven que se desenvuelve en un entorno urbano y que, por su edad, está bastante familiarizado con el uso de herramientas digitales. Aunque todavía no tiene hijos ni una familia propia, muestra una actitud responsable frente al servicio y procura que cada traslado se realice de forma segura y sin inconvenientes.
 
-#### Herramientas, Tecnología y Canales de Interacción
+##### Herramientas, Tecnología y Canales de Interacción
 
 Actualmente utiliza herramientas informales para operar:
 
-- WhatsApp como canal de comunicación con los padres de familia
-- Google Maps para navegación y rutas alternas
-- Smartphone como dispositivo principal de trabajo
+* WhatsApp como canal de comunicación con los padres de familia.
+* Google Maps para navegación y rutas alternas.
+* Smartphone como dispositivo principal de trabajo.
 
-El uso del teléfono móvil es la herramienta principal por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
+El uso del teléfono móvil es la herramienta principal, por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
 
-#### Características Subjetivas y Personalidad
+##### Características Subjetivas y Personalidad
 
-Eduardo presenta un perfil joven, práctico y responsable. Se muestra cómodo utilizando tecnología y está abierto a utilizar herramientas que puedan facilitar su trabajo.
-También demuestra preocupación por hacer bien su trabajo y porque los traslados se realicen de manera segura. 
+Eduardo presenta un perfil joven, práctico y responsable. Se muestra cómodo utilizando tecnología y está abierto a utilizar herramientas que puedan facilitar su trabajo. También demuestra preocupación por hacer bien su trabajo y porque los traslados se realicen de manera segura.
 
-#### Pain Points Detectados
+##### Pain Points Detectados
 
-- Dificultad para comunicarse con clientes que tienen poco tiempo disponible.
-- Espera de respuestas para poder confirmar o coordinar determinados detalles.
-- Exceso de mensajes o llamadas durante el servicio.
-- Posibles distracciones al tener que revisar constantemente el celular.
-- Confusiones cuando la información no está organizada o llega de manera separada.
-- Presión por asegurarse de que todo salga correctamente durante el recorrido.
-- Necesidad de mantener la seguridad sin descuidar la comunicación con los clientes.
+* Dificultad para comunicarse con clientes que tienen poco tiempo disponible.
+* Espera de respuestas para poder confirmar o coordinar determinados detalles.
+* Exceso de mensajes o llamadas durante el servicio.
+* Posibles distracciones al tener que revisar constantemente el celular.
+* Confusiones cuando la información no está organizada o llega de manera separada.
+* Presión por asegurarse de que todo salga correctamente durante el recorrido.
+* Necesidad de mantener la seguridad sin descuidar la comunicación con los clientes.
 
-#### Oportunidades Identificadas
+##### Oportunidades Identificadas
 
-- Implementar una comunicación más rápida y organizada entre conductores y clientes.
-- Automatizar confirmaciones y avisos para reducir mensajes innecesarios.
-- Permitir que los clientes confirmen información sin necesidad de comunicarse constantemente con el conductor.
-- Gestionar horarios, rutas, datos y avisos importantes en una sola plataforma.
-- Crear alertas simples que permitan al conductor conocer información importante sin distraerse.
-- Reducir la dependencia de mensajes y llamadas para realizar coordinaciones básicas.
+* Implementar una comunicación más rápida y organizada entre conductores y clientes.
+* Automatizar confirmaciones y avisos para reducir mensajes innecesarios.
+* Permitir que los clientes confirmen información sin necesidad de comunicarse constantemente con el conductor.
+* Gestionar horarios, rutas, datos y avisos importantes en una sola plataforma.
+* Crear alertas simples que permitan al conductor conocer información importante sin distraerse.
+* Reducir la dependencia de mensajes y llamadas para realizar coordinaciones básicas.
+
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** La coordinación por mensajería dispersa genera interrupciones y distracciones al conductor durante la ruta.
+* **Prioridad:** Reducir llamadas y mensajes manuales mediante estados de recorrido y confirmaciones estructuradas en el alcance base (MVP).
+* **Decisión:** Priorizar vistas de operación rápida y registro de abordaje/paradas sin exigir interacción constante por chat durante el traslado.
+
 ---
 
 #### Entrevista 2: 
@@ -833,40 +839,48 @@ También demuestra preocupación por hacer bien su trabajo y porque los traslado
 
 #### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
-Jairo Douglas tiene 28 años de edad, trabaja como conductor privado para un colegio y por sus tardes libres se dedica al taxeo. Actualmente solo vive con su pareja y sin hijos. Por el momento se guia bastante por las rutas debido a sus años de experiencia pero si ubica que necesita una herramienta externa para manejar bien sus horarios, disponibilidad y ser más organizado
+##### Características Objetivas y Entorno
 
-#### Herramientas, Tecnología y Canales de Interacción
+Jairo Douglas tiene 28 años de edad, trabaja como conductor privado para un colegio y por sus tardes libres se dedica al servicio de taxi. Actualmente vive con su pareja y no tiene hijos. Por el momento se guía bastante por las rutas debido a su experiencia, pero reconoce que necesita una herramienta externa para manejar mejor sus horarios, disponibilidad y organización.
 
-- WhatsApp como canal de comunicación con los padres
-- Smartphone como dispositivo principal de trabajo para anotar la lista de alumnos
--Lista de alumnos basado a mano
--Uso de Google Maps 
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Características Subjetivas y Personalidad
+* WhatsApp como canal de comunicación con los padres.
+* Smartphone como dispositivo principal de trabajo para consultar y anotar la lista de alumnos.
+* Lista de alumnos anotada a mano.
+* Uso de Google Maps para desplazamientos.
 
-- No requiere mucho de mapas pero si saber la situación de las rutas(tráfico,etc)
-- Prefiere una herramienta externa rápida
-- Es muy aficionado a la tecnología junto con su pareja
-- Tiene días atareados ya que se dedica completamente al servicio de su vhículo
+##### Características Subjetivas y Personalidad
 
-#### Pain Points Detectados
+* Se enfoca más en la situación de las rutas (tráfico, incidencias) que en mapas complejos.
+* Prefiere una herramienta externa rápida y práctica.
+* Tiene afinidad por el uso de tecnología junto con su pareja.
+* Mantiene jornadas cargadas debido a la operación diaria de su vehículo.
 
-- No cuenta con una manera rápida de contactar a los padres sin detener el vehículo
-- Estar al tanto de la lista de alumnos
-- Falta de información sobre el estado de las rutas
-- Pérdida de tiempo de que le cancelen la ruta o el servicio por demora
+##### Pain Points Detectados
 
-#### Oportunidades Identificadas
+* Falta de un medio rápido para contactar a los padres sin detener el vehículo.
+* Gestión manual del control de la lista de alumnos.
+* Falta de información oportuna sobre el estado de las rutas e incidencias.
+* Pérdida de tiempo cuando se cancelan o alteran rutas por demoras.
 
-- Ve un potencial válido en la propuesta mostrada
-- Quiere poder ver con facilidad los accidentes o incidentes en las rutas
-- Quiere listar a los alumnos de manera rápida y eficaz
-- Le emociona una solución tecnológica 
+##### Oportunidades Identificadas
 
-#### Validación del Arquetipo
+* Valora el potencial de la propuesta presentada.
+* Busca registrar y visualizar con facilidad incidentes o novedades en las rutas.
+* Requiere listar y gestionar a los alumnos de forma rápida y ordenada.
+* Muestra apertura hacia una solución digital que ordene su operación.
 
-Se puede validar que el entrevistado cumple perfectamente con el arquetipo conductor y sirve perfectamente para moldear las user personas que Kidtrack necesita.
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** Las listas manuales y la falta de registro rápido de incidencias dificultan el control diario del conductor.
+* **Prioridad:** Contar con *checklist* digital de abordaje, gestión estructurada de alumnos/rutas y reporte simple de incidencias en el MVP.
+* **Decisión:** Diseñar flujos de registro ágiles que reduzcan el papel y el tiempo de coordinación antes y durante cada viaje.
+
+##### Validación del Arquetipo
+
+El entrevistado cumple con el perfil del segmento de **Conductor** y aporta insumos útiles para definir los flujos operativos de KidTrack.
+
 #### Entrevista 3: 
 
 | Campo                          | Detalle                                                                                                                                                                                         |
@@ -888,70 +902,59 @@ Se puede validar que el entrevistado cumple perfectamente con el arquetipo condu
 
 #### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
+##### Características Objetivas y Entorno
 
 Carla Peláez es una madre de familia de 38 años residente en el distrito de Santiago de Surco. Vive con su esposo y sus cuatro hijos, de los cuales dos utilizan actualmente servicio de transporte escolar. Representa a familias urbanas con alta responsabilidad logística diaria, donde el traslado escolar cumple un rol clave para compatibilizar horarios familiares, laborales y educativos.
 
-El transporte escolar forma parte importante de su rutina diaria, ya que permite asegurar la asistencia puntual de sus hijos al centro educativo.
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Herramientas, Tecnología y Canales de Interacción
+Actualmente utiliza herramientas informales para coordinar el traslado:
 
-Actualmente utiliza herramientas informales para operar:
+* WhatsApp como canal de comunicación con los conductores.
+* Smartphone como dispositivo principal de consulta y comunicación.
 
-- WhatsApp como canal de comunicación con los conductores
-- Smartphone como dispositivo principal de trabajo
+El uso del teléfono móvil evidencia familiaridad con aplicaciones digitales cotidianas.
 
-El uso del teléfono móvil es la herramienta principal por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
-
-#### Características Subjetivas y Personalidad
+##### Características Subjetivas y Personalidad
 
 A partir de sus respuestas, se identifica un perfil:
 
-- Protector y orientado al bienestar familiar
-- Preventivo frente a riesgos externos
-- Receptivo a herramientas digitales útiles
-- Sensible a la falta de información
-- Altamente motivado por la seguridad de sus hijos
+* Protector y orientado al bienestar familiar.
+* Preventivo frente a riesgos externos.
+* Receptivo a herramientas digitales útiles.
+* Sensible a la falta de información oportuna.
+* Motivado por la seguridad de sus hijos.
 
-#### Pain Points Detectados
+##### Pain Points Detectados
 
 Durante la entrevista se identificaron preocupaciones relevantes:
 
-- Angustia cuando la movilidad se retrasa
-- Ansiedad cuando no llega la confirmación del colegio
-- Falta de visibilidad en tiempo real durante el trayecto
-- Dependencia de terceros para validar información
-- Percepción de inseguridad en el contexto actual de transporte urbano
-- Menor confianza cuando la movilidad no pertenece directamente al colegio
+* Angustia cuando la movilidad se retrasa.
+* Ansiedad cuando no llega confirmación del traslado o llegada al colegio.
+* Falta de visibilidad estructurada durante el trayecto.
+* Dependencia de mensajes o terceros para validar información.
+* Percepción de inseguridad en el transporte urbano.
+* Mayor cautela cuando el servicio no pertenece directamente al colegio.
 
-Estos puntos reflejan una necesidad clara de trazabilidad, confianza y comunicación inmediata.
+##### Oportunidades Identificadas
 
-#### Oportunidades Identificadas
+Carla mostró aceptación hacia una plataforma digital que le permita:
 
-Carla mostró alta aceptación hacia una plataforma digital que le permita:
+* Consultar el estado del trayecto y paradas del vehículo (con rastreo GPS en tiempo real reservado para planes superiores).
+* Conocer si ocurrió algún inconveniente o incidencia durante el recorrido.
+* Contar con confirmación de abordaje y llegada.
+* Reducir la incertidumbre diaria y fortalecer la confianza en el servicio.
 
-- Ver la ruta del vehículo en tiempo real
-- Conocer si ocurrió algún inconveniente durante el trayecto
-- Recibir confirmación automática de llegada
-- Saber la ubicación permanente de sus hijos
-- Reducir ansiedad e incertidumbre diaria
-- Incrementar confianza en el servicio contratado
+##### Hallazgos, Prioridades y Decisiones
 
-Para Carla, el atributo más importante para sentirse tranquila es:
+* **Hallazgo clave:** La ausencia de confirmaciones de abordaje y estado del viaje genera ansiedad en apoderados con múltiples obligaciones diarias.
+* **Prioridad:** Proveer una vista clara del estado del trayecto, paradas, registro de abordaje e incidencias en el alcance base (MVP), dejando el GPS continuo para planes superiores.
+* **Decisión:** Priorizar la visibilidad del estado del recorrido y la trazabilidad por etapa antes de depender de monitoreo continuo avanzado.
 
-“Saber en dónde está en todo momento”.
+##### Validación del Arquetipo
 
-#### Validación del Arquetipo
+Los datos recolectados respaldan los supuestos del segmento **Padre de Familia / Apoderado** en KidTrack, confirmando el énfasis en seguridad, trazabilidad y reducción de incertidumbre.
 
-Los datos recolectados en esta entrevista validan los supuestos definidos para el segmento Padre de Familia dentro del proyecto KidTrack. Se confirma que este segmento prioriza:
-
-- Seguridad del estudiante
-- Monitoreo en tiempo real
-- Alertas automáticas
-- Comunicación confiable
-- Reducción de ansiedad durante el traslado escolar
-
-Asimismo, respalda los objetivos del Impact Mapping relacionados con generar tranquilidad, confianza y visibilidad operacional para las familias usuarias.
 ---
 
 #### Entrevista 4: 
@@ -971,67 +974,56 @@ Asimismo, respalda los objetivos del Impact Mapping relacionados con generar tra
 
  ![foto](./assets/images/Chapter2/Entrevista4.png) 
 
-### Resumen Descriptivo de la Entrevista
+#### Resumen Descriptivo de la Entrevista
 
-El entrevistado es **Edgar Alfonso Su**, de 56 años, residente en el distrito de Santiago de Surco. Tiene un hijo de 10 años que asiste al colegio y utiliza el servicio de movilidad escolar privada de lunes a viernes. Por las mañanas, Edgar prepara al menor con su lonchera y baja a la recepción de su edificio para entregarlo a la van. Su mayor dolor es la incertidumbre durante el trayecto: no sabe dónde está la unidad en tiempo real, teme por accidentes viales o demoras y debe asumir que todo salió bien si no recibe llamadas de emergencia en un lapso de 30 a 40 minutos. Considera indispensable y lógico contar con una herramienta similar a las apps de taxi (Uber, Yango) para monitorear el recorrido y tener la confirmación de llegada a salvo.
+El entrevistado es **Edgar Alfonso Su**, de 56 años, residente en Santiago de Surco. Tiene un hijo de 10 años que asiste al colegio y utiliza movilidad escolar privada de lunes a viernes. Por las mañanas acompaña al menor hasta la recepción del edificio para su recojo y coordina la recepción por la tarde. Su principal fricción es la incertidumbre durante el recorrido ante posibles retrasos o incidentes sin aviso oportuno, por lo que valora contar con trazabilidad del viaje, confirmaciones de llegada y visibilidad de la información del servicio.
 
----
+##### Características Objetivas y Entorno
 
-### Características Objetivas y Entorno
+* **Nombre completo:** Edgar Alfonso Su Llaque.
+* **Edad:** 56 años.
+* **Lugar donde vive:** Santiago de Surco, Lima (departamento en edificio).
+* **Situación familiar:** Un hijo menor de 10 años y una mascota.
+* **Contexto de la actividad:** Rutina diaria de lunes a viernes en los horarios de ingreso y salida escolar.
+* **Recursos y condiciones del servicio:** Contrata movilidad escolar recomendada tras verificar condiciones del vehículo y tarifa mensual.
 
-* **Nombre completo:** Edgar Alfonso Su
-* **Edad:** 56 años
-* **Lugar donde vive:** Santiago de Surco, Lima (vive en departamento en edificio)
-* **Situación familiar:** Divorciado, un hijo menor de 10 años y una mascota
-* **Contexto de la actividad:** Rutina diaria de lunes a viernes; prepara la lonchera en la mañana, baja a recepción a esperar el transporte y coordina la recepción por la tarde
-* **Recursos y condiciones del servicio:** Contrató a una transportista recomendada durante la matrícula del colegio tras verificar personalmente la unidad, la capacidad de pasajeros y la tarifa mensual
+##### Herramientas, Tecnología y Canales de Interacción
 
----
+* **Dispositivos:** Celular inteligente (smartphone).
+* **Aplicaciones y plataformas:** Aplicaciones de movilidad, banca móvil y pagos digitales.
+* **Canales de comunicación:** Llamadas telefónicas y WhatsApp con el conductor; comunicados del colegio.
+* **Uso digital:** Familiarizado con aplicaciones móviles para gestiones cotidianas.
 
-### Herramientas, Tecnología y Canales de Interacción
+##### Características Subjetivas y Personalidad
 
-* **Dispositivos:** Celular inteligente (smartphone), utilizado continuamente durante el día
-* **Aplicaciones y plataformas:** Uber, Yango, aplicaciones bancarias y de pagos móviles
-* **Canales de comunicación:** Llamadas telefónicas y WhatsApp/mensajería directa con la conductora; avisos del colegio ante faltas
-* **Uso digital:** Acostumbrado a resolver trámites cotidianos, pagos y transporte mediante aplicaciones móviles sin necesidad de efectivo
+* **Prioridades:** Puntualidad y seguridad del menor.
+* **Preocupaciones:** Posibles retrasos sin aviso previo o eventualidades durante el trayecto.
+* **Sensación de control:** Percibe pérdida de visibilidad directa una vez que el estudiante sube al vehículo.
+* **Toma de decisiones:** Valora referencias formales, revisión previa del servicio y comunicación clara.
 
----
+##### Pain Points Detectados
 
-### Características Subjetivas y Personalidad
+* Falta de visibilidad estructurada sobre el avance del trayecto y las paradas.
+* Incertidumbre cuando hay demoras por tráfico o cambios sin notificación previa.
+* Avisos tardíos o reactivos sobre alteraciones en el recorrido.
+* Preocupación por el cumplimiento y respaldo del servicio de transporte.
 
-* **Prioridades:** Puntualidad estricta y seguridad física del menor
-* **Preocupaciones:** Posibilidad de siniestros viales y demoras que no le sean notificadas a tiempo
-* **Sensación de control:** Manifiesta desasosiego al admitir que una vez que el niño sube a la movilidad, la situación «escapa de sus manos»
-* **Hábito ante la falta de noticias:** Adopta la regla pasiva de que «la ausencia de llamadas en 30-40 minutos equivale a que llegó bien»
-* **Toma de decisiones:** Evalúa recomendaciones escolares formales, revisión visual de la unidad y estado legal de la misma antes de elegir el servicio
+##### Oportunidades Identificadas
 
----
+* **Visibilidad de trayecto y paradas:** Consulta clara del estado del recorrido y paradas programadas (con rastreo GPS en tiempo real en planes superiores).
+* **Confirmaciones de estado:** Registro de abordaje y llegada para reducir la espera a ciegas.
+* **Registro de incidencias y avisos:** Canal ordenado para reportar retrasos o novedades del viaje.
+* **Información centralizada:** Acceso ordenado a los datos de la ruta y del servicio.
 
-### Pain Points Detectados
+##### Hallazgos, Prioridades y Decisiones
 
-* **Falta de visibilidad del trayecto:** No tiene ningún medio para saber la ubicación geográfica del vehículo en tiempo real.
-* **Incertidumbre y zozobra:** No saber si un retraso se debe al tráfico habitual o a un incidente grave genera angustia.
-* **Avisos reactivos:** El transportista comunica cambios de ruta o retrasos con poca anticipación o recién al llegar al punto de recojo.
-* **Temor por el estado de las unidades:** Desconfianza hacia movilidades escolares antiguas que circulan sin revisiones técnicas óptimas ni SOAT vigente.
+* **Hallazgo clave:** La espera sin confirmación de eventos clave del viaje genera preocupación ante demoras o cambios de ruta.
+* **Prioridad:** Incluir en el MVP la visualización de paradas, el *checklist* de abordaje y el registro de incidencias, manteniendo el rastreo GPS continuo para planes superiores.
+* **Decisión:** Reforzar la claridad de los estados del viaje y la trazabilidad del abordaje en la vista de consulta.
 
----
+##### Validación del Arquetipo
 
-### Oportunidades Identificadas
-
-* **Trazabilidad GPS en vivo:** Mapa interactivo con la ruta en tiempo real del vehículo, replicando el modelo de Uber/Yango.
-* **Notificaciones de estado automáticas:** Alertas push al momento de salida, recojo en casa y entrega efectiva en la puerta del colegio.
-* **Transparencia y ficha técnica:** Visualización directa dentro del perfil del chofer de SOAT, revisiones técnicas y capacidad autorizada de la van.
-* **Alertas preventivas de demora:** Avisos automáticos si la unidad presenta más de 10 o 15 minutos de retraso por congestión vehicular.
-
----
-
-### Validación del Arquetipo
-
-El entrevistado valida de forma directa el arquetipo de **Padre de Familia Usuario de Movilidad Escolar**:
-* Depende operativamente del transporte escolar diario por comodidad y tiempos.
-* Posee familiaridad y destreza con smartphones y apps de geolocalización.
-* Sufre la falta de información como una fuente continua de estrés matutino y vespertino.
-* Demuestra alta disposición e interés hacia la adopción de una solución digital que brinde monitoreo y confirmaciones automáticas de llegada.
+El entrevistado valida el perfil de **Padre de Familia / Apoderado**, mostrando disposición a adoptar una plataforma que brinde mayor claridad y respaldo en el traslado escolar.
 
 ---
 
@@ -1053,43 +1045,52 @@ El entrevistado valida de forma directa el arquetipo de **Padre de Familia Usuar
  ![foto](./assets/images/Chapter2/Entrevista5.png) 
 
 #### Resumen Descriptivo de la Entrevista
-Entrevista de validación de usuario realizada por Nickolas Ramírez a Máximo Quevedo, padre de familia residente en Lima, orientada a identificar necesidades, puntos de fricción y disposición de adopción de una plataforma móvil para el monitoreo y gestión de movilidad escolar privada.
 
-#### Características Objetivas y Entorno
+Entrevista de validación realizada por Nickolas Ramírez a Máximo Quevedo, padre de familia residente en Lima, orientada a identificar necesidades, puntos de fricción y disposición de adopción de KidTrack para el monitoreo y gestión de movilidad escolar privada.
+
+##### Características Objetivas y Entorno
+
 * **Hijo a cargo:** Padre de un niño de 7 años en edad escolar.
-* **Ubicación y desplazamientos:** Reside y transita en Lima; utiliza arterias congestionadas como la Av. Javier Prado.
-* **Tiempos de traslado:** Llevar al menor al colegio y luego dirigirse al centro de trabajo le tomaba cerca de 1 hora de trayecto; contratar movilidad escolar reduce su traslado directo a ~40 minutos.
-* **Entorno laboral:** Trabajo de oficina analítico que demanda alta concentración (elaboración de reportes exhaustivos, informes y análisis de costos).
+* **Ubicación y desplazamientos:** Reside y se desplaza en Lima (ej. corredores como Av. Javier Prado).
+* **Tiempos de traslado:** El uso de transporte escolar reduce los tiempos de traslado frente a gestionar el recorrido por cuenta propia en horas congestionadas.
+* **Entorno laboral:** Jornada laboral de oficina con alta exigencia de concentración.
 
-#### Herramientas, Tecnología y Canales de Interacción
-* **Canales actuales:** Coordinación mediante WhatsApp y llamadas telefónicas tradicionales tanto con el transportista como con el colegio.
-* **Referentes tecnológicos:** Familiarizado con el uso habitual de aplicaciones bancarias y financieras para supervisión y trazabilidad de transacciones.
-* **Preferencia de interacción:** Notificaciones push en segundo plano (estilo alertas transaccionales), descartando la necesidad de supervisar activamente una pantalla con mapa en vivo durante la jornada laboral.
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Características Subjetivas y Personalidad
-* **Perfil:** Analítico, pragmático, enfocado en la eficiencia de tiempos y altamente receptivo a soluciones tecnológicas modernas.
-* **Postura frente a la innovación:** Considera indispensable la modernización digital en la era actual; afirma que descartaría a prestadores de servicio que rehúsen adaptarse.
-* **Factores emocionales:** Prioriza la tranquilidad y la certidumbre; experimenta angustia ante la falta de comunicación sobre el paradero o bienestar del menor.
+* **Canales actuales:** WhatsApp y llamadas telefónicas con el conductor y el colegio.
+* **Referentes tecnológicos:** Uso habitual de aplicaciones digitales y financieras para seguimiento ordenado.
+* **Preferencia de interacción:** Prefiere información puntual y clara sobre hitos del recorrido sin necesidad de revisar un mapa continuo durante su jornada laboral.
 
-#### Pain Points Detectados
-* **Falta de visibilidad y trazabilidad en tiempo real:** Desconocimiento de la hora exacta de llegada o aproximación a la vivienda.
-* **Ausencia de comunicación ante contingencias:** Ante un retraso de 20 minutos por congestión vehicular, no obtuvo respuesta ni del conductor ni de la dirección escolar, provocando preocupación por accidentes o incidentes de seguridad.
-* **Desorganización financiera:** Cobros y acuerdos coordinados por mensajería informal sujetos a confusiones, desfases de montos y carencia de un historial consolidado.
-* **Fricción al reportar novedades:** La notificación manual por chat para avisar que el alumno no asistirá demanda tiempo y está expuesta a omisiones o lecturas tardías del conductor.
+##### Características Subjetivas y Personalidad
 
-#### Oportunidades Identificadas
-* **Alertas automáticas de hitos clave:** Notificaciones instantáneas y pasivas de eventos relevantes ("menor a bordo", "llegada confirmada al colegio").
-* **Módulo centralizado de pagos e historial:** Registro ordenado y auditable de cobros mensuales, acuerdos tarifarios y fechas de pago en la misma interfaz.
-* **Botón de ausencia en un clic:** Mecanismo anticipado (ej. la noche previa) para registrar inasistencias sin requerir redacción de mensajes ni generar paradas innecesarias.
-* **Contactos de emergencia delegados:** Configuración de usuarios secundarios autorizados para recibir avisos y alertas cuando el tutor principal se encuentre inubicable.
+* **Perfil:** Pragmático, orientado a la eficiencia del tiempo y receptivo a soluciones digitales.
+* **Postura frente a la innovación:** Valora la digitalización del servicio frente a la coordinación informal.
+* **Factores emocionales:** Busca tranquilidad y certeza sobre el traslado de su hijo sin interrupciones innecesarias.
 
-#### Validación del Arquetipo
-* **Arquetipo validado:** *Padre profesional urbano, optimizador de tiempo y dependiente de canales digitales*.
-* **Fit producto-usuario:** Validación alta y explícita; el usuario confirma que cambiaría de transportista si este se negara a implementar un sistema de monitoreo digital y respaldaría una solución que sustituya la informalidad de la mensajería tradicional.
+##### Pain Points Detectados
+
+* Falta de trazabilidad clara sobre el avance del traslado y la llegada.
+* Poca comunicación o demora en respuestas ante retrasos por congestión vehicular.
+* Coordinación dispersa por mensajería informal, propensa a omisiones o malentendidos.
+* Fricción para reportar ausencias o novedades de forma anticipada y ordenada.
+
+##### Oportunidades Identificadas
+
+* **Trazabilidad por hitos del viaje:** Visualización clara de abordaje, paradas y estado del recorrido en el MVP (con GPS en tiempo real en planes superiores).
+* **Registro ordenado de incidencias y novedades:** Canal estructurado para dejar constancia de retrasos o eventos del trayecto.
+* **Centralización de información operativa:** Historial y datos organizados en un solo entorno.
+
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** Los apoderados con jornadas laborales exigentes necesitan información clara por hitos del recorrido y avisos ante incidencias más que monitoreo manual constante.
+* **Prioridad:** Consolidar el *checklist* de abordaje, el estado del trayecto, las paradas y el registro de incidencias dentro del alcance base del MVP.
+* **Decisión:** Mantener una vista limpia y directa del estado del viaje para el apoderado, reservando el seguimiento GPS en tiempo real para planes superiores.
+
+##### Validación del Arquetipo
+
+El entrevistado valida el arquetipo de **Padre de Familia / Apoderado** urbano que busca orden, trazabilidad y menor fricción comunicacional en el transporte escolar.
+
 ---
-
-
-
 
 ### 2.2.3. Análisis de entrevistas
 
