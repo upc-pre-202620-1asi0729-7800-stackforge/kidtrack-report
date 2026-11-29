@@ -5463,49 +5463,44 @@ El video About-the-Product presenta KidTrack a los visitantes de la Landing Page
 | **Duración** | 1:54 |
 
 ## Conclusiones
-- KidTrack permitirá a los transportistas escolares gestionar de manera más organizada sus rutas, alumnos, abordajes e incidencias, optimizando sus actividades diarias y reduciendo la dependencia de herramientas informales como WhatsApp o registros manuales.
 
-- Los padres de familia tendrán mayor visibilidad sobre el traslado de sus hijos mediante información organizada sobre el estado del viaje, las paradas y los registros de abordaje, contribuyendo a disminuir la incertidumbre y fortalecer la confianza en el servicio de transporte escolar.
+Hasta la entrega final, KidTrack evolucionó desde la identificación del problema y el diseño de la experiencia de usuario hacia una plataforma con funcionalidades para gestionar estudiantes, conductores, vehículos, rutas, viajes e incidencias. El resultado reúne información del transporte escolar en un mismo entorno y ofrece flujos diferenciados para administradores, conductores y apoderados.
 
-- La centralización de la información permitirá mejorar el control de la operación, facilitando el registro de alumnos, conductores y rutas, así como el seguimiento de incidencias y recorridos. Esto puede contribuir a reducir errores y mejorar la planificación del servicio.
+En relación con el Problem Statement, el proyecto aborda dos necesidades complementarias: organizar la operación del transporte escolar y facilitar que los apoderados consulten información sobre el traslado de sus hijos. Las funcionalidades desarrolladas permiten registrar los recursos del servicio y consultar viajes, abordajes y avisos. Esto proporciona una alternativa para organizar información que habitualmente se comunica mediante llamadas, mensajes o registros manuales, que según testimonio de las entrevistas, la reducción efectiva de esa dependencia se evaluó durante el uso del producto.
 
-### Avance de conclusiones — AV2
+La retroalimentación del profesor permitió ampliar el flujo de emergencias para que el SOS tuviera continuidad después de la notificación inicial. La implementación permite identificar el servicio de atención correspondiente, facilitar una llamada, registrar que el contacto fue realizado y comunicar novedades a los apoderados. El flujo también contempla actualizaciones sobre la situación de los estudiantes y el cierre de la emergencia por parte del administrador. Así, la alerta forma parte de un proceso con acciones posteriores y responsabilidades definidas. El contacto con los servicios de atención depende de la intervención del usuario y no representa un despacho automático de ayuda.
 
-Hasta la entrega AV2, KidTrack ha avanzado desde la identificación del problema y el diseño de la experiencia de usuario hacia una primera versión integrada de la plataforma. Este avance permite relacionar las necesidades identificadas durante el proceso Lean UX con los componentes desarrollados y las evidencias de implementación del Sprint 3.
+También se incorporaron reglas para controlar la entrega de estudiantes. El sistema valida que la persona seleccionada esté autorizada para recibir al estudiante, impide registrar entregas duplicadas y permite dejar constancia de una entrega no realizada. Estas operaciones vinculan el resultado de la entrega con el viaje y permiten comunicarlo a los apoderados, aportando trazabilidad sobre lo ocurrido.
 
-El Problem Statement plantea dos necesidades relacionadas: los apoderados requieren información sobre el traslado de sus hijos y los transportistas necesitan organizar su operación sin depender exclusivamente de llamadas, mensajes y registros manuales. Estas necesidades orientaron la definición de las historias de usuario y la incorporación de funcionalidades para gestionar estudiantes, conductores, vehículos, rutas, viajes e incidencias.
+A nivel técnico, el desarrollo avanzó desde una experiencia basada en datos de prueba hacia una implementación con servicios backend en Java y Spring Boot, documentación mediante Swagger/OpenAPI y una aplicación web configurada para consumir la API publicada en Azure. Asimismo, se incorporaron pruebas automatizadas que contemplan permisos, entregas no autorizadas, duplicados y seguimiento de emergencias. Estas pruebas proporcionan una base para comprobar las reglas de negocio y detectar regresiones ante modificaciones posteriores.
 
-Respecto a los Assumptions, el desarrollo realizado permite explorar la propuesta de centralizar la información del servicio y facilitar su consulta según el rol del usuario. Sin embargo, disponer de estas funcionalidades no demuestra por sí solo que los usuarios adoptarán la plataforma o que disminuirá su carga de trabajo. Estas suposiciones requieren contrastarse con observaciones de uso y resultados medibles.
+Respecto a los Assumptions de Lean UX, las entrevistas finales aportaron respaldo cualitativo a la comprensión de la propuesta y la utilidad percibida de KidTrack. Los participantes valoraron favorablemente el producto y no reportaron dificultades ni propuestas de mejora durante las sesiones. Estas apreciaciones respaldan la propuesta de centralizar la información del transporte escolar y facilitar su consulta según el rol del usuario, dentro de los escenarios presentados.
 
-En relación con los Hypothesis Statements, KidTrack cuenta con una base funcional para evaluar la consulta del estado del traslado, el registro de abordajes y la organización del servicio. Las evidencias técnicas permiten comprobar comportamientos específicos del sistema, pero no reemplazan la medición de los indicadores definidos en el capítulo 1. Por ello, el cumplimiento de las metas de uso, registro de la operación y cambio de plan permanece sujeto a una evaluación durante los periodos establecidos.
+En relación con los Hypothesis Statements, la validación final permitió recoger una valoración favorable de las funcionalidades presentadas. Este resultado aporta evidencia cualitativa sobre la aceptación de la propuesta y se complementa con la implementación de funciones para consultar viajes, registrar abordajes, administrar recursos y gestionar planes. 
 
-A nivel técnico, el Sprint 3 incorpora la primera versión de los Web Services, desarrollados con Java y Spring Boot, documentados mediante Swagger/OpenAPI y desplegados en Azure. El informe registra también la conexión de la aplicación web con el backend. Este avance permite continuar la evaluación de los flujos con servicios reales y persistencia de información, superando la etapa basada en una API simulada.
+El seguimiento visual del recorrido utiliza una simulación del desplazamiento en esta versión. La incorporación de ubicación real mediante dispositivos GPS se plantea como una línea de continuidad para un proyecto posterior de IoT, con requisitos propios de conectividad, precisión y actualización de datos.
 
-Las evidencias de interacción documentadas muestran consultas de planes y rutas, autenticación y rechazo de una transición de viaje no permitida. Estos resultados respaldan el funcionamiento de los casos presentados y la aplicación de determinadas reglas de negocio, sin constituir una validación exhaustiva de todas las operaciones ni de su desempeño en condiciones reales de transporte escolar.
+Finalmente, el proyecto permitió reconocer la importancia de mantener coherencia entre las necesidades identificadas, las historias de usuario, el diseño y el comportamiento implementado. La ampliación de los flujos de entrega y emergencia mostró que una funcionalidad debe contemplar sus restricciones, consecuencias y acciones de seguimiento. Este aprendizaje orienta la evolución de KidTrack y la revisión de sus evidencias técnicas y de validación.
 
-Finalmente, el avance de AV2 destaca la importancia de mantener coherencia entre las historias de usuario, el diseño, la implementación y las evidencias. La documentación de los servicios y del despliegue facilita comunicar el estado del producto e identificar qué aspectos cuentan con respaldo técnico y cuáles requieren validación adicional con usuarios.
+### Comparación entre Lean UX y el resultado obtenido
 
-### Comparación entre Lean UX y el avance obtenido
-
-
-| Elemento Lean UX | Planteamiento inicial | Avance al cierre de AV2 |
+| Elemento Lean UX | Planteamiento inicial | Resultado al cierre del proyecto |
 | :--- | :--- | :--- |
-| Problem Statement | Los apoderados necesitan visibilidad del traslado y los transportistas requieren organizar la operación del servicio. | Se desarrollaron componentes para gestionar los recursos del transporte y consultar información relacionada con los viajes. |
-| Assumptions sobre los usuarios | Los apoderados valorarán información confiable y los transportistas utilizarán una herramienta sencilla para organizar su trabajo. | La plataforma ofrece flujos diferenciados por rol que permiten evaluar estas suposiciones. |
-| Hipótesis 1 | Durante las primeras cuatro semanas, al menos el 70% de los padres activos consultará el estado del trayecto una vez al día. | Se dispone de funcionalidades relacionadas con la consulta de viajes y avisos. |
-| Hipótesis 2 | Durante las primeras cuatro semanas, el 80% de los trayectos registrados tendrá el checklist de abordaje completo. | Se implementaron operaciones relacionadas con los viajes y el registro del abordaje. |
-| Hipótesis 3 | Dentro de los primeros 15 días, al menos el 75% de los administradores habrá registrado la totalidad de sus usuarios y rutas. | Se incorporaron servicios para administrar usuarios, estudiantes, perfiles, vehículos y rutas. |
-| Hipótesis 4 | Durante los primeros tres meses, al menos el 20% de los administradores en planes Básico o Intermedio migrará a un plan superior. | Se implementaron servicios de planes y suscripciones. |
+| Problem Statement | Los apoderados necesitan visibilidad del traslado y los transportistas requieren organizar la operación del servicio. | Se implementaron funcionalidades para gestionar los recursos del transporte, consultar viajes y comunicar eventos de entrega y emergencia. El desplazamiento mostrado en el mapa es simulado. |
+| Assumptions sobre los usuarios | Los apoderados valorarán información confiable y los transportistas utilizarán una herramienta sencilla para organizar su trabajo. | Se desarrollaron flujos diferenciados por rol y se realizaron entrevistas de validación. Las observaciones obtenidas permiten evaluar tareas concretas. |
+| Hipótesis 1 | Durante las primeras cuatro semanas, al menos el 70% de los padres activos consultará el estado del trayecto una vez al día. | Se dispone de consulta de viajes y avisos.  |
+| Hipótesis 2 | Durante las primeras cuatro semanas, el 80% de los trayectos registrados tendrá el checklist de abordaje completo. | Se incorporaron operaciones de viajes y registro de abordaje. |
+| Hipótesis 3 | Dentro de los primeros 15 días, al menos el 75% de los administradores habrá registrado la totalidad de sus usuarios y rutas. | Se implementaron funcionalidades para administrar usuarios, estudiantes, conductores, vehículos y rutas.  |
+| Hipótesis 4 | Durante los primeros tres meses, al menos el 20% de los administradores en planes Básico o Intermedio migrará a un plan superior. | Se incorporaron servicios relacionados con planes y suscripciones.|
 
 ## Recomendaciones
 
-- Continuar la validación con representantes de los segmentos objetivo, registrando las tareas realizadas, las dificultades observadas y los resultados obtenidos. Diferenciar los comentarios de los participantes de las conclusiones respaldadas por mediciones.
 
-- Mantener actualizada la documentación Swagger/OpenAPI para que sus parámetros, esquemas y códigos de respuesta correspondan con el comportamiento de los servicios implementados.
+- Mantener las pruebas automatizadas y ejecutarlas ante modificaciones de las reglas de negocio, especialmente en permisos, entregas y emergencias. Complementarlas con pruebas de los recorridos completos entre frontend, backend y persistencia de información.
 
-- Evaluar progresivamente los flujos en condiciones representativas del transporte escolar, considerando retrasos, interrupciones de conectividad e incidencias. La interacción del conductor debe realizarse cuando el vehículo esté detenido.
+- Mantener sincronizada la documentación con el comportamiento del producto, incluyendo los contratos Swagger/OpenAPI, las responsabilidades de los Bounded Contexts y los criterios de aceptación de las historias de usuario.
 
-- Priorizar las siguientes mejoras según los hallazgos de validación y las dependencias técnicas, manteniendo trazabilidad entre las observaciones, las historias de usuario y el trabajo seleccionado para cada sprint.
+- Como línea de evolución para un proyecto posterior de IoT, explorar la integración de dispositivos GPS que proporcionen la ubicación real del vehículo. Esta ampliación permitiría sustituir el desplazamiento simulado y requeriría definir requisitos de conectividad, precisión, frecuencia de actualización y tratamiento de interrupciones de señal.
 
 ## Video About-the-Team
 
