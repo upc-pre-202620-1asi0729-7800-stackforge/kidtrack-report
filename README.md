@@ -674,41 +674,41 @@ En esta sección se realizará la identificación de los principales competidore
     
 #### 2.1.2. Estrategias y tácticas frente a competidores
 
-En base al analisis competitivo realizado, se plantearan las siguientes estrategias y tácticas para hacer frente a nuestros competidores:
+Con base en el análisis competitivo realizado, se plantean las siguientes estrategias y tácticas para hacer frente a nuestros competidores, diferenciando el alcance base del MVP de las capacidades proyectadas o de planes superiores:
 
-#### Enfoque en la especialización del problema
+##### Enfoque en la especialización del problema
 
-- KidTrack se enfocará específicamente en el transporte escolar, incorporando herramientas diseñadas para las necesidades de este sector, como el control de abordaje, la administración de rutas y el registro de incidencias.
-- De esta manera, la plataforma busca atender aspectos operativos y de seguridad que normalmente no son considerados por las aplicaciones convencionales de geolocalización.
+* KidTrack se enfocará específicamente en el transporte escolar, incorporando herramientas diseñadas para las necesidades de este sector, como el control de abordaje, la administración de rutas y el registro de incidencias.
+* De esta manera, la plataforma busca atender aspectos operativos y de seguridad que normalmente no son considerados por las aplicaciones convencionales de geolocalización.
 
-#### Estrategia de digitalización del sector no estructurado
+##### Estrategia de digitalización del sector no estructurado
 
-- La solución estará dirigida principalmente a transportistas independientes que actualmente gestionan sus servicios mediante WhatsApp, llamadas telefónicas y procesos manuales.
-- KidTrack ofrecerá una plataforma sencilla y fácil de utilizar, permitiendo digitalizar estas actividades sin requerir conocimientos técnicos avanzados ni procesos complejos de implementación.
+* La solución estará dirigida principalmente a transportistas independientes y responsables de operaciones que actualmente gestionan sus servicios mediante WhatsApp, llamadas telefónicas y procesos manuales.
+* KidTrack ofrecerá una plataforma sencilla y fácil de utilizar, permitiendo digitalizar estas actividades sin requerir conocimientos técnicos avanzados ni procesos complejos de implementación.
 
-#### Diferenciación mediante simplicidad y accesibilidad
+##### Diferenciación mediante simplicidad y accesibilidad
 
-- Se priorizará una experiencia simple, intuitiva y de bajo costo, diferenciándose de plataformas corporativas más complejas, como OnTrack School.
-- La interfaz estará diseñada especialmente para reducir las tareas administrativas del conductor y facilitar su uso durante la operación diaria.
+* Se priorizará una experiencia simple, intuitiva y de bajo costo, diferenciándose de plataformas corporativas más complejas, como OnTrack School.
+* La interfaz estará diseñada especialmente para reducir las tareas administrativas del conductor y facilitar su uso durante la operación diaria.
 
-#### Estrategia de confianza y seguridad para los padres
+##### Estrategia de confianza y seguridad para los apoderados
 
-- KidTrack buscará disminuir la incertidumbre de los padres mediante notificaciones automáticas sobre el abordaje, seguimiento del recorrido y alertas en tiempo real.
-- Esto permitirá reemplazar la comunicación informal y dispersa por un sistema organizado que proporcione información clara, oportuna y confiable sobre el traslado de los estudiantes.
+* KidTrack buscará disminuir la incertidumbre de los padres y apoderados mediante notificaciones y actualizaciones sobre el abordaje, el estado del recorrido y el registro de incidencias dentro del alcance base, reservando el rastreo GPS en tiempo real para planes superiores.
+* Esto permitirá reemplazar la comunicación informal y dispersa por un sistema organizado que proporcione información clara, oportuna y confiable sobre el traslado de los estudiantes.
 
-#### Estrategia de crecimiento progresivo y escalabilidad
+##### Estrategia de crecimiento progresivo y escalabilidad
 
-- La plataforma contará con planes escalonados, como Básico, Intermedio y Completo, que podrán adaptarse al crecimiento de la cantidad de estudiantes o vehículos administrados por cada cliente.
-- Este modelo permitirá facilitar la incorporación de nuevos usuarios mediante una opción inicial de bajo costo, con la posibilidad de ampliar los servicios conforme aumenten sus necesidades.
+* La plataforma contará con planes escalonados, como Básico, Intermedio y Completo, que podrán adaptarse al crecimiento de la cantidad de estudiantes o vehículos administrados por cada cliente.
+* Este modelo permitirá facilitar la incorporación de nuevos usuarios mediante una opción inicial de bajo costo, con la posibilidad de ampliar los servicios conforme aumenten sus necesidades.
 
-#### Estrategia de posicionamiento local
+##### Estrategia de posicionamiento local
 
-- Inicialmente, KidTrack estará orientado a las dinámicas operativas y características geográficas de Lima Metropolitana, buscando comprender las necesidades específicas del transporte escolar en este mercado.
-- Una vez consolidada la solución a nivel local, se podrá evaluar su expansión progresiva hacia otras ciudades del Perú.
+* Inicialmente, KidTrack estará orientado a las dinámicas operativas y características geográficas de Lima Metropolitana, buscando comprender las necesidades específicas del transporte escolar en este mercado.
+* Una vez consolidada la solución a nivel local, se podrá evaluar su expansión progresiva hacia otras ciudades del Perú.
 
-#### Estrategia de preparación tecnológica a futuro
+##### Estrategia de preparación tecnológica a futuro
 
-- La arquitectura de KidTrack estará diseñada considerando futuras integraciones con tecnologías IoT, como sensores, cámaras y otros dispositivos de monitoreo.
+* La arquitectura de KidTrack estará diseñada considerando futuras integraciones con tecnologías IoT, como sensores, cámaras y otros dispositivos de monitoreo, en etapas posteriores al alcance base.
 
 ### 2.2. Entrevistas
 
