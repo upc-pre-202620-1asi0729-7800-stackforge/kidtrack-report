@@ -377,17 +377,13 @@ _Nota._ Elaborado a partir de los datos del Censo Educativo 2022 (p. 12), Minist
 #### 1.2.2 Lean UX Process
 
 ##### 1.2.2.1. Lean UX Problem Statements
+En nuestro país, la gran mayoría de servicios de movilidad escolar funciona todavía de manera artesanal: los conductores, administradores y familias se coordinan a través de llamadas, chats de WhatsApp y anotaciones sueltas en cuadernos o papeles. Esta forma de trabajar termina afectando tanto la tranquilidad de los padres como la capacidad operativa de los transportistas, comprometiendo la calidad y seguridad del servicio en general.
 
-En nuestro país, la gran mayoría de servicios de movilidad escolar funciona todavía de manera artesanal: los conductores y las familias se coordinan a través de llamadas, chats de WhatsApp y anotaciones sueltas en cuadernos o papeles. Esta forma de trabajar termina afectando tanto la tranquilidad de los padres como la capacidad operativa de los transportistas, 
-comprometiendo la calidad y seguridad del servicio en general.
+Al analizar este ecosistema identificamos un punto crítico que lo atraviesa por completo: de un lado, las familias no tienen una forma estructurada de conocer el estado del recorrido ni confirmar el abordaje de sus hijos; del otro, los transportistas y administradores no cuentan con un sistema digital que les permita organizar sus rutas, gestionar a los estudiantes o dejar constancia de incidentes de manera ordenada. Ambas carencias están directamente conectadas: los padres necesitan visibilidad confiable sobre el trayecto, pero son los operadores del servicio quienes carecen de herramientas para registrar y compartir esa información.
 
-Al analizar este ecosistema identificamos un punto crítico que lo atraviesa por completo: de un lado,
-las familias no tienen ninguna forma de conocer en qué momento del recorrido se encuentra su hijo; 
-del otro, los transportistas no cuentan con ningún sistema digital que les permita organizar sus rutas, controlar a los estudiantes o dejar constancia de incidentes de manera ordenada. 
-Lo interesante es que ambas carencias están profundamente conectadas: los padres necesitan poder ver el trayecto, pero son justamente los transportistas quienes no tienen las herramientas para ofrecerles esa visibilidad.
+Esto nos lleva a plantearnos la siguiente pregunta central: **¿de qué forma podríamos construir una solución que le dé al transportista y al administrador escolar el control digital de su operación diaria, y que al mismo tiempo brinde a los padres de familia la tranquilidad de conocer de manera clara y verificable cómo va el traslado de sus hijos?**
 
-Esto nos lleva a plantearnos la siguiente pregunta central: 
-¿de qué forma podríamos construir una solución que le dé al transportista escolar el control digital de su operación diaria, y que al mismo tiempo brinde a los padres de familia la tranquilidad de saber, en todo momento, cómo va el traslado de sus hijos?
+
 ##### 1.2.2.2. Lean UX Assumptions
 Siguiendo lo planteado en la tercera edición de *Lean UX*, los requisitos de un producto no deben asumirse como verdades absolutas, sino tratarse como supuestos que aún necesitan comprobación. Bajo ese principio, en StackForge no limitamos nuestros assumptions únicamente a las categorías clásicas de negocio y usuario, sino que los desglosamos en cinco bloques que se desprenden directamente de la primera parte del Lean UX Canvas, los cuales el equipo debe dejar explícitos antes de pasar a construir hipótesis y validarlas.
 
