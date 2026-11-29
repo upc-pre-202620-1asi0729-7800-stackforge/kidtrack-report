@@ -1292,7 +1292,7 @@ Tras el análisis de la matriz, se desprenden las siguientes conclusiones clave 
 
 #### 2.3.3. User Journey Mapping
 
-En esta sección se presentan los **User Journey Maps** en versión *As-Is* correspondientes a los dos segmentos objetivo definidos previamente: el conductor de transporte escolar independiente (**Arturo Núñez**) y el padre de familia/apoderado (**Fernando Nery**). 
+En esta sección se presentan los **User Journey Maps** en versión *As-Is* correspondientes a los dos segmentos objetivo definidos previamente: el conductor de transporte escolar (**Arturo Núñez**) y el padre de familia/apoderado (**Fernando Nery**).
 
 El propósito de este mapeo es comprender a fondo la experiencia actual del servicio de transporte escolar en Lima, identificando emociones, fricciones operativas, puntos críticos de comunicación y oportunidades de mejora antes de la implementación de **KidTrack**. A continuación, se detallan los mapas del viaje del usuario vinculando sus objetivos y puntos de dolor con cada etapa del proceso tradicional.
 
