@@ -385,38 +385,40 @@ Esto nos lleva a plantearnos la siguiente pregunta central: **¿de qué forma po
 
 
 ##### 1.2.2.2. Lean UX Assumptions
-Siguiendo lo planteado en la tercera edición de *Lean UX*, los requisitos de un producto no deben asumirse como verdades absolutas, sino tratarse como supuestos que aún necesitan comprobación. Bajo ese principio, en StackForge no limitamos nuestros assumptions únicamente a las categorías clásicas de negocio y usuario, sino que los desglosamos en cinco bloques que se desprenden directamente de la primera parte del Lean UX Canvas, los cuales el equipo debe dejar explícitos antes de pasar a construir hipótesis y validarlas.
+
+Siguiendo lo planteado en la tercera edición de *Lean UX*, los requisitos de un producto no deben asumirse como verdades absolutas, sino tratarse como supuestos que aún necesitan comprobación. Bajo ese principio, en StackForge no limitamos nuestros *assumptions* únicamente a las categorías clásicas de negocio y usuario, sino que los desglosamos en cinco bloques que se desprenden directamente de la primera parte del *Lean UX Canvas*, los cuales el equipo debe dejar explícitos antes de pasar a construir hipótesis y validarlas.
 
 **Business Problem Assumptions**
 
-- Suponemos que el servicio de movilidad escolar privada en Lima Metropolitana se maneja en su mayoría a través de llamadas, WhatsApp y anotaciones manuales, lo que trae como consecuencia escasa visibilidad, fallos operativos y desconfianza hacia el servicio.
-- Suponemos que no poder rastrear el traslado escolar impacta a la vez a los padres que buscan tranquilidad y a los transportistas, que necesitan mayor orden en su día a día.
-- Suponemos que hay una oportunidad comercial clara si KidTrack logra unir la necesidad de seguridad de las familias con la necesidad de digitalización de los transportistas.
+* Suponemos que el servicio de movilidad escolar privada en Lima Metropolitana se maneja en su mayoría a través de llamadas, WhatsApp y anotaciones manuales, lo que trae como consecuencia escasa visibilidad, fallos operativos y desconfianza hacia el servicio.
+* Suponemos que no contar con trazabilidad del traslado escolar impacta a la vez a los padres/apoderados que buscan tranquilidad y a los transportistas, que necesitan mayor orden en su día a día.
+* Suponemos que hay una oportunidad comercial clara si KidTrack logra unir la necesidad de seguridad de las familias con la necesidad de digitalización de los transportistas.
 
 **Business Outcome Assumptions**
 
-- Suponemos que KidTrack tendrá viabilidad si los administradores logran completar el registro de toda su operación dentro de los primeros 15 días de uso.
-- Suponemos que mantener suscriptores dependerá de que la plataforma demuestre, en la práctica, ahorro de tiempo, menos errores y mayor confianza para las familias.
-- Suponemos que contar con planes Básico, Intermedio y Completo nos permitirá atender tanto a pequeños grupos de padres organizados como a empresas de transporte escolar con flotas más grandes.
+* Suponemos que KidTrack tendrá viabilidad si los administradores logran completar el registro de toda su operación dentro de los primeros 15 días de uso.
+* Suponemos que mantener suscriptores (meta de 80% de retención en los primeros 3 meses) dependerá de que la plataforma demuestre, en la práctica, ahorro de tiempo, menos errores y mayor confianza para las familias.
+* Suponemos que contar con planes Básico, Intermedio y Completo nos permitirá atender tanto a pequeños grupos de padres organizados como a empresas de transporte escolar con flotas más grandes, proyectando un 20% de *upgrade* hacia planes superiores en los primeros 3 meses.
 
 **User Assumptions**
 
-- Suponemos que nuestros usuarios principales son, por un lado, padres con hijos en el nivel inicial y primaria que ya contratan transporte escolar privado, y por otro, transportistas independientes o dueños de pequeñas empresas del rubro.
-- Suponemos que cualquiera de estos dos perfiles puede convertirse en Administrador cuando necesite registrar usuarios, conductores, hijos, rutas o asignaciones dentro del sistema.
-- Suponemos que los padres accederán a KidTrack principalmente en los horarios de entrada y salida del colegio, mientras que los transportistas la usarán durante toda su jornada de trabajo.
+* Suponemos que nuestros usuarios principales son, por un lado, padres o apoderados con hijos en el nivel inicial y primaria que ya contratan transporte escolar privado, y por otro, transportistas independientes o dueños de pequeñas empresas del rubro.
+* Suponemos que los flujos de uso del sistema se articulan bajo los roles operativos de **Administrador** (encargado de registrar usuarios, conductores, alumnos, rutas y asignaciones), **Conductor** y **Apoderado**.
+* Suponemos que los apoderados accederán a KidTrack principalmente en los horarios de entrada y salida del colegio, mientras que los conductores y administradores la usarán durante toda su jornada operativa.
 
 **User Outcome and Benefit Assumptions**
 
-- Suponemos que lo que buscan los padres es disminuir la incertidumbre durante el traslado sin tener que estar llamando o escribiéndole constantemente al conductor.
-- Suponemos que los transportistas buscan aligerar la carga de coordinación manual, evitar errores al momento de recoger alumnos y transmitir una imagen más profesional frente a las familias.
-- Suponemos que los administradores buscan tener toda la operación centralizada en un solo lugar, dejando atrás el uso de herramientas dispersas.
+* Suponemos que lo que buscan los padres/apoderados es disminuir la incertidumbre durante el traslado sin tener que estar llamando o escribiéndole constantemente al conductor.
+* Suponemos que los transportistas buscan aligerar la carga de coordinación manual, evitar errores al momento de recoger alumnos y transmitir una imagen más profesional frente a las familias.
+* Suponemos que quienes ejercen el rol de administrador buscan tener toda la operación centralizada en un solo lugar, dejando atrás el uso de herramientas dispersas.
 
 **Solution Assumptions**
 
-- Suponemos que un panel donde se administren usuarios, hijos, conductores y rutas ayudará a poner en orden la operación del transporte escolar.
-- Suponemos que funciones como el checklist de abordaje, la visualización de paradas, el historial de viajes y el reporte de incidencias son indispensables para generar valor desde el primer lanzamiento del MVP.
-- Suponemos que el rastreo GPS en tiempo real y futuras integraciones con IoT pueden ser el diferencial de los planes más avanzados, una vez que los usuarios ya perciban el valor de la solución base.
-- Suponemos que la interfaz debe sentirse limpia, ágil, accesible, disponible en dos idiomas y fácil de entender, sin importar el nivel de familiaridad tecnológica de quien la use.
+* Suponemos que un panel donde se administren usuarios, alumnos, conductores y rutas ayudará a poner en orden la operación del transporte escolar.
+* Suponemos que funciones como el *checklist* de abordaje, la visualización de paradas, el historial de viajes y el reporte de incidencias conforman el alcance base indispensable para generar valor desde el primer lanzamiento del MVP.
+* Suponemos que el rastreo GPS en tiempo real (plan Completo) y futuras integraciones con sensores IoT corresponden a etapas o planes superiores, una vez que los usuarios ya perciban el valor de la solución base.
+* Suponemos que la interfaz debe sentirse limpia, ágil, accesible, disponible en dos idiomas y fácil de entender, sin importar el nivel de familiaridad tecnológica de quien la use.
+
 ##### 1.2.2.3. Lean UX Hypothesis Statements
 Hipótesis 1: "Creemos que los padres de familia lograrán sentir menos incertidumbre durante el traslado escolar gracias a una vista donde puedan ver el estado del trayecto, el registro de abordaje de cada alumno y la ubicación de las paradas.
 Sabremos que esto se cumple cuando, durante las primeras 4 semanas de uso, al menos el 70% de los padres activos revise el estado del trayecto como mínimo una vez al día."
