@@ -5536,5 +5536,23 @@ Los tiempos de inicio se completarán según la edición final del video.
 | Por completar | Cierre | Aprendizajes compartidos y prioridades para continuar la implementación y validación de KidTrack. |
   
 ## Bibliografía
-- Ministerio de Educación. (2023). _Resultados del Censo Educativo 2022_. ESCALE. Recuperado el 9 de abril de 2026, de https://escale.minedu.gob.pe/documents/10156/9345030/PPT_Censo_Educativo_2023_final.pdf
-- Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías. (2024). _Sutran (MTC) sensibilizó a más de 47 000 escolares sobre seguridad vial_. Gob.pe. Recuperado el 9 de abril de 2026, de https://www.gob.pe/institucion/sutran/noticias/1255228-sutran-mtc-sensibilizo-a-mas-de-47-000-escolares-sobre-seguridad-vial-en-lo-que-va-del-2025
+
+- Angular. (s. f.). *What is Angular?* Recuperado el 29 de noviembre de 2026, de https://angular.dev/overview
+
+- Gothelf, J., & Seiden, J. (2021). *Lean UX* (3.ª ed.). O’Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
+
+- Microsoft. (s. f.-a). *App Service overview*. Microsoft Learn. Recuperado el 29 de noviembre de 2026, de https://learn.microsoft.com/en-us/azure/app-service/overview
+
+- Microsoft. (s. f.-b). *What is Azure Static Web Apps?* Microsoft Learn. Recuperado el 29 de noviembre de 2026, de https://learn.microsoft.com/en-us/azure/static-web-apps/overview
+
+- Ministerio de Educación. (2023). *Resultados del Censo Educativo 2023*. ESCALE. Recuperado el 9 de abril de 2026, de https://escale.minedu.gob.pe/documents/10156/9345030/PPT_Censo_Educativo_2023_final.pdf
+
+- Nielsen, J. (1994, 24 de abril). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+- Schwaber, K., & Sutherland, J. (2020). *La guía de Scrum: La guía definitiva de Scrum: Las reglas del juego*. https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-Latin-South-American.pdf
+
+- Spring. (s. f.). *Spring Boot* [Documentación de la versión 3.5]. Recuperado el 29 de noviembre de 2026, de https://docs.spring.io/spring-boot/3.5/index.html
+
+- springdoc.org. (s. f.). *springdoc-openapi v2* [Documentación]. Recuperado el 29 de noviembre de 2026, de https://springdoc.org/v2/
+
+- Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías. (2025). *Sutran (MTC) sensibilizó a más de 47 000 escolares sobre seguridad vial*. Gob.pe. Recuperado el 9 de abril de 2026, de https://www.gob.pe/institucion/sutran/noticias/1255228-sutran-mtc-sensibilizo-a-mas-de-47-000-escolares-sobre-seguridad-vial-en-lo-que-va-del-2025
