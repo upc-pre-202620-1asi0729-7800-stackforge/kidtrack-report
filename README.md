@@ -714,48 +714,45 @@ Con base en el análisis competitivo realizado, se plantean las siguientes estra
 
 #### 2.2.1 Diseño de entrevistas
 
-En esta sección se han definido una cierta cantidad de preguntas para nuestros segmentos objetivos, con la finalidad de obtener información cualitativa como opiniones o descripciones. Esta información nos será de gran ayuda en el desarrollo de nuestra solución. 
+En esta sección se han definido preguntas para nuestros segmentos objetivo (transportistas/conductores y padres de familia/apoderados), con la finalidad de obtener información cualitativa como opiniones, hábitos o descripciones operativas. Esta información respalda el diseño y la validación de nuestra solución bajo los roles del sistema (Administrador, Conductor y Apoderado).
 
 **Preguntas Generales**
 
-- ¿Cuál es su nombre?
-- ¿Qué edad tiene?
-- ¿En qué distrito vive?
-- Vamos relacionandonos un poco mas al tema tecnologico ¿Cuál es la herramienta tecnologica que mas usa? Entre PC y/o Celular, especificar si es Windows, Mac, Android o Iphone.
-- ¿Podrías contarme un poco sobre tu entorno familiar? Por ejemplo, si vives con una familia o tienes hijos.
+* ¿Cuál es su nombre?
+* ¿Qué edad tiene?
+* ¿En qué distrito vive?
+* Relacionándonos un poco más con el tema tecnológico: ¿cuál es la herramienta tecnológica que más usa? Entre PC y/o celular, especificar si es Windows, Mac, Android o iPhone.
+* ¿Podría contarme un poco sobre su entorno familiar? Por ejemplo, si vive con una familia o tiene hijos.
 
+**Preguntas para segmento objetivo 1: Conductor**
 
-**Preguntas para segmento Objetivo 1: Conductor**
-- ¿En qué distrito o zona sueles trabajar?
-- ¿Trabajas de manera independiente o con una empresa u otro grupo de personas?
-- Cuéntame como es un día de trabajo, desde que empieza el día hasta que termina.
-- ¿Cómo armas y organizas actualmente tus recorridos? ¿Qué herramientas usas (cuaderno, WhatsApp, bloc de notas)?
-- ¿Qué fue lo más difícil de organizar en tus rutas el último mes?
-- ¿Cómo te comunicas con los padres de familia? 
-- Cuéntame de la última vez que un estudiante no fue al colegio. ¿Cómo te enteraste y que hiciste al respecto?
-- ¿Con qué frecuencia te avisan si lo estudiantes van a demorar en salir o no te avisan? ¿Qué pasó la última vez que sucedió algo así?
-- Cuéntame de la última vez que hubo un retraso o cambio de ruta. ¿Qué hiciste y cómo avisaste a los padres?
-- ¿Los padres de familia tienen acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
-- ¿Alguna vez perdiste tiempo, dinero o un cliente por un problema de coordinación? Cuéntame que sucedió
-- ¿Has pagado alguna vez por una herramienta o servicio para tu trabajo? ¿Cuál y cuánto?
+* ¿En qué distrito o zona sueles trabajar?
+* ¿Trabajas de manera independiente o con una empresa u otro grupo de personas?
+* Cuéntame cómo es un día de trabajo, desde que empieza el día hasta que termina.
+* ¿Cómo armas y organizas actualmente tus recorridos? ¿Qué herramientas usas (cuaderno, WhatsApp, bloc de notas)?
+* ¿Qué fue lo más difícil de organizar en tus rutas el último mes?
+* ¿Cómo te comunicas con los padres de familia?
+* Cuéntame de la última vez que un estudiante no fue al colegio. ¿Cómo te enteraste y qué hiciste al respecto?
+* ¿Con qué frecuencia te avisan si los estudiantes van a demorar en salir o no te avisan? ¿Qué pasó la última vez que sucedió algo así?
+* Cuéntame de la última vez que hubo un retraso o cambio de ruta. ¿Qué hiciste y cómo avisaste a los padres?
+* ¿Los padres de familia tienen acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
+* ¿Alguna vez perdiste tiempo, dinero o un cliente por un problema de coordinación? Cuéntame qué sucedió.
+* ¿Has pagado alguna vez por una herramienta o servicio para tu trabajo? ¿Cuál y cuánto?
 
+**Preguntas para segmento objetivo 2: Padre de Familia / Apoderado**
 
-**Preguntas para segmento Objetivo 2: Padre de Familia**
-- ¿Desde hace cuánto tiempo empezaste a utilizar el servicio de transporte escolar?
-- ¿Optas por usarlo cada año y durante todo el año o con qué frecuencia lo contratas?
-- Cuéntame cómo es un día normal en cuanto al traslado o diferentes traslados de tu hijo, desde que sale de casa hasta que regresa.
-- ¿Cómo elegiste al conductor o servicio actual? ¿Qué otras opciones evaluaste o descartaste?
-- ¿Cuánto pagas al mes por el servicio?
-- ¿Alguna vez cambiaste de transporte? Es decir, si optaste por no usar transporte escolar ¿Qué pasó para que lo hicieras?
-- ¿Estas informado acerca de las rutas que toma el transporte escolar y los diferentes puntos de recojo de los otros estudiantes?
-- Cuéntame de la última vez que sentiste preocupación o no supiste dónde estaba tu hijo/a. ¿Qué ocurrió y qué hiciste?
-- ¿Cómo te enteras de que llegó al colegio o a casa? ¿A quién le escribes o llamas?
-- ¿Qué pasa cuando el conductor se retrasa o cambia la hora de recojo y como te enteras? Cuéntame acerca de la última vez que sucedió algo así
-- ¿Tienes acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
-- Cuéntame acerca de la última vez que tuviste algún problema con el conductor por falta de comunicación. ¿Qué sucedió? ¿Cómo se solucionó?
-
-
-
+* ¿Desde hace cuánto tiempo empezaste a utilizar el servicio de transporte escolar?
+* ¿Optas por usarlo cada año y durante todo el año o con qué frecuencia lo contratas?
+* Cuéntame cómo es un día normal en cuanto al traslado o diferentes traslados de tu hijo, desde que sale de casa hasta que regresa.
+* ¿Cómo elegiste al conductor o servicio actual? ¿Qué otras opciones evaluaste o descartaste?
+* ¿Cuánto pagas al mes por el servicio?
+* ¿Alguna vez cambiaste de transporte? Es decir, si optaste por no usar transporte escolar, ¿qué pasó para que lo hicieras?
+* ¿Estás informado acerca de las rutas que toma el transporte escolar y los diferentes puntos de recojo de los otros estudiantes?
+* Cuéntame de la última vez que sentiste preocupación o no supiste dónde estaba tu hijo/a. ¿Qué ocurrió y qué hiciste?
+* ¿Cómo te enteras de que llegó al colegio o a casa? ¿A quién le escribes o llamas?
+* ¿Qué pasa cuando el conductor se retrasa o cambia la hora de recojo y cómo te enteras? Cuéntame acerca de la última vez que sucedió algo así.
+* ¿Tienes acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
+* Cuéntame acerca de la última vez que tuviste algún problema con el conductor por falta de comunicación. ¿Qué sucedió? ¿Cómo se solucionó?
 
 #### 2.2.2. Registro de entrevistas
 
