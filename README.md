@@ -343,25 +343,25 @@ un conductor independiente o una pequeña empresa centralizar en un solo lugar l
 
 #### 1.2.1 Antecedentes y problemática
 
-Who (¿Quiénes son los afectados?)
-Existen dos grupos claramente afectados por esta problemática. Por un lado, los padres o apoderados de niños en edad inicial, kínder y primaria que contratan un servicio de transporte escolar privado, pero que no tienen forma de saber en tiempo real cómo va el traslado de sus hijos. Por otro lado, están los conductores ya sea independientes o vinculados a pequeñas empresas del rubro que deben coordinar rutas y alumnos sin contar con ninguna herramienta digital de apoyo.
+**Who (¿Quiénes son los afectados?)**
+Existen dos grupos principales afectados por esta problemática, junto con quienes gestionan la operación. Por un lado, están los padres o apoderados de niños en edad inicial, kínder y primaria que contratan un servicio de transporte escolar privado y no tienen forma de conocer de manera oportuna y verificable cómo va el traslado de sus hijos. Por otro lado, están los conductores, ya sea independientes o vinculados a pequeñas empresas del rubro, y los administradores del servicio que deben coordinar rutas, vehículos y alumnos sin contar con una herramienta digital centralizada.
 
-What (¿Cuál es el problema?)
+**What (¿Cuál es el problema?)**
 En el Perú, el transporte escolar privado sigue operando de manera mayormente artesanal, sin ningún tipo de respaldo tecnológico. Padres y conductores se comunican a través de medios informales como llamadas o grupos de WhatsApp, lo que trae consigo desorden, información que se pierde y una sensación permanente de duda en los padres sobre si sus hijos están realmente seguros. A esto se suma que los conductores y quienes administran el servicio no cuentan con ningún sistema para registrar asistencia, organizar rutas, dejar constancia de incidencias o mantener un historial de cada recorrido.
 
-Where (¿Dónde ocurre?)
+**Where (¿Dónde ocurre?)**
 Este problema se concentra sobre todo en las zonas urbanas de Lima Metropolitana, donde el transporte escolar privado tiene alta demanda pero opera de forma dispersa y muchas veces informal. Aun así, la misma situación puede replicarse en cualquier otra ciudad peruana que tenga muchos colegios privados sin flota vehicular propia.
 
-When (¿Cuándo ocurre?)
-El problema se repite todos los días durante los horarios de ingreso y salida del colegio, generalmente entre las 6:00 a.m. y 8:30 a.m., y luego entre las 12:30 p.m. y 5:00 p.m. Justamente en esas franjas horarias es cuando más se nota la falta de información en tiempo real, lo que eleva la ansiedad de los padres y la presión sobre los conductores.
+**When (¿Cuándo ocurre?)**
+El problema se repite todos los días durante los horarios de ingreso y salida del colegio, generalmente entre las 6:00 a.m. y 8:30 a.m., y luego entre las 12:30 p.m. y 5:00 p.m. Justamente en esas franjas horarias es cuando más se nota la falta de visibilidad clara sobre el recorrido, lo que eleva la ansiedad de los padres y la presión sobre los conductores.
 
-Why (¿Por qué es un problema?)
+**Why (¿Por qué es un problema?)**
 No contar con digitalización trae consecuencias concretas: los padres no tienen certeza de si su hijo subió al vehículo, si llegó al colegio o si algo ocurrió durante el camino. Los conductores, por su parte, incurren en errores como saltarse paradas u olvidar recoger a algún alumno, y no tienen un canal ordenado para avisar retrasos. Además, quienes administran el servicio terminan invirtiendo tiempo valioso en coordinar manualmente tareas que podrían automatizarse, sin tener registros históricos que les permitan optimizar la operación.
 
-How (¿Cómo se manifiesta?)
+**How (¿Cómo se manifiesta?)**
 Esto se traduce en un flujo constante de llamadas y mensajes de los padres hacia el conductor durante el trayecto, listas de alumnos anotadas en papel u hojas de cálculo que nadie más puede consultar, ninguna forma de dejar constancia de incidencias, imposibilidad de comprobar si se respetaron las paradas programadas, y falta total de trazabilidad sobre qué estudiantes efectivamente abordaron el vehículo en cada viaje.
 
-How much (¿Cuál es la magnitud?)
+**How much (¿Cuál es la magnitud?)**
 Aunque no existen cifras exactas ni actualizadas que dimensionen con precisión el mercado del transporte escolar privado en el país, algunos indicadores del sector educativo y de transporte ayudan a entender la magnitud del problema.
 
 De acuerdo con el Censo Educativo 2022-2023 elaborado por el Ministerio de Educación (MINEDU, 2023), Lima Metropolitana alberga cerca de 1.9 millones de estudiantes repartidos en aproximadamente 7,602 instituciones educativas, de las cuales el 74% pertenecen al sector privado. Esta fuerte presencia de colegios privados hace que un número considerable de familias dependa de terceros para el traslado escolar, ya que son pocas las instituciones que cuentan con transporte propio.
@@ -377,84 +377,78 @@ _Nota._ Elaborado a partir de los datos del Censo Educativo 2022 (p. 12), Minist
 #### 1.2.2 Lean UX Process
 
 ##### 1.2.2.1. Lean UX Problem Statements
+En nuestro país, la gran mayoría de servicios de movilidad escolar funciona todavía de manera artesanal: los conductores, administradores y familias se coordinan a través de llamadas, chats de WhatsApp y anotaciones sueltas en cuadernos o papeles. Esta forma de trabajar termina afectando tanto la tranquilidad de los padres como la capacidad operativa de los transportistas, comprometiendo la calidad y seguridad del servicio en general.
 
-En nuestro país, la gran mayoría de servicios de movilidad escolar funciona todavía de manera artesanal: los conductores y las familias se coordinan a través de llamadas, chats de WhatsApp y anotaciones sueltas en cuadernos o papeles. Esta forma de trabajar termina afectando tanto la tranquilidad de los padres como la capacidad operativa de los transportistas, 
-comprometiendo la calidad y seguridad del servicio en general.
+Al analizar este ecosistema identificamos un punto crítico que lo atraviesa por completo: de un lado, las familias no tienen una forma estructurada de conocer el estado del recorrido ni confirmar el abordaje de sus hijos; del otro, los transportistas y administradores no cuentan con un sistema digital que les permita organizar sus rutas, gestionar a los estudiantes o dejar constancia de incidentes de manera ordenada. Ambas carencias están directamente conectadas: los padres necesitan visibilidad confiable sobre el trayecto, pero son los operadores del servicio quienes carecen de herramientas para registrar y compartir esa información.
 
-Al analizar este ecosistema identificamos un punto crítico que lo atraviesa por completo: de un lado,
-las familias no tienen ninguna forma de conocer en qué momento del recorrido se encuentra su hijo; 
-del otro, los transportistas no cuentan con ningún sistema digital que les permita organizar sus rutas, controlar a los estudiantes o dejar constancia de incidentes de manera ordenada. 
-Lo interesante es que ambas carencias están profundamente conectadas: los padres necesitan poder ver el trayecto, pero son justamente los transportistas quienes no tienen las herramientas para ofrecerles esa visibilidad.
+Esto nos lleva a plantearnos la siguiente pregunta central: **¿de qué forma podríamos construir una solución que le dé al transportista y al administrador escolar el control digital de su operación diaria, y que al mismo tiempo brinde a los padres de familia la tranquilidad de conocer de manera clara y verificable cómo va el traslado de sus hijos?**
 
-Esto nos lleva a plantearnos la siguiente pregunta central: 
-¿de qué forma podríamos construir una solución que le dé al transportista escolar el control digital de su operación diaria, y que al mismo tiempo brinde a los padres de familia la tranquilidad de saber, en todo momento, cómo va el traslado de sus hijos?
+
 ##### 1.2.2.2. Lean UX Assumptions
-Siguiendo lo planteado en la tercera edición de *Lean UX*, los requisitos de un producto no deben asumirse como verdades absolutas, sino tratarse como supuestos que aún necesitan comprobación. Bajo ese principio, en StackForge no limitamos nuestros assumptions únicamente a las categorías clásicas de negocio y usuario, sino que los desglosamos en cinco bloques que se desprenden directamente de la primera parte del Lean UX Canvas, los cuales el equipo debe dejar explícitos antes de pasar a construir hipótesis y validarlas.
+
+Siguiendo lo planteado en la tercera edición de *Lean UX*, los requisitos de un producto no deben asumirse como verdades absolutas, sino tratarse como supuestos que aún necesitan comprobación. Bajo ese principio, en StackForge no limitamos nuestros *assumptions* únicamente a las categorías clásicas de negocio y usuario, sino que los desglosamos en cinco bloques que se desprenden directamente de la primera parte del *Lean UX Canvas*, los cuales el equipo debe dejar explícitos antes de pasar a construir hipótesis y validarlas.
 
 **Business Problem Assumptions**
 
-- Suponemos que el servicio de movilidad escolar privada en Lima Metropolitana se maneja en su mayoría a través de llamadas, WhatsApp y anotaciones manuales, lo que trae como consecuencia escasa visibilidad, fallos operativos y desconfianza hacia el servicio.
-- Suponemos que no poder rastrear el traslado escolar impacta a la vez a los padres que buscan tranquilidad y a los transportistas, que necesitan mayor orden en su día a día.
-- Suponemos que hay una oportunidad comercial clara si KidTrack logra unir la necesidad de seguridad de las familias con la necesidad de digitalización de los transportistas.
+* Suponemos que el servicio de movilidad escolar privada en Lima Metropolitana se maneja en su mayoría a través de llamadas, WhatsApp y anotaciones manuales, lo que trae como consecuencia escasa visibilidad, fallos operativos y desconfianza hacia el servicio.
+* Suponemos que no contar con trazabilidad del traslado escolar impacta a la vez a los padres/apoderados que buscan tranquilidad y a los transportistas, que necesitan mayor orden en su día a día.
+* Suponemos que hay una oportunidad comercial clara si KidTrack logra unir la necesidad de seguridad de las familias con la necesidad de digitalización de los transportistas.
 
 **Business Outcome Assumptions**
 
-- Suponemos que KidTrack tendrá viabilidad si los administradores logran completar el registro de toda su operación dentro de los primeros 15 días de uso.
-- Suponemos que mantener suscriptores dependerá de que la plataforma demuestre, en la práctica, ahorro de tiempo, menos errores y mayor confianza para las familias.
-- Suponemos que contar con planes Básico, Intermedio y Completo nos permitirá atender tanto a pequeños grupos de padres organizados como a empresas de transporte escolar con flotas más grandes.
+* Suponemos que KidTrack tendrá viabilidad si los administradores logran completar el registro de toda su operación dentro de los primeros 15 días de uso.
+* Suponemos que mantener suscriptores (meta de 80% de retención en los primeros 3 meses) dependerá de que la plataforma demuestre, en la práctica, ahorro de tiempo, menos errores y mayor confianza para las familias.
+* Suponemos que contar con planes Básico, Intermedio y Completo nos permitirá atender tanto a pequeños grupos de padres organizados como a empresas de transporte escolar con flotas más grandes, proyectando un 20% de *upgrade* hacia planes superiores en los primeros 3 meses.
 
 **User Assumptions**
 
-- Suponemos que nuestros usuarios principales son, por un lado, padres con hijos en el nivel inicial y primaria que ya contratan transporte escolar privado, y por otro, transportistas independientes o dueños de pequeñas empresas del rubro.
-- Suponemos que cualquiera de estos dos perfiles puede convertirse en Administrador cuando necesite registrar usuarios, conductores, hijos, rutas o asignaciones dentro del sistema.
-- Suponemos que los padres accederán a KidTrack principalmente en los horarios de entrada y salida del colegio, mientras que los transportistas la usarán durante toda su jornada de trabajo.
+* Suponemos que nuestros usuarios principales son, por un lado, padres o apoderados con hijos en el nivel inicial y primaria que ya contratan transporte escolar privado, y por otro, transportistas independientes o dueños de pequeñas empresas del rubro.
+* Suponemos que los flujos de uso del sistema se articulan bajo los roles operativos de **Administrador** (encargado de registrar usuarios, conductores, alumnos, rutas y asignaciones), **Conductor** y **Apoderado**.
+* Suponemos que los apoderados accederán a KidTrack principalmente en los horarios de entrada y salida del colegio, mientras que los conductores y administradores la usarán durante toda su jornada operativa.
 
 **User Outcome and Benefit Assumptions**
 
-- Suponemos que lo que buscan los padres es disminuir la incertidumbre durante el traslado sin tener que estar llamando o escribiéndole constantemente al conductor.
-- Suponemos que los transportistas buscan aligerar la carga de coordinación manual, evitar errores al momento de recoger alumnos y transmitir una imagen más profesional frente a las familias.
-- Suponemos que los administradores buscan tener toda la operación centralizada en un solo lugar, dejando atrás el uso de herramientas dispersas.
+* Suponemos que lo que buscan los padres/apoderados es disminuir la incertidumbre durante el traslado sin tener que estar llamando o escribiéndole constantemente al conductor.
+* Suponemos que los transportistas buscan aligerar la carga de coordinación manual, evitar errores al momento de recoger alumnos y transmitir una imagen más profesional frente a las familias.
+* Suponemos que quienes ejercen el rol de administrador buscan tener toda la operación centralizada en un solo lugar, dejando atrás el uso de herramientas dispersas.
 
 **Solution Assumptions**
 
-- Suponemos que un panel donde se administren usuarios, hijos, conductores y rutas ayudará a poner en orden la operación del transporte escolar.
-- Suponemos que funciones como el checklist de abordaje, la visualización de paradas, el historial de viajes y el reporte de incidencias son indispensables para generar valor desde el primer lanzamiento del MVP.
-- Suponemos que el rastreo GPS en tiempo real y futuras integraciones con IoT pueden ser el diferencial de los planes más avanzados, una vez que los usuarios ya perciban el valor de la solución base.
-- Suponemos que la interfaz debe sentirse limpia, ágil, accesible, disponible en dos idiomas y fácil de entender, sin importar el nivel de familiaridad tecnológica de quien la use.
+* Suponemos que un panel donde se administren usuarios, alumnos, conductores y rutas ayudará a poner en orden la operación del transporte escolar.
+* Suponemos que funciones como el *checklist* de abordaje, la visualización de paradas, el historial de viajes y el reporte de incidencias conforman el alcance base indispensable para generar valor desde el primer lanzamiento del MVP.
+* Suponemos que el rastreo GPS en tiempo real (plan Completo) y futuras integraciones con sensores IoT corresponden a etapas o planes superiores, una vez que los usuarios ya perciban el valor de la solución base.
+* Suponemos que la interfaz debe sentirse limpia, ágil, accesible, disponible en dos idiomas y fácil de entender, sin importar el nivel de familiaridad tecnológica de quien la use.
+
 ##### 1.2.2.3. Lean UX Hypothesis Statements
-Hipótesis 1: "Creemos que los padres de familia lograrán sentir menos incertidumbre durante el traslado escolar gracias a una vista donde puedan ver el estado del trayecto, el registro de abordaje de cada alumno y la ubicación de las paradas.
-Sabremos que esto se cumple cuando, durante las primeras 4 semanas de uso, al menos el 70% de los padres activos revise el estado del trayecto como mínimo una vez al día."
 
-Hipótesis 2: "Creemos que los transportistas podrán operar sus rutas con menos errores y menor carga de trabajo gracias a una interfaz sencilla que les permita marcar abordajes, dar seguimiento a las paradas y reportar incidencias durante el viaje.
-Sabremos que esto se cumple cuando, durante las primeras 4 semanas de operación, el 80% de los trayectos registrados tenga el checklist de abordaje completado."
+* **Hipótesis 1:** Creemos que los padres de familia (apoderados) lograrán sentir menos incertidumbre durante el traslado escolar gracias a una vista donde puedan revisar el estado del trayecto, el registro de abordaje de cada alumno y la ubicación de las paradas. Sabremos que esto se cumple cuando, durante las primeras 4 semanas de uso, al menos el 70% de los apoderados activos revise el estado del trayecto como mínimo una vez al día.
+* **Hipótesis 2:** Creemos que los transportistas (conductores) podrán operar sus rutas con menos errores y menor carga de trabajo gracias a una interfaz sencilla que les permita marcar abordajes, dar seguimiento a las paradas y reportar incidencias durante el viaje. Sabremos que esto se cumple cuando, durante las primeras 4 semanas de operación, el 80% de los trayectos registrados tenga el *checklist* de abordaje completado.
+* **Hipótesis 3:** Creemos que los administradores podrán centralizar la gestión de su servicio a través de un panel único donde registren usuarios, conductores, alumnos, asignaciones y rutas. Sabremos que esto se cumple cuando, dentro de los primeros 15 días tras el *onboarding*, al menos el 75% de los administradores haya registrado la totalidad de sus usuarios y rutas.
+* **Hipótesis 4:** Creemos que los administradores subirán de nivel de suscripción al notar que las funciones de los planes superiores reducen de forma notable el tiempo que dedican a coordinar el servicio. Sabremos que esto se cumple cuando, dentro de los primeros 3 meses de uso, al menos el 20% de los administradores en planes Básico o Intermedio migre a un plan superior.
 
-Hipótesis 3: "Creemos que los administradores podrán centralizar la gestión de su servicio a través de un panel único donde registren usuarios, conductores, hijos, asignaciones y rutas.
-Sabremos que esto se cumple cuando, dentro de los primeros 15 días tras el onboarding, al menos el 75% de los administradores haya registrado la totalidad de sus usuarios y rutas."
-
-Hipótesis 4: "Creemos que los administradores subirán de nivel de suscripción al notar que las funciones de los planes superiores reducen de forma notable el tiempo que dedican a coordinar el servicio.
-Sabremos que esto se cumple cuando, dentro de los primeros 3 meses de uso, al menos el 20% de los administradores en planes Básico o Intermedio migre a un plan superior."
 ##### 1.2.2.4. Lean UX Canvas
-| Sección | Contenido                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| :--- |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1. Business Problem | En el Perú, el transporte escolar privado sigue funcionando de forma tradicional y sin ningún apoyo tecnológico. Los padres no tienen manera de saber cómo va el trayecto de sus hijos, y los transportistas organizan su operación a través de llamadas, WhatsApp y hojas sueltas, lo que se traduce en errores, poca eficiencia y un servicio que no genera confianza.                                                                                                                                                                                               |
-| 2. Business Outcomes | Que el 75% de los administradores complete el registro de su operación dentro de los primeros 15 días. Retener al 80% de los suscriptores activos durante los primeros 3 meses. Alcanzar un 20% de upgrade del plan Básico al Intermedio dentro de los primeros 3 meses de uso.                                                                                                                                                                                                                                                                                        |
-| 3. Users | Los segmentos que usan KidTrack son, por un lado, los padres de familia con hijos en nivel inicial y primaria que ya cuentan con un servicio de transporte escolar contratado, y por otro, los transportistas escolares conductores independientes o responsables de pequeñas empresas que operan dicho servicio. Cualquiera de ambos perfiles puede además tomar el rol de Administrador dentro de la plataforma.                                                                                                                                                    |
-| 4. User Outcomes & Benefits | Los padres buscan bajar su nivel de incertidumbre respecto al trayecto de sus hijos, pudiendo revisar el estado del viaje sin necesidad de contactar al conductor. Los transportistas buscan digitalizar la gestión de rutas, alumnos e incidencias, disminuyendo errores operativos y transmitiendo una imagen más profesional ante las familias. Quienes cumplen el rol de administrador buscan reunir toda la operación en un solo panel, dejando atrás la coordinación manual y el uso de herramientas dispersas.                                                  |
-| 5. Solution Ideas | Un panel de administración para usuarios, conductores, hijos y rutas. Un checklist digital de abordaje que completa el conductor. Una vista de paradas y estado del trayecto pensada para los padres. Registro de incidencias por cada ruta. Historial de trayectos organizado por comunidad de ruta. Seguimiento GPS en tiempo real (disponible en el plan Completo). Posibilidad de integrar sensores IoT más adelante.                                                                                                                                              |
-| 6. Hypotheses | Durante las primeras 4 semanas, el 70% de los padres revisa el estado del trayecto al menos una vez al día.<br>Durante las primeras 4 semanas, el 80% de los trayectos registrados tiene el checklist de abordaje completo gracias a una interfaz operativa simple.<br>Dentro de los primeros 15 días, el 75% de los administradores completa el registro de su operación usando el panel único de gestión.<br>Dentro de los primeros 3 meses, el 20% de los administradores en planes Básico o Intermedio hace upgrade al notar el valor de las funciones superiores. |
-| 7. What's the most important thing we need to learn first? | ¿Realmente el administrador del servicio percibe en KidTrack un valor lo bastante grande como para dejar de lado sus métodos informales actuales y pagar una suscripción mensual?                                                                                                                                                                                                                                                                                                                                                                                      |
-| 8. What's the least amount of work we need to do to learn the next most important thing? | Entrevistar entre 3 y 5 administradores de servicios de transporte escolar (ya sea padres representantes o transportistas independientes) para conocer qué tan dispuestos están al cambio y qué funciones consideran indispensables antes de construir el MVP.                                                                                                                                                                                                                                                                                                         |
+| Sección | Contenido |
+| :--- | :--- |
+| **1. Business Problem** | En el Perú, el transporte escolar privado sigue funcionando de forma tradicional y sin ningún apoyo tecnológico. Los padres no tienen manera de saber cómo va el trayecto de sus hijos, y los transportistas organizan su operación a través de llamadas, WhatsApp y hojas sueltas, lo que se traduce en errores, poca eficiencia y un servicio que no genera confianza. |
+| **2. Business Outcomes** | Que el 75% de los administradores complete el registro de su operación dentro de los primeros 15 días. Retener al 80% de los suscriptores activos durante los primeros 3 meses. Alcanzar un 20% de *upgrade* hacia planes superiores dentro de los primeros 3 meses de uso. |
+| **3. Users** | Padres o apoderados con hijos en nivel inicial y primaria que cuentan con transporte escolar privado contratado, y transportistas escolares (conductores independientes o responsables de pequeñas empresas) que operan el servicio, articulados en la plataforma bajo los roles de **Administrador**, **Conductor** y **Apoderado**. |
+| **4. User Outcomes & Benefits** | Los apoderados buscan bajar su nivel de incertidumbre respecto al trayecto de sus hijos, pudiendo revisar el estado del viaje sin necesidad de contactar al conductor. Los transportistas buscan digitalizar la gestión de rutas, alumnos e incidencias, disminuyendo errores operativos y transmitiendo una imagen más profesional ante las familias. Quienes cumplen el rol de administrador buscan reunir toda la operación en un solo panel, dejando atrás la coordinación manual y el uso de herramientas dispersas. |
+| **5. Solution Ideas** | **Alcance base (MVP):** Panel de administración para usuarios, conductores, alumnos y rutas; *checklist* digital de abordaje que completa el conductor; vista de paradas y estado del trayecto para apoderados; registro de incidencias por ruta; historial de trayectos.<br>**Proyectado / Planes superiores:** Seguimiento GPS en tiempo real (plan Completo) e integraciones futuras con sensores IoT. |
+| **6. Hypotheses** | • Durante las primeras 4 semanas, el 70% de los apoderados revisa el estado del trayecto al menos una vez al día.<br>• Durante las primeras 4 semanas, el 80% de los trayectos registrados tiene el *checklist* de abordaje completo gracias a una interfaz operativa simple.<br>• Dentro de los primeros 15 días, el 75% de los administradores completa el registro de su operación usando el panel único de gestión.<br>• Dentro de los primeros 3 meses, el 20% de los administradores en planes Básico o Intermedio hace *upgrade* al notar el valor de las funciones superiores. |
+| **7. What's the most important thing we need to learn first?** | ¿Realmente el administrador del servicio percibe en KidTrack un valor lo bastante grande como para dejar de lado sus métodos informales actuales y contratar una suscripción mensual? |
+| **8. What's the least amount of work we need to do to learn the next most important thing?** | Entrevistar entre 3 y 5 representantes de los segmentos objetivo (transportistas/conductores y padres/apoderados) para conocer qué tan dispuestos están al cambio y qué funciones consideran indispensables antes de construir el MVP. |
+
+
 ### 1.3. Segmentos objetivo
-KidTrack está pensado para dos segmentos que forman parte del ecosistema del transporte escolar privado en Lima Metropolitana.
+KidTrack está pensado para dos segmentos que forman parte del ecosistema del transporte escolar privado en Lima Metropolitana, los cuales se articulan dentro de la plataforma mediante los roles operativos de **Administrador**, **Conductor** y **Apoderado**.
 
-- **Segmento 1: Padres de Familia**
+* **Segmento 1: Padres de Familia (Apoderados)**
 
-  Este primer segmento agrupa a padres o apoderados con hijos en el nivel inicial o primaria que ya cuentan con un servicio de transporte escolar privado contratado. Son personas que han puesto en manos de un tercero el traslado de sus hijos, pero que durante el recorrido no reciben ningún tipo de información organizada sobre cómo va el viaje. No se trata de un segmento definido por un nivel socioeconómico particular, sino por dos condiciones puntuales: tener hijos en edad escolar que usan transporte privado y contar con acceso a internet desde algún dispositivo con navegador. Lo que principalmente los motiva a usar KidTrack es poder reducir esa sensación de no saber si su hijo abordó con seguridad, en qué punto del trayecto se encuentra o si pasó algo fuera de lo normal durante el viaje. Para tener una idea del tamaño de este segmento, el Censo Educativo 2022-2023 señala que Lima Metropolitana cuenta con cerca de 1.9 millones de estudiantes repartidos en aproximadamente 7,602 instituciones educativas, de las cuales el 74% pertenece al sector privado (Ministerio de Educación, 2023). Esa alta cantidad de colegios privados hace que buena parte de las familias limeñas termine dependiendo de servicios externos de transporte, ya que son pocas las instituciones que tienen flota propia de transporte.
+  Este primer segmento agrupa a padres o apoderados con hijos en el nivel inicial o primaria que ya cuentan con un servicio de transporte escolar privado contratado, quienes interactúan en la plataforma bajo el rol de **Apoderado**. Son personas que han puesto en manos de un tercero el traslado de sus hijos, pero que durante el recorrido no reciben ningún tipo de información organizada sobre cómo va el viaje. No se trata de un segmento definido por un nivel socioeconómico particular, sino por dos condiciones puntuales: tener hijos en edad escolar que usan transporte privado y contar con acceso a internet desde algún dispositivo con navegador. Lo que principalmente los motiva a usar KidTrack es poder reducir esa sensación de no saber si su hijo abordó con seguridad, en qué etapa o parada del trayecto se encuentra o si pasó algo fuera de lo normal durante el viaje. Para tener una idea del tamaño de este segmento, el Censo Educativo 2022–2023 señala que Lima Metropolitana cuenta con cerca de 1.9 millones de estudiantes repartidos en aproximadamente 7,602 instituciones educativas, de las cuales el 74% pertenece al sector privado (Ministerio de Educación, 2023). Esa alta cantidad de colegios privados hace que buena parte de las familias limeñas termine dependiendo de servicios externos de transporte, ya que son pocas las instituciones que tienen flota propia de transporte.
 
+* **Segmento 2: Transportistas Escolares (Conductores y Administradores)**
 
-- **Segmento 2: Transportistas Escolares**
-
-  El segundo segmento reúne a las personas o entidades responsables de operar el servicio de transporte escolar privado, y dentro de él conviven tres perfiles distintos. Está, en primer lugar, el conductor independiente que ofrece el servicio por su cuenta. Luego está el conductor contratado para manejar una movilidad organizada entre varias familias. Y finalmente, los responsables de pequeñas empresas de transporte escolar que administran una flota de vehículos y conductores a su cargo. Aunque son perfiles diferentes entre sí, comparten un mismo problema de fondo: todos trabajan sin herramientas digitales especializadas y recurren a métodos manuales e informales para gestionar una actividad que compromete directamente la seguridad de menores de edad. La importancia de este segmento queda reflejada en que las movilidades escolares autorizadas en Lima cayeron un 25% en apenas un año, lo cual apunta a un aumento de la informalidad en el sector y, con ella, a menos mecanismos de control sobre el servicio que reciben los niños (Autoridad de Transporte Urbano para Lima y Callao, 2024). A esto se suma que, en 2024, la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías realizó campañas de sensibilización dirigidas a más de 47,000 escolares, lo que reafirma que la seguridad en este rubro sigue siendo un tema que preocupa a las autoridades (SUTRAN, 2024). Por todo esto, lo que impulsa a este segmento a usar KidTrack es principalmente digitalizar y profesionalizar su forma de trabajar, reducir errores en la gestión de rutas y alumnos, y ofrecer a las familias que atienden un servicio más confiable y transparente.
+  El segundo segmento reúne a las personas o entidades responsables de operar y gestionar el servicio de transporte escolar privado, y dentro de él conviven tres perfiles distintos que se corresponden con los roles de **Conductor** y **Administrador** en KidTrack. Está, en primer lugar, el conductor independiente que ofrece y gestiona el servicio por su cuenta. Luego está el conductor contratado para manejar una movilidad organizada entre varias familias. Y finalmente, los responsables de pequeñas empresas de transporte escolar que administran una flota de vehículos y conductores a su cargo. Aunque son perfiles diferentes entre sí, comparten un mismo problema de fondo: todos trabajan sin herramientas digitales especializadas y recurren a métodos manuales e informales para gestionar una actividad que compromete directamente la seguridad de menores de edad. La importancia de este segmento queda reflejada en que las movilidades escolares autorizadas en Lima cayeron un 25% en apenas un año, lo cual apunta a un aumento de la informalidad en el sector y, con ella, a menos mecanismos de control sobre el servicio que reciben los niños (Autoridad de Transporte Urbano para Lima y Callao, 2024). A esto se suma que, en 2024, la Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías realizó campañas de sensibilización dirigidas a más de 47,000 escolares, lo que reafirma que la seguridad en este rubro sigue siendo un tema que preocupa a las autoridades (SUTRAN, 2024). Por todo esto, lo que impulsa a este segmento a usar KidTrack es principalmente digitalizar y profesionalizar su forma de trabajar, reducir errores en la gestión de rutas y alumnos, y ofrecer a las familias que atienden un servicio más confiable y transparente.
 
 ---
 ## Capítulo II: Requirements Elicitation & Analysis
@@ -680,88 +674,85 @@ En esta sección se realizará la identificación de los principales competidore
     
 #### 2.1.2. Estrategias y tácticas frente a competidores
 
-En base al analisis competitivo realizado, se plantearan las siguientes estrategias y tácticas para hacer frente a nuestros competidores:
+Con base en el análisis competitivo realizado, se plantean las siguientes estrategias y tácticas para hacer frente a nuestros competidores, diferenciando el alcance base del MVP de las capacidades proyectadas o de planes superiores:
 
-#### Enfoque en la especialización del problema
+##### Enfoque en la especialización del problema
 
-- KidTrack se enfocará específicamente en el transporte escolar, incorporando herramientas diseñadas para las necesidades de este sector, como el control de abordaje, la administración de rutas y el registro de incidencias.
-- De esta manera, la plataforma busca atender aspectos operativos y de seguridad que normalmente no son considerados por las aplicaciones convencionales de geolocalización.
+* KidTrack se enfocará específicamente en el transporte escolar, incorporando herramientas diseñadas para las necesidades de este sector, como el control de abordaje, la administración de rutas y el registro de incidencias.
+* De esta manera, la plataforma busca atender aspectos operativos y de seguridad que normalmente no son considerados por las aplicaciones convencionales de geolocalización.
 
-#### Estrategia de digitalización del sector no estructurado
+##### Estrategia de digitalización del sector no estructurado
 
-- La solución estará dirigida principalmente a transportistas independientes que actualmente gestionan sus servicios mediante WhatsApp, llamadas telefónicas y procesos manuales.
-- KidTrack ofrecerá una plataforma sencilla y fácil de utilizar, permitiendo digitalizar estas actividades sin requerir conocimientos técnicos avanzados ni procesos complejos de implementación.
+* La solución estará dirigida principalmente a transportistas independientes y responsables de operaciones que actualmente gestionan sus servicios mediante WhatsApp, llamadas telefónicas y procesos manuales.
+* KidTrack ofrecerá una plataforma sencilla y fácil de utilizar, permitiendo digitalizar estas actividades sin requerir conocimientos técnicos avanzados ni procesos complejos de implementación.
 
-#### Diferenciación mediante simplicidad y accesibilidad
+##### Diferenciación mediante simplicidad y accesibilidad
 
-- Se priorizará una experiencia simple, intuitiva y de bajo costo, diferenciándose de plataformas corporativas más complejas, como OnTrack School.
-- La interfaz estará diseñada especialmente para reducir las tareas administrativas del conductor y facilitar su uso durante la operación diaria.
+* Se priorizará una experiencia simple, intuitiva y de bajo costo, diferenciándose de plataformas corporativas más complejas, como OnTrack School.
+* La interfaz estará diseñada especialmente para reducir las tareas administrativas del conductor y facilitar su uso durante la operación diaria.
 
-#### Estrategia de confianza y seguridad para los padres
+##### Estrategia de confianza y seguridad para los apoderados
 
-- KidTrack buscará disminuir la incertidumbre de los padres mediante notificaciones automáticas sobre el abordaje, seguimiento del recorrido y alertas en tiempo real.
-- Esto permitirá reemplazar la comunicación informal y dispersa por un sistema organizado que proporcione información clara, oportuna y confiable sobre el traslado de los estudiantes.
+* KidTrack buscará disminuir la incertidumbre de los padres y apoderados mediante notificaciones y actualizaciones sobre el abordaje, el estado del recorrido y el registro de incidencias dentro del alcance base, reservando el rastreo GPS en tiempo real para planes superiores.
+* Esto permitirá reemplazar la comunicación informal y dispersa por un sistema organizado que proporcione información clara, oportuna y confiable sobre el traslado de los estudiantes.
 
-#### Estrategia de crecimiento progresivo y escalabilidad
+##### Estrategia de crecimiento progresivo y escalabilidad
 
-- La plataforma contará con planes escalonados, como Básico, Intermedio y Completo, que podrán adaptarse al crecimiento de la cantidad de estudiantes o vehículos administrados por cada cliente.
-- Este modelo permitirá facilitar la incorporación de nuevos usuarios mediante una opción inicial de bajo costo, con la posibilidad de ampliar los servicios conforme aumenten sus necesidades.
+* La plataforma contará con planes escalonados, como Básico, Intermedio y Completo, que podrán adaptarse al crecimiento de la cantidad de estudiantes o vehículos administrados por cada cliente.
+* Este modelo permitirá facilitar la incorporación de nuevos usuarios mediante una opción inicial de bajo costo, con la posibilidad de ampliar los servicios conforme aumenten sus necesidades.
 
-#### Estrategia de posicionamiento local
+##### Estrategia de posicionamiento local
 
-- Inicialmente, KidTrack estará orientado a las dinámicas operativas y características geográficas de Lima Metropolitana, buscando comprender las necesidades específicas del transporte escolar en este mercado.
-- Una vez consolidada la solución a nivel local, se podrá evaluar su expansión progresiva hacia otras ciudades del Perú.
+* Inicialmente, KidTrack estará orientado a las dinámicas operativas y características geográficas de Lima Metropolitana, buscando comprender las necesidades específicas del transporte escolar en este mercado.
+* Una vez consolidada la solución a nivel local, se podrá evaluar su expansión progresiva hacia otras ciudades del Perú.
 
-#### Estrategia de preparación tecnológica a futuro
+##### Estrategia de preparación tecnológica a futuro
 
-- La arquitectura de KidTrack estará diseñada considerando futuras integraciones con tecnologías IoT, como sensores, cámaras y otros dispositivos de monitoreo.
+* La arquitectura de KidTrack estará diseñada considerando futuras integraciones con tecnologías IoT, como sensores, cámaras y otros dispositivos de monitoreo, en etapas posteriores al alcance base.
 
 ### 2.2. Entrevistas
 
 #### 2.2.1 Diseño de entrevistas
 
-En esta sección se han definido una cierta cantidad de preguntas para nuestros segmentos objetivos, con la finalidad de obtener información cualitativa como opiniones o descripciones. Esta información nos será de gran ayuda en el desarrollo de nuestra solución. 
+En esta sección se han definido preguntas para nuestros segmentos objetivo (transportistas/conductores y padres de familia/apoderados), con la finalidad de obtener información cualitativa como opiniones, hábitos o descripciones operativas. Esta información respalda el diseño y la validación de nuestra solución bajo los roles del sistema (Administrador, Conductor y Apoderado).
 
 **Preguntas Generales**
 
-- ¿Cuál es su nombre?
-- ¿Qué edad tiene?
-- ¿En qué distrito vive?
-- Vamos relacionandonos un poco mas al tema tecnologico ¿Cuál es la herramienta tecnologica que mas usa? Entre PC y/o Celular, especificar si es Windows, Mac, Android o Iphone.
-- ¿Podrías contarme un poco sobre tu entorno familiar? Por ejemplo, si vives con una familia o tienes hijos.
+* ¿Cuál es su nombre?
+* ¿Qué edad tiene?
+* ¿En qué distrito vive?
+* Relacionándonos un poco más con el tema tecnológico: ¿cuál es la herramienta tecnológica que más usa? Entre PC y/o celular, especificar si es Windows, Mac, Android o iPhone.
+* ¿Podría contarme un poco sobre su entorno familiar? Por ejemplo, si vive con una familia o tiene hijos.
 
+**Preguntas para segmento objetivo 1: Conductor**
 
-**Preguntas para segmento Objetivo 1: Conductor**
-- ¿En qué distrito o zona sueles trabajar?
-- ¿Trabajas de manera independiente o con una empresa u otro grupo de personas?
-- Cuéntame como es un día de trabajo, desde que empieza el día hasta que termina.
-- ¿Cómo armas y organizas actualmente tus recorridos? ¿Qué herramientas usas (cuaderno, WhatsApp, bloc de notas)?
-- ¿Qué fue lo más difícil de organizar en tus rutas el último mes?
-- ¿Cómo te comunicas con los padres de familia? 
-- Cuéntame de la última vez que un estudiante no fue al colegio. ¿Cómo te enteraste y que hiciste al respecto?
-- ¿Con qué frecuencia te avisan si lo estudiantes van a demorar en salir o no te avisan? ¿Qué pasó la última vez que sucedió algo así?
-- Cuéntame de la última vez que hubo un retraso o cambio de ruta. ¿Qué hiciste y cómo avisaste a los padres?
-- ¿Los padres de familia tienen acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
-- ¿Alguna vez perdiste tiempo, dinero o un cliente por un problema de coordinación? Cuéntame que sucedió
-- ¿Has pagado alguna vez por una herramienta o servicio para tu trabajo? ¿Cuál y cuánto?
+* ¿En qué distrito o zona sueles trabajar?
+* ¿Trabajas de manera independiente o con una empresa u otro grupo de personas?
+* Cuéntame cómo es un día de trabajo, desde que empieza el día hasta que termina.
+* ¿Cómo armas y organizas actualmente tus recorridos? ¿Qué herramientas usas (cuaderno, WhatsApp, bloc de notas)?
+* ¿Qué fue lo más difícil de organizar en tus rutas el último mes?
+* ¿Cómo te comunicas con los padres de familia?
+* Cuéntame de la última vez que un estudiante no fue al colegio. ¿Cómo te enteraste y qué hiciste al respecto?
+* ¿Con qué frecuencia te avisan si los estudiantes van a demorar en salir o no te avisan? ¿Qué pasó la última vez que sucedió algo así?
+* Cuéntame de la última vez que hubo un retraso o cambio de ruta. ¿Qué hiciste y cómo avisaste a los padres?
+* ¿Los padres de familia tienen acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
+* ¿Alguna vez perdiste tiempo, dinero o un cliente por un problema de coordinación? Cuéntame qué sucedió.
+* ¿Has pagado alguna vez por una herramienta o servicio para tu trabajo? ¿Cuál y cuánto?
 
+**Preguntas para segmento objetivo 2: Padre de Familia / Apoderado**
 
-**Preguntas para segmento Objetivo 2: Padre de Familia**
-- ¿Desde hace cuánto tiempo empezaste a utilizar el servicio de transporte escolar?
-- ¿Optas por usarlo cada año y durante todo el año o con qué frecuencia lo contratas?
-- Cuéntame cómo es un día normal en cuanto al traslado o diferentes traslados de tu hijo, desde que sale de casa hasta que regresa.
-- ¿Cómo elegiste al conductor o servicio actual? ¿Qué otras opciones evaluaste o descartaste?
-- ¿Cuánto pagas al mes por el servicio?
-- ¿Alguna vez cambiaste de transporte? Es decir, si optaste por no usar transporte escolar ¿Qué pasó para que lo hicieras?
-- ¿Estas informado acerca de las rutas que toma el transporte escolar y los diferentes puntos de recojo de los otros estudiantes?
-- Cuéntame de la última vez que sentiste preocupación o no supiste dónde estaba tu hijo/a. ¿Qué ocurrió y qué hiciste?
-- ¿Cómo te enteras de que llegó al colegio o a casa? ¿A quién le escribes o llamas?
-- ¿Qué pasa cuando el conductor se retrasa o cambia la hora de recojo y como te enteras? Cuéntame acerca de la última vez que sucedió algo así
-- ¿Tienes acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
-- Cuéntame acerca de la última vez que tuviste algún problema con el conductor por falta de comunicación. ¿Qué sucedió? ¿Cómo se solucionó?
-
-
-
+* ¿Desde hace cuánto tiempo empezaste a utilizar el servicio de transporte escolar?
+* ¿Optas por usarlo cada año y durante todo el año o con qué frecuencia lo contratas?
+* Cuéntame cómo es un día normal en cuanto al traslado o diferentes traslados de tu hijo, desde que sale de casa hasta que regresa.
+* ¿Cómo elegiste al conductor o servicio actual? ¿Qué otras opciones evaluaste o descartaste?
+* ¿Cuánto pagas al mes por el servicio?
+* ¿Alguna vez cambiaste de transporte? Es decir, si optaste por no usar transporte escolar, ¿qué pasó para que lo hicieras?
+* ¿Estás informado acerca de las rutas que toma el transporte escolar y los diferentes puntos de recojo de los otros estudiantes?
+* Cuéntame de la última vez que sentiste preocupación o no supiste dónde estaba tu hijo/a. ¿Qué ocurrió y qué hiciste?
+* ¿Cómo te enteras de que llegó al colegio o a casa? ¿A quién le escribes o llamas?
+* ¿Qué pasa cuando el conductor se retrasa o cambia la hora de recojo y cómo te enteras? Cuéntame acerca de la última vez que sucedió algo así.
+* ¿Tienes acceso a la ubicación en tiempo real? ¿Qué herramienta usas?
+* Cuéntame acerca de la última vez que tuviste algún problema con el conductor por falta de comunicación. ¿Qué sucedió? ¿Cómo se solucionó?
 
 #### 2.2.2. Registro de entrevistas
 
@@ -782,45 +773,51 @@ En esta sección se han definido una cierta cantidad de preguntas para nuestros 
 
  ![foto](./assets/images/Chapter2/Entrevista1.png) 
 
-### Resumen Descriptivo de la Entrevista
+#### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
+##### Características Objetivas y Entorno
 
 Eduardo Martinez tiene 28 años y vive en Surco. Es un conductor joven que se desenvuelve en un entorno urbano y que, por su edad, está bastante familiarizado con el uso de herramientas digitales. Aunque todavía no tiene hijos ni una familia propia, muestra una actitud responsable frente al servicio y procura que cada traslado se realice de forma segura y sin inconvenientes.
 
-#### Herramientas, Tecnología y Canales de Interacción
+##### Herramientas, Tecnología y Canales de Interacción
 
 Actualmente utiliza herramientas informales para operar:
 
-- WhatsApp como canal de comunicación con los padres de familia
-- Google Maps para navegación y rutas alternas
-- Smartphone como dispositivo principal de trabajo
+* WhatsApp como canal de comunicación con los padres de familia.
+* Google Maps para navegación y rutas alternas.
+* Smartphone como dispositivo principal de trabajo.
 
-El uso del teléfono móvil es la herramienta principal por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
+El uso del teléfono móvil es la herramienta principal, por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
 
-#### Características Subjetivas y Personalidad
+##### Características Subjetivas y Personalidad
 
-Eduardo presenta un perfil joven, práctico y responsable. Se muestra cómodo utilizando tecnología y está abierto a utilizar herramientas que puedan facilitar su trabajo.
-También demuestra preocupación por hacer bien su trabajo y porque los traslados se realicen de manera segura. 
+Eduardo presenta un perfil joven, práctico y responsable. Se muestra cómodo utilizando tecnología y está abierto a utilizar herramientas que puedan facilitar su trabajo. También demuestra preocupación por hacer bien su trabajo y porque los traslados se realicen de manera segura.
 
-#### Pain Points Detectados
+##### Pain Points Detectados
 
-- Dificultad para comunicarse con clientes que tienen poco tiempo disponible.
-- Espera de respuestas para poder confirmar o coordinar determinados detalles.
-- Exceso de mensajes o llamadas durante el servicio.
-- Posibles distracciones al tener que revisar constantemente el celular.
-- Confusiones cuando la información no está organizada o llega de manera separada.
-- Presión por asegurarse de que todo salga correctamente durante el recorrido.
-- Necesidad de mantener la seguridad sin descuidar la comunicación con los clientes.
+* Dificultad para comunicarse con clientes que tienen poco tiempo disponible.
+* Espera de respuestas para poder confirmar o coordinar determinados detalles.
+* Exceso de mensajes o llamadas durante el servicio.
+* Posibles distracciones al tener que revisar constantemente el celular.
+* Confusiones cuando la información no está organizada o llega de manera separada.
+* Presión por asegurarse de que todo salga correctamente durante el recorrido.
+* Necesidad de mantener la seguridad sin descuidar la comunicación con los clientes.
 
-#### Oportunidades Identificadas
+##### Oportunidades Identificadas
 
-- Implementar una comunicación más rápida y organizada entre conductores y clientes.
-- Automatizar confirmaciones y avisos para reducir mensajes innecesarios.
-- Permitir que los clientes confirmen información sin necesidad de comunicarse constantemente con el conductor.
-- Gestionar horarios, rutas, datos y avisos importantes en una sola plataforma.
-- Crear alertas simples que permitan al conductor conocer información importante sin distraerse.
-- Reducir la dependencia de mensajes y llamadas para realizar coordinaciones básicas.
+* Implementar una comunicación más rápida y organizada entre conductores y clientes.
+* Automatizar confirmaciones y avisos para reducir mensajes innecesarios.
+* Permitir que los clientes confirmen información sin necesidad de comunicarse constantemente con el conductor.
+* Gestionar horarios, rutas, datos y avisos importantes en una sola plataforma.
+* Crear alertas simples que permitan al conductor conocer información importante sin distraerse.
+* Reducir la dependencia de mensajes y llamadas para realizar coordinaciones básicas.
+
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** La coordinación por mensajería dispersa genera interrupciones y distracciones al conductor durante la ruta.
+* **Prioridad:** Reducir llamadas y mensajes manuales mediante estados de recorrido y confirmaciones estructuradas en el alcance base (MVP).
+* **Decisión:** Priorizar vistas de operación rápida y registro de abordaje/paradas sin exigir interacción constante por chat durante el traslado.
+
 ---
 
 #### Entrevista 2: 
@@ -842,40 +839,48 @@ También demuestra preocupación por hacer bien su trabajo y porque los traslado
 
 #### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
-Jairo Douglas tiene 28 años de edad, trabaja como conductor privado para un colegio y por sus tardes libres se dedica al taxeo. Actualmente solo vive con su pareja y sin hijos. Por el momento se guia bastante por las rutas debido a sus años de experiencia pero si ubica que necesita una herramienta externa para manejar bien sus horarios, disponibilidad y ser más organizado
+##### Características Objetivas y Entorno
 
-#### Herramientas, Tecnología y Canales de Interacción
+Jairo Douglas tiene 28 años de edad, trabaja como conductor privado para un colegio y por sus tardes libres se dedica al servicio de taxi. Actualmente vive con su pareja y no tiene hijos. Por el momento se guía bastante por las rutas debido a su experiencia, pero reconoce que necesita una herramienta externa para manejar mejor sus horarios, disponibilidad y organización.
 
-- WhatsApp como canal de comunicación con los padres
-- Smartphone como dispositivo principal de trabajo para anotar la lista de alumnos
--Lista de alumnos basado a mano
--Uso de Google Maps 
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Características Subjetivas y Personalidad
+* WhatsApp como canal de comunicación con los padres.
+* Smartphone como dispositivo principal de trabajo para consultar y anotar la lista de alumnos.
+* Lista de alumnos anotada a mano.
+* Uso de Google Maps para desplazamientos.
 
-- No requiere mucho de mapas pero si saber la situación de las rutas(tráfico,etc)
-- Prefiere una herramienta externa rápida
-- Es muy aficionado a la tecnología junto con su pareja
-- Tiene días atareados ya que se dedica completamente al servicio de su vhículo
+##### Características Subjetivas y Personalidad
 
-#### Pain Points Detectados
+* Se enfoca más en la situación de las rutas (tráfico, incidencias) que en mapas complejos.
+* Prefiere una herramienta externa rápida y práctica.
+* Tiene afinidad por el uso de tecnología junto con su pareja.
+* Mantiene jornadas cargadas debido a la operación diaria de su vehículo.
 
-- No cuenta con una manera rápida de contactar a los padres sin detener el vehículo
-- Estar al tanto de la lista de alumnos
-- Falta de información sobre el estado de las rutas
-- Pérdida de tiempo de que le cancelen la ruta o el servicio por demora
+##### Pain Points Detectados
 
-#### Oportunidades Identificadas
+* Falta de un medio rápido para contactar a los padres sin detener el vehículo.
+* Gestión manual del control de la lista de alumnos.
+* Falta de información oportuna sobre el estado de las rutas e incidencias.
+* Pérdida de tiempo cuando se cancelan o alteran rutas por demoras.
 
-- Ve un potencial válido en la propuesta mostrada
-- Quiere poder ver con facilidad los accidentes o incidentes en las rutas
-- Quiere listar a los alumnos de manera rápida y eficaz
-- Le emociona una solución tecnológica 
+##### Oportunidades Identificadas
 
-#### Validación del Arquetipo
+* Valora el potencial de la propuesta presentada.
+* Busca registrar y visualizar con facilidad incidentes o novedades en las rutas.
+* Requiere listar y gestionar a los alumnos de forma rápida y ordenada.
+* Muestra apertura hacia una solución digital que ordene su operación.
 
-Se puede validar que el entrevistado cumple perfectamente con el arquetipo conductor y sirve perfectamente para moldear las user personas que Kidtrack necesita.
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** Las listas manuales y la falta de registro rápido de incidencias dificultan el control diario del conductor.
+* **Prioridad:** Contar con *checklist* digital de abordaje, gestión estructurada de alumnos/rutas y reporte simple de incidencias en el MVP.
+* **Decisión:** Diseñar flujos de registro ágiles que reduzcan el papel y el tiempo de coordinación antes y durante cada viaje.
+
+##### Validación del Arquetipo
+
+El entrevistado cumple con el perfil del segmento de **Conductor** y aporta insumos útiles para definir los flujos operativos de KidTrack.
+
 #### Entrevista 3: 
 
 | Campo                          | Detalle                                                                                                                                                                                         |
@@ -897,70 +902,59 @@ Se puede validar que el entrevistado cumple perfectamente con el arquetipo condu
 
 #### Resumen Descriptivo de la Entrevista
 
-#### Características Objetivas y Entorno
+##### Características Objetivas y Entorno
 
 Carla Peláez es una madre de familia de 38 años residente en el distrito de Santiago de Surco. Vive con su esposo y sus cuatro hijos, de los cuales dos utilizan actualmente servicio de transporte escolar. Representa a familias urbanas con alta responsabilidad logística diaria, donde el traslado escolar cumple un rol clave para compatibilizar horarios familiares, laborales y educativos.
 
-El transporte escolar forma parte importante de su rutina diaria, ya que permite asegurar la asistencia puntual de sus hijos al centro educativo.
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Herramientas, Tecnología y Canales de Interacción
+Actualmente utiliza herramientas informales para coordinar el traslado:
 
-Actualmente utiliza herramientas informales para operar:
+* WhatsApp como canal de comunicación con los conductores.
+* Smartphone como dispositivo principal de consulta y comunicación.
 
-- WhatsApp como canal de comunicación con los conductores
-- Smartphone como dispositivo principal de trabajo
+El uso del teléfono móvil evidencia familiaridad con aplicaciones digitales cotidianas.
 
-El uso del teléfono móvil es la herramienta principal por lo que se evidencia familiaridad con aplicaciones digitales de uso cotidiano.
-
-#### Características Subjetivas y Personalidad
+##### Características Subjetivas y Personalidad
 
 A partir de sus respuestas, se identifica un perfil:
 
-- Protector y orientado al bienestar familiar
-- Preventivo frente a riesgos externos
-- Receptivo a herramientas digitales útiles
-- Sensible a la falta de información
-- Altamente motivado por la seguridad de sus hijos
+* Protector y orientado al bienestar familiar.
+* Preventivo frente a riesgos externos.
+* Receptivo a herramientas digitales útiles.
+* Sensible a la falta de información oportuna.
+* Motivado por la seguridad de sus hijos.
 
-#### Pain Points Detectados
+##### Pain Points Detectados
 
 Durante la entrevista se identificaron preocupaciones relevantes:
 
-- Angustia cuando la movilidad se retrasa
-- Ansiedad cuando no llega la confirmación del colegio
-- Falta de visibilidad en tiempo real durante el trayecto
-- Dependencia de terceros para validar información
-- Percepción de inseguridad en el contexto actual de transporte urbano
-- Menor confianza cuando la movilidad no pertenece directamente al colegio
+* Angustia cuando la movilidad se retrasa.
+* Ansiedad cuando no llega confirmación del traslado o llegada al colegio.
+* Falta de visibilidad estructurada durante el trayecto.
+* Dependencia de mensajes o terceros para validar información.
+* Percepción de inseguridad en el transporte urbano.
+* Mayor cautela cuando el servicio no pertenece directamente al colegio.
 
-Estos puntos reflejan una necesidad clara de trazabilidad, confianza y comunicación inmediata.
+##### Oportunidades Identificadas
 
-#### Oportunidades Identificadas
+Carla mostró aceptación hacia una plataforma digital que le permita:
 
-Carla mostró alta aceptación hacia una plataforma digital que le permita:
+* Consultar el estado del trayecto y paradas del vehículo (con rastreo GPS en tiempo real reservado para planes superiores).
+* Conocer si ocurrió algún inconveniente o incidencia durante el recorrido.
+* Contar con confirmación de abordaje y llegada.
+* Reducir la incertidumbre diaria y fortalecer la confianza en el servicio.
 
-- Ver la ruta del vehículo en tiempo real
-- Conocer si ocurrió algún inconveniente durante el trayecto
-- Recibir confirmación automática de llegada
-- Saber la ubicación permanente de sus hijos
-- Reducir ansiedad e incertidumbre diaria
-- Incrementar confianza en el servicio contratado
+##### Hallazgos, Prioridades y Decisiones
 
-Para Carla, el atributo más importante para sentirse tranquila es:
+* **Hallazgo clave:** La ausencia de confirmaciones de abordaje y estado del viaje genera ansiedad en apoderados con múltiples obligaciones diarias.
+* **Prioridad:** Proveer una vista clara del estado del trayecto, paradas, registro de abordaje e incidencias en el alcance base (MVP), dejando el GPS continuo para planes superiores.
+* **Decisión:** Priorizar la visibilidad del estado del recorrido y la trazabilidad por etapa antes de depender de monitoreo continuo avanzado.
 
-“Saber en dónde está en todo momento”.
+##### Validación del Arquetipo
 
-#### Validación del Arquetipo
+Los datos recolectados respaldan los supuestos del segmento **Padre de Familia / Apoderado** en KidTrack, confirmando el énfasis en seguridad, trazabilidad y reducción de incertidumbre.
 
-Los datos recolectados en esta entrevista validan los supuestos definidos para el segmento Padre de Familia dentro del proyecto KidTrack. Se confirma que este segmento prioriza:
-
-- Seguridad del estudiante
-- Monitoreo en tiempo real
-- Alertas automáticas
-- Comunicación confiable
-- Reducción de ansiedad durante el traslado escolar
-
-Asimismo, respalda los objetivos del Impact Mapping relacionados con generar tranquilidad, confianza y visibilidad operacional para las familias usuarias.
 ---
 
 #### Entrevista 4: 
@@ -980,67 +974,56 @@ Asimismo, respalda los objetivos del Impact Mapping relacionados con generar tra
 
  ![foto](./assets/images/Chapter2/Entrevista4.png) 
 
-### Resumen Descriptivo de la Entrevista
+#### Resumen Descriptivo de la Entrevista
 
-El entrevistado es **Edgar Alfonso Su**, de 56 años, residente en el distrito de Santiago de Surco. Tiene un hijo de 10 años que asiste al colegio y utiliza el servicio de movilidad escolar privada de lunes a viernes. Por las mañanas, Edgar prepara al menor con su lonchera y baja a la recepción de su edificio para entregarlo a la van. Su mayor dolor es la incertidumbre durante el trayecto: no sabe dónde está la unidad en tiempo real, teme por accidentes viales o demoras y debe asumir que todo salió bien si no recibe llamadas de emergencia en un lapso de 30 a 40 minutos. Considera indispensable y lógico contar con una herramienta similar a las apps de taxi (Uber, Yango) para monitorear el recorrido y tener la confirmación de llegada a salvo.
+El entrevistado es **Edgar Alfonso Su**, de 56 años, residente en Santiago de Surco. Tiene un hijo de 10 años que asiste al colegio y utiliza movilidad escolar privada de lunes a viernes. Por las mañanas acompaña al menor hasta la recepción del edificio para su recojo y coordina la recepción por la tarde. Su principal fricción es la incertidumbre durante el recorrido ante posibles retrasos o incidentes sin aviso oportuno, por lo que valora contar con trazabilidad del viaje, confirmaciones de llegada y visibilidad de la información del servicio.
 
----
+##### Características Objetivas y Entorno
 
-### Características Objetivas y Entorno
+* **Nombre completo:** Edgar Alfonso Su Llaque.
+* **Edad:** 56 años.
+* **Lugar donde vive:** Santiago de Surco, Lima (departamento en edificio).
+* **Situación familiar:** Un hijo menor de 10 años y una mascota.
+* **Contexto de la actividad:** Rutina diaria de lunes a viernes en los horarios de ingreso y salida escolar.
+* **Recursos y condiciones del servicio:** Contrata movilidad escolar recomendada tras verificar condiciones del vehículo y tarifa mensual.
 
-* **Nombre completo:** Edgar Alfonso Su
-* **Edad:** 56 años
-* **Lugar donde vive:** Santiago de Surco, Lima (vive en departamento en edificio)
-* **Situación familiar:** Divorciado, un hijo menor de 10 años y una mascota
-* **Contexto de la actividad:** Rutina diaria de lunes a viernes; prepara la lonchera en la mañana, baja a recepción a esperar el transporte y coordina la recepción por la tarde
-* **Recursos y condiciones del servicio:** Contrató a una transportista recomendada durante la matrícula del colegio tras verificar personalmente la unidad, la capacidad de pasajeros y la tarifa mensual
+##### Herramientas, Tecnología y Canales de Interacción
 
----
+* **Dispositivos:** Celular inteligente (smartphone).
+* **Aplicaciones y plataformas:** Aplicaciones de movilidad, banca móvil y pagos digitales.
+* **Canales de comunicación:** Llamadas telefónicas y WhatsApp con el conductor; comunicados del colegio.
+* **Uso digital:** Familiarizado con aplicaciones móviles para gestiones cotidianas.
 
-### Herramientas, Tecnología y Canales de Interacción
+##### Características Subjetivas y Personalidad
 
-* **Dispositivos:** Celular inteligente (smartphone), utilizado continuamente durante el día
-* **Aplicaciones y plataformas:** Uber, Yango, aplicaciones bancarias y de pagos móviles
-* **Canales de comunicación:** Llamadas telefónicas y WhatsApp/mensajería directa con la conductora; avisos del colegio ante faltas
-* **Uso digital:** Acostumbrado a resolver trámites cotidianos, pagos y transporte mediante aplicaciones móviles sin necesidad de efectivo
+* **Prioridades:** Puntualidad y seguridad del menor.
+* **Preocupaciones:** Posibles retrasos sin aviso previo o eventualidades durante el trayecto.
+* **Sensación de control:** Percibe pérdida de visibilidad directa una vez que el estudiante sube al vehículo.
+* **Toma de decisiones:** Valora referencias formales, revisión previa del servicio y comunicación clara.
 
----
+##### Pain Points Detectados
 
-### Características Subjetivas y Personalidad
+* Falta de visibilidad estructurada sobre el avance del trayecto y las paradas.
+* Incertidumbre cuando hay demoras por tráfico o cambios sin notificación previa.
+* Avisos tardíos o reactivos sobre alteraciones en el recorrido.
+* Preocupación por el cumplimiento y respaldo del servicio de transporte.
 
-* **Prioridades:** Puntualidad estricta y seguridad física del menor
-* **Preocupaciones:** Posibilidad de siniestros viales y demoras que no le sean notificadas a tiempo
-* **Sensación de control:** Manifiesta desasosiego al admitir que una vez que el niño sube a la movilidad, la situación «escapa de sus manos»
-* **Hábito ante la falta de noticias:** Adopta la regla pasiva de que «la ausencia de llamadas en 30-40 minutos equivale a que llegó bien»
-* **Toma de decisiones:** Evalúa recomendaciones escolares formales, revisión visual de la unidad y estado legal de la misma antes de elegir el servicio
+##### Oportunidades Identificadas
 
----
+* **Visibilidad de trayecto y paradas:** Consulta clara del estado del recorrido y paradas programadas (con rastreo GPS en tiempo real en planes superiores).
+* **Confirmaciones de estado:** Registro de abordaje y llegada para reducir la espera a ciegas.
+* **Registro de incidencias y avisos:** Canal ordenado para reportar retrasos o novedades del viaje.
+* **Información centralizada:** Acceso ordenado a los datos de la ruta y del servicio.
 
-### Pain Points Detectados
+##### Hallazgos, Prioridades y Decisiones
 
-* **Falta de visibilidad del trayecto:** No tiene ningún medio para saber la ubicación geográfica del vehículo en tiempo real.
-* **Incertidumbre y zozobra:** No saber si un retraso se debe al tráfico habitual o a un incidente grave genera angustia.
-* **Avisos reactivos:** El transportista comunica cambios de ruta o retrasos con poca anticipación o recién al llegar al punto de recojo.
-* **Temor por el estado de las unidades:** Desconfianza hacia movilidades escolares antiguas que circulan sin revisiones técnicas óptimas ni SOAT vigente.
+* **Hallazgo clave:** La espera sin confirmación de eventos clave del viaje genera preocupación ante demoras o cambios de ruta.
+* **Prioridad:** Incluir en el MVP la visualización de paradas, el *checklist* de abordaje y el registro de incidencias, manteniendo el rastreo GPS continuo para planes superiores.
+* **Decisión:** Reforzar la claridad de los estados del viaje y la trazabilidad del abordaje en la vista de consulta.
 
----
+##### Validación del Arquetipo
 
-### Oportunidades Identificadas
-
-* **Trazabilidad GPS en vivo:** Mapa interactivo con la ruta en tiempo real del vehículo, replicando el modelo de Uber/Yango.
-* **Notificaciones de estado automáticas:** Alertas push al momento de salida, recojo en casa y entrega efectiva en la puerta del colegio.
-* **Transparencia y ficha técnica:** Visualización directa dentro del perfil del chofer de SOAT, revisiones técnicas y capacidad autorizada de la van.
-* **Alertas preventivas de demora:** Avisos automáticos si la unidad presenta más de 10 o 15 minutos de retraso por congestión vehicular.
-
----
-
-### Validación del Arquetipo
-
-El entrevistado valida de forma directa el arquetipo de **Padre de Familia Usuario de Movilidad Escolar**:
-* Depende operativamente del transporte escolar diario por comodidad y tiempos.
-* Posee familiaridad y destreza con smartphones y apps de geolocalización.
-* Sufre la falta de información como una fuente continua de estrés matutino y vespertino.
-* Demuestra alta disposición e interés hacia la adopción de una solución digital que brinde monitoreo y confirmaciones automáticas de llegada.
+El entrevistado valida el perfil de **Padre de Familia / Apoderado**, mostrando disposición a adoptar una plataforma que brinde mayor claridad y respaldo en el traslado escolar.
 
 ---
 
@@ -1062,43 +1045,52 @@ El entrevistado valida de forma directa el arquetipo de **Padre de Familia Usuar
  ![foto](./assets/images/Chapter2/Entrevista5.png) 
 
 #### Resumen Descriptivo de la Entrevista
-Entrevista de validación de usuario realizada por Nickolas Ramírez a Máximo Quevedo, padre de familia residente en Lima, orientada a identificar necesidades, puntos de fricción y disposición de adopción de una plataforma móvil para el monitoreo y gestión de movilidad escolar privada.
 
-#### Características Objetivas y Entorno
+Entrevista de validación realizada por Nickolas Ramírez a Máximo Quevedo, padre de familia residente en Lima, orientada a identificar necesidades, puntos de fricción y disposición de adopción de KidTrack para el monitoreo y gestión de movilidad escolar privada.
+
+##### Características Objetivas y Entorno
+
 * **Hijo a cargo:** Padre de un niño de 7 años en edad escolar.
-* **Ubicación y desplazamientos:** Reside y transita en Lima; utiliza arterias congestionadas como la Av. Javier Prado.
-* **Tiempos de traslado:** Llevar al menor al colegio y luego dirigirse al centro de trabajo le tomaba cerca de 1 hora de trayecto; contratar movilidad escolar reduce su traslado directo a ~40 minutos.
-* **Entorno laboral:** Trabajo de oficina analítico que demanda alta concentración (elaboración de reportes exhaustivos, informes y análisis de costos).
+* **Ubicación y desplazamientos:** Reside y se desplaza en Lima (ej. corredores como Av. Javier Prado).
+* **Tiempos de traslado:** El uso de transporte escolar reduce los tiempos de traslado frente a gestionar el recorrido por cuenta propia en horas congestionadas.
+* **Entorno laboral:** Jornada laboral de oficina con alta exigencia de concentración.
 
-#### Herramientas, Tecnología y Canales de Interacción
-* **Canales actuales:** Coordinación mediante WhatsApp y llamadas telefónicas tradicionales tanto con el transportista como con el colegio.
-* **Referentes tecnológicos:** Familiarizado con el uso habitual de aplicaciones bancarias y financieras para supervisión y trazabilidad de transacciones.
-* **Preferencia de interacción:** Notificaciones push en segundo plano (estilo alertas transaccionales), descartando la necesidad de supervisar activamente una pantalla con mapa en vivo durante la jornada laboral.
+##### Herramientas, Tecnología y Canales de Interacción
 
-#### Características Subjetivas y Personalidad
-* **Perfil:** Analítico, pragmático, enfocado en la eficiencia de tiempos y altamente receptivo a soluciones tecnológicas modernas.
-* **Postura frente a la innovación:** Considera indispensable la modernización digital en la era actual; afirma que descartaría a prestadores de servicio que rehúsen adaptarse.
-* **Factores emocionales:** Prioriza la tranquilidad y la certidumbre; experimenta angustia ante la falta de comunicación sobre el paradero o bienestar del menor.
+* **Canales actuales:** WhatsApp y llamadas telefónicas con el conductor y el colegio.
+* **Referentes tecnológicos:** Uso habitual de aplicaciones digitales y financieras para seguimiento ordenado.
+* **Preferencia de interacción:** Prefiere información puntual y clara sobre hitos del recorrido sin necesidad de revisar un mapa continuo durante su jornada laboral.
 
-#### Pain Points Detectados
-* **Falta de visibilidad y trazabilidad en tiempo real:** Desconocimiento de la hora exacta de llegada o aproximación a la vivienda.
-* **Ausencia de comunicación ante contingencias:** Ante un retraso de 20 minutos por congestión vehicular, no obtuvo respuesta ni del conductor ni de la dirección escolar, provocando preocupación por accidentes o incidentes de seguridad.
-* **Desorganización financiera:** Cobros y acuerdos coordinados por mensajería informal sujetos a confusiones, desfases de montos y carencia de un historial consolidado.
-* **Fricción al reportar novedades:** La notificación manual por chat para avisar que el alumno no asistirá demanda tiempo y está expuesta a omisiones o lecturas tardías del conductor.
+##### Características Subjetivas y Personalidad
 
-#### Oportunidades Identificadas
-* **Alertas automáticas de hitos clave:** Notificaciones instantáneas y pasivas de eventos relevantes ("menor a bordo", "llegada confirmada al colegio").
-* **Módulo centralizado de pagos e historial:** Registro ordenado y auditable de cobros mensuales, acuerdos tarifarios y fechas de pago en la misma interfaz.
-* **Botón de ausencia en un clic:** Mecanismo anticipado (ej. la noche previa) para registrar inasistencias sin requerir redacción de mensajes ni generar paradas innecesarias.
-* **Contactos de emergencia delegados:** Configuración de usuarios secundarios autorizados para recibir avisos y alertas cuando el tutor principal se encuentre inubicable.
+* **Perfil:** Pragmático, orientado a la eficiencia del tiempo y receptivo a soluciones digitales.
+* **Postura frente a la innovación:** Valora la digitalización del servicio frente a la coordinación informal.
+* **Factores emocionales:** Busca tranquilidad y certeza sobre el traslado de su hijo sin interrupciones innecesarias.
 
-#### Validación del Arquetipo
-* **Arquetipo validado:** *Padre profesional urbano, optimizador de tiempo y dependiente de canales digitales*.
-* **Fit producto-usuario:** Validación alta y explícita; el usuario confirma que cambiaría de transportista si este se negara a implementar un sistema de monitoreo digital y respaldaría una solución que sustituya la informalidad de la mensajería tradicional.
+##### Pain Points Detectados
+
+* Falta de trazabilidad clara sobre el avance del traslado y la llegada.
+* Poca comunicación o demora en respuestas ante retrasos por congestión vehicular.
+* Coordinación dispersa por mensajería informal, propensa a omisiones o malentendidos.
+* Fricción para reportar ausencias o novedades de forma anticipada y ordenada.
+
+##### Oportunidades Identificadas
+
+* **Trazabilidad por hitos del viaje:** Visualización clara de abordaje, paradas y estado del recorrido en el MVP (con GPS en tiempo real en planes superiores).
+* **Registro ordenado de incidencias y novedades:** Canal estructurado para dejar constancia de retrasos o eventos del trayecto.
+* **Centralización de información operativa:** Historial y datos organizados en un solo entorno.
+
+##### Hallazgos, Prioridades y Decisiones
+
+* **Hallazgo clave:** Los apoderados con jornadas laborales exigentes necesitan información clara por hitos del recorrido y avisos ante incidencias más que monitoreo manual constante.
+* **Prioridad:** Consolidar el *checklist* de abordaje, el estado del trayecto, las paradas y el registro de incidencias dentro del alcance base del MVP.
+* **Decisión:** Mantener una vista limpia y directa del estado del viaje para el apoderado, reservando el seguimiento GPS en tiempo real para planes superiores.
+
+##### Validación del Arquetipo
+
+El entrevistado valida el arquetipo de **Padre de Familia / Apoderado** urbano que busca orden, trazabilidad y menor fricción comunicacional en el transporte escolar.
+
 ---
-
-
-
 
 ### 2.2.3. Análisis de entrevistas
 
@@ -1252,9 +1244,9 @@ A partir de esta primera entrevista, se puede observar que el padre de familia b
 
 ### 2.3. Needfinding
 #### 2.3.1. User Personas
-En esta sección se presentan los arquetipos de usuario diseñados para representar los segmentos objetivo de **KidTrack**: el conductor de transporte escolar independiente y el padre de familia/apoderado.
+En esta sección se presentan los arquetipos de usuario diseñados para representar los segmentos objetivo de **KidTrack** (padres de familia/apoderados y transportistas/conductores), enmarcados dentro de los roles operativos del sistema (**Administrador**, **Conductor** y **Apoderado**).
 
-La elaboración de estas fichas es el resultado de una síntesis detallada entre el análisis de la competencia y el proceso de Needfinding. Se han identificado características críticas como la alta dependencia de herramientas informales (como grupos de WhatsApp y llamadas telefónicas durante la conducción), la ansiedad generada en los padres por la incertidumbre del tráfico en Lima y la necesidad operativa de profesionalizar y digitalizar un sector mayoritariamente no estructurado.
+La elaboración de estas fichas es el resultado de una síntesis detallada entre el análisis de la competencia y el proceso de *Needfinding*. Se han identificado características críticas como la alta dependencia de herramientas informales (como grupos de WhatsApp y llamadas telefónicas durante la conducción), la ansiedad generada en los apoderados por la incertidumbre del tráfico en Lima y la necesidad operativa de profesionalizar y digitalizar un sector mayoritariamente no estructurado.
 
 #### Persona 1: Drivers
 
@@ -1267,11 +1259,11 @@ La elaboración de estas fichas es el resultado de una síntesis detallada entre
 ![Padre - Fernando Nery](assets/images/Chapter2/Fernando%20Nery%20Segmento.png)
 
 #### 2.3.2. User Task Matrix
-En esta sección se presenta la matriz de tareas de usuario, la cual consolida las actividades fundamentales que tanto el conductor (Arturo Núñez) como el padre de familia (Fernando Nery) ejecutan para asegurar un traslado escolar exitoso.
+En esta sección se presenta la matriz de tareas de usuario, la cual consolida las actividades fundamentales que tanto el conductor (**Arturo Núñez**) como el padre de familia/apoderado (**Fernando Nery**) ejecutan para asegurar un traslado escolar exitoso, junto con las tareas de gestión administrativa que en la plataforma corresponden al rol de **Administrador**.
 
-Es importante destacar que estas tareas representan necesidades y procesos intrínsecos del servicio que existen independientemente de la presencia de una solución de software; el objetivo de **KidTrack** es optimizar y digitalizar estas interacciones para reducir la carga operativa, las distracciones al volante y la incertidumbre.
+Es importante destacar que estas tareas representan necesidades y procesos intrínsecos del servicio que existen independientemente de la presencia de una solución de software; el objetivo de **KidTrack** es optimizar y digitalizar estas interacciones para reducir la carga operativa, las distracciones al volante y la incertidumbre dentro del alcance base del MVP.
 
-| Tarea (*User Task*) | Conductor - Frecuencia | Conductor - Importancia | Padre - Frecuencia | Padre - Importancia |
+| Tarea (*User Task*) | Conductor - Frecuencia | Conductor - Importancia | Padre / Apoderado - Frecuencia | Padre / Apoderado - Importancia |
 | :--- | :---: | :---: | :---: | :---: |
 | Verificar lista de asistencia de alumnos | Alta | Alta | N/A | N/A |
 | Identificar alumnos en el punto de recojo | Alta | Alta | N/A | N/A |
@@ -1294,13 +1286,13 @@ Es importante destacar que estas tareas representan necesidades y procesos intr�
 Tras el análisis de la matriz, se desprenden las siguientes conclusiones clave sobre el comportamiento y necesidades de los segmentos:
 
 * **Coincidencias en Tareas Críticas:** Existe una convergencia total en las tareas de *"Confirmar abordaje"*, *"Confirmar llegada"* y *"Registrar entrega"*. Para ambos segmentos, estas acciones representan la columna vertebral de la confianza en el servicio, manteniendo una importancia **Crítica** debido a que involucran directamente la seguridad e integridad del menor.
-* **Diferencias de Rol:** La carga operativa de planificación y ejecución (verificación de listas y organización de rutas) recae exclusivamente en el conductor. Por el contrario, el padre de familia se enfoca en tareas de supervisión pasiva como *"Monitorear el progreso"*, la cual mantiene una frecuencia alta debido a la ansiedad constante que genera la congestión vehicular en la ciudad.
-* **Gestión de Incidencias:** Se observa que tareas como *"Reportar incidencias"* tienen una frecuencia baja, pero su importancia es **Crítica**. Esto valida la necesidad de que **KidTrack** ofrezca canales de notificación prioritarios e instantáneos que garanticen que, ante un imprevisto, la información fluya sin errores ni demoras.
-* **Fricción en la Comunicación:** La tarea de *"Notificar retrasos"* es de frecuencia media para el conductor pero de importancia crítica para el padre, lo que resalta el mayor punto de fricción actual: la necesidad de información automatizada en tiempo real para reducir el estrés parental sin distraer al conductor mientras maneja.
+* **Diferencias de Rol:** La carga operativa de planificación y ejecución (verificación de listas y organización de rutas) recae en el conductor y en la gestión administrativa del servicio (**Administrador**). Por el contrario, el padre de familia o **Apoderado** se enfoca en tareas de seguimiento como *"Monitorear el progreso"* y *"Consultar el estado actual del servicio"*, las cuales tienen alta frecuencia debido a la congestión vehicular en la ciudad.
+* **Gestión de Incidencias:** Se observa que tareas como *"Reportar incidencias"* tienen una frecuencia baja, pero su importancia es **Crítica**. Esto valida la necesidad de que **KidTrack** ofrezca canales de notificación prioritarios y claros que garanticen que, ante un imprevisto, la información fluya sin errores ni demoras.
+* **Fricción en la Comunicación:** La tarea de *"Notificar retrasos"* es de frecuencia media para el conductor pero de importancia crítica para el apoderado, lo que resalta el mayor punto de fricción actual: la necesidad de avisos estructurados y registro oportuno en el alcance base (MVP) para reducir el estrés del apoderado sin distraer al conductor mientras maneja, reservando el rastreo GPS continuo en tiempo real para planes superiores.
 
 #### 2.3.3. User Journey Mapping
 
-En esta sección se presentan los **User Journey Maps** en versión *As-Is* correspondientes a los dos segmentos objetivo definidos previamente: el conductor de transporte escolar independiente (**Arturo Núñez**) y el padre de familia/apoderado (**Fernando Nery**). 
+En esta sección se presentan los **User Journey Maps** en versión *As-Is* correspondientes a los dos segmentos objetivo definidos previamente: el conductor de transporte escolar (**Arturo Núñez**) y el padre de familia/apoderado (**Fernando Nery**).
 
 El propósito de este mapeo es comprender a fondo la experiencia actual del servicio de transporte escolar en Lima, identificando emociones, fricciones operativas, puntos críticos de comunicación y oportunidades de mejora antes de la implementación de **KidTrack**. A continuación, se detallan los mapas del viaje del usuario vinculando sus objetivos y puntos de dolor con cada etapa del proceso tradicional.
 
@@ -1328,7 +1320,7 @@ En esta sección se presenta el análisis de empatía realizado para nuestros se
 
 ### 2.4. Big Picture Event Storming
 
-En esta sección, se presenta el desarrollo y los resultados de la sesión de **Big Picture Event Storming** realizada por el equipo para el proyecto **KidTrack**. Este proceso consistió en una sesión colaborativa de modelado dirigida al dominio, donde el equipo se enfocó en comprender el ecosistema del negocio de movilidad escolar de manera integral.
+En esta sección se presenta el desarrollo y los resultados de la sesión de **Big Picture Event Storming** realizada por el equipo para el proyecto **KidTrack**. Este proceso consistió en una sesión colaborativa de modelado dirigida al dominio, donde el equipo se enfocó en comprender el ecosistema del negocio de movilidad escolar de manera integral.
 
 A través de esta dinámica, se logró plasmar los eventos significativos y sus interrelaciones, construyendo una primera aproximación visual de alto nivel que explora el *landscape* completo del negocio.
 
@@ -1339,24 +1331,24 @@ URL: [https://miro.com/welcomeonboard/...](https://miro.com/welcomeonboard/YUlZT
 
 ### 2.5. Ubiquitous Language
 
-En esta sección se presenta el glosario de términos de negocio utilizados dentro del dominio del sistema **KidTrack**. La definición de este Lenguaje Ubicuo asegura una comunicación clara y sin ambigüedades entre los miembros del equipo de desarrollo, los interesados del proyecto y los usuarios del sistema.
+En esta sección se presenta el glosario de términos de negocio utilizados dentro del dominio del sistema **KidTrack**. La definición de este Lenguaje Ubicuo asegura una comunicación clara y sin ambigüedades entre los miembros del equipo de desarrollo, los interesados del proyecto y los usuarios del sistema, diferenciando cuando aplique las capacidades base del MVP frente a planes superiores o etapas futuras.
 
 | Term (English) | Equivalente en Español | Definición |
 | :--- | :--- | :--- |
 | **Administrator** | Administrador | Persona o entidad responsable de la gestión operativa del servicio de movilidad escolar. Administra usuarios, rutas, vehículos, estudiantes y suscripciones. |
 | **Driver** | Conductor | Responsable de operar la unidad de transporte escolar y ejecutar el viaje diario. Registra eventos como inicio de trayecto, abordaje, incidencias y cierre de ruta. |
-| **Parent / Guardian** | Padre de familia / Tutor / Apoderado | Usuario final que monitorea el recorrido del estudiante, recibe notificaciones y valida la seguridad del servicio. |
+| **Parent / Guardian** | Padre de familia / Tutor / Apoderado | Usuario final que consulta el estado del recorrido del estudiante, recibe notificaciones y valida la seguridad del servicio. |
 | **Student** | Estudiante / Alumno | Beneficiario del servicio de transporte escolar. Su estado de abordaje, traslado y entrega representa el núcleo operativo del sistema. |
 | **Visitor** | Visitante | Usuario no registrado que accede a la Landing Page para conocer el servicio, consultar precios o solicitar una demostración. |
 | **Subscription** | Suscripción | Acuerdo comercial que habilita el acceso a la plataforma **KidTrack** según un plan contratado y vigente. |
-| **Plan** | Plan | Oferta comercial (*Basic*, *Intermediate*, *Premium*) que determina funcionalidades, límites operativos y capacidad de uso del sistema. |
+| **Plan** | Plan | Oferta comercial (**Básico**, **Intermedio**, **Completo**) que determina funcionalidades, límites operativos y capacidad de uso del sistema. |
 | **Billing Cycle** | Ciclo de facturación | Periodo de tiempo en el que se cobra y renueva la suscripción del cliente (mensual o anual). |
 | **Payment** | Pago | Transacción económica realizada por el Administrador para activar o renovar una suscripción. |
 | **Invoice** | Factura / Comprobante | Documento emitido luego de un pago exitoso como constancia de la transacción realizada. |
 | **Route** | Ruta | Definición logística que incluye origen, destino, paradas y secuencia del recorrido escolar. |
 | **Stop** | Parada | Punto físico autorizado donde el vehículo recoge o entrega estudiantes. |
-| **Checkpoint** | Punto de control | Referencia geográfica dentro de la ruta utilizada para validar avance y calcular tiempos estimados. |
-| **Trip / Journey** | Viaje / Trayecto | Ejecución en tiempo real de una ruta programada en una fecha y horario determinados. |
+| **Checkpoint** | Punto de control | Referencia dentro de la ruta utilizada para validar avance y estimar tiempos de recorrido. |
+| **Trip / Journey** | Viaje / Trayecto | Ejecución de una ruta programada en una fecha y horario determinados, con registro de estados e incidencias. |
 | **Scheduled Trip** | Viaje programado | Viaje previamente configurado para una fecha, conductor, vehículo y ruta específica. |
 | **Boarding** | Abordaje | Acción física y registro digital del momento en que el estudiante sube al vehículo. |
 | **Boarding Status** | Estado de abordaje | Estado operativo del estudiante durante el viaje (*Boarded*, *Absent*, *Delivered*, *Pending*). |
@@ -1368,21 +1360,21 @@ En esta sección se presenta el glosario de términos de negocio utilizados dent
 | **Vehicle Assignment** | Asignación de vehículo | Acción mediante la cual una unidad queda vinculada a una ruta o viaje programado. |
 | **Manifest** | Manifiesto | Lista oficial de estudiantes asignados a una ruta o grupo para control operativo y asistencia. |
 | **Group** | Grupo | Conjunto de estudiantes relacionados a una ruta, zona o servicio común. |
-| **Live Tracking** | Monitoreo en tiempo real | Visualización dinámica de la ubicación actual del vehículo durante el viaje. |
-| **ETA (Estimated Time of Arrival)** | Tiempo estimado de llegada | Predicción del tiempo restante para llegar a una parada o destino. |
+| **Live Tracking** | Monitoreo en tiempo real | Visualización continua de la ubicación del vehículo durante el viaje (correspondiente al plan **Completo** / fases superiores). |
+| **ETA (Estimated Time of Arrival)** | Tiempo estimado de llegada | Estimación del tiempo restante para llegar a una parada o destino según el avance del trayecto. |
 | **Incident** | Incidente | Evento no planificado reportado durante el trayecto, como retrasos, tráfico, avería o emergencia. |
 | **Delay** | Retraso | Desviación del horario esperado del viaje respecto a la planificación original. |
 | **Emergency Alert** | Alerta de emergencia | Notificación prioritaria generada ante una situación crítica que requiere atención inmediata. |
 | **Notification** | Notificación | Comunicación automática enviada al usuario sobre eventos relevantes del servicio. |
-| **Push Notification** | Notificación push | Mensaje inmediato enviado al dispositivo móvil del usuario. |
-| **Announcement** | Comunicado | Mensaje masivo emitido por la administración hacia padres o usuarios registrados. |
+| **Push Notification** | Notificación push | Mensaje inmediato enviado al dispositivo móvil o canal de aviso del usuario. |
+| **Announcement** | Comunicado | Mensaje masivo emitido por la administración hacia padres o apoderados registrados. |
 | **Dashboard** | Panel de control | Vista de gestión donde el Administrador monitorea operaciones, métricas y configuraciones. |
 | **Attendance** | Asistencia | Registro histórico de abordajes y ausencias del estudiante. |
 | **Attendance Report** | Reporte de asistencia | Resumen periódico del historial de presencia de estudiantes en el servicio. |
 | **Trip History** | Historial de viajes | Registro consolidado de trayectos ejecutados anteriormente. |
 | **Security Validation** | Validación de seguridad | Confirmación de identidad o permisos para acceder a funciones sensibles del servicio. |
 | **Account Provisioning** | Habilitación de cuenta | Proceso de creación y activación de acceso para un usuario del sistema. |
-| **Role** | Rol | Perfil funcional del usuario dentro del negocio (*Administrator*, *Driver*, *Parent*). |
+| **Role** | Rol | Perfil funcional del usuario dentro del negocio (**Administrador**, **Conductor**, **Apoderado**). |
 | **Capacity Limit** | Límite de capacidad | Restricción operativa determinada por el plan contratado, como número de rutas o conductores permitidos. |
 | **Renewal** | Renovación | Extensión de una suscripción al completar un nuevo pago. |
 | **Suspension** | Suspensión | Estado en el que se restringe el acceso al sistema por falta de pago o incumplimiento. |
@@ -1390,6 +1382,7 @@ En esta sección se presenta el glosario de términos de negocio utilizados dent
 | **Demo Request** | Solicitud de demostración | Petición comercial realizada por un visitante interesado en conocer el producto. |
 | **Pricing** | Precios / Tarifario | Información pública de costos y beneficios asociados a cada plan disponible. |
 | **Trust Signal** | Señal de confianza | Elemento comercial que incrementa credibilidad, como testimonios, alianzas o certificaciones. |
+
 
 ## Capítulo III: Requirements Specification
 
@@ -1466,9 +1459,12 @@ El Impact Mapping de KidTrack relaciona los objetivos del negocio con los cambio
 ### Impact Mapping 1: Arturo Nuñez
 ![Impact Mapping - Captación de Transportistas](./assets/images/Chapter3/Impact1.png)
 
+* **Enfoque:** Conectar el objetivo de captación y adopción de la plataforma con la reducción de tareas manuales, el orden en rutas/asistencia y el registro de incidencias dentro del alcance base (MVP), diferenciando las capacidades avanzadas de planes superiores.
+
 ### Impact Mapping 2: Fernando Nery
 ![Impact Mapping - Consulta del Traslado](./assets/images/Chapter3/Impact2.png)
 
+* **Enfoque:** Vincular la confianza y retención del servicio con una menor incertidumbre del apoderado mediante la consulta del estado del trayecto, paradas, confirmación de abordaje/entrega y reporte de incidencias en el MVP, reservando el monitoreo GPS continuo en tiempo real para planes superiores.
 
 ### 3.3. Product Backlog
 
@@ -1536,10 +1532,10 @@ Se propone utilizar Trello, una de las herramientas permitidas por la guía. Cad
 
 ### 4.1. Style Guidelines
 #### 4.1.1. General Style Guidelines
-El diseño de **KidTrack** se fundamenta en decisiones visuales estratégicas destinadas a proyectar seguridad, confiabilidad y modernidad. El objetivo principal es construir una experiencia de usuario que genere confianza inmediata, tanto en los padres de familia que buscan tranquilidad como en los transportistas que necesitan eficiencia en su gestión diaria.
+El diseño de **KidTrack** se fundamenta en decisiones visuales estratégicas destinadas a proyectar seguridad, confiabilidad y modernidad. El objetivo principal es construir una experiencia de usuario que genere confianza inmediata, tanto en los padres de familia o apoderados que buscan tranquilidad como en los conductores y administradores que necesitan eficiencia en su gestión diaria.
 ##### Colores
 
-La selección cromática de KidTrack responde a una psicología del color aplicada a la seguridad y al entorno escolar, garantizando accesibilidad, contraste y jerarquía visual. Cada tono desempeña una función específica dentro de la interfaz:
+La selección cromática de **KidTrack** responde a una psicología del color aplicada a la seguridad y al entorno escolar, garantizando accesibilidad, contraste y jerarquía visual. Cada tono desempeña una función específica dentro de la interfaz:
 
 ![Paleta de Colores KidTrack](./assets/images/Chapter4/Colores.png)
 
@@ -1552,31 +1548,37 @@ La selección cromática de KidTrack responde a una psicología del color aplica
 * **Gris Neutro (`#6B7280`):** Utilizado para el texto de cuerpo, descripciones, bordes sutiles y párrafos sobre fondos claros, ofreciendo excelente legibilidad.
 
 ##### Tipografía
- **Tipografía Principal ("Plus Jakarta Sans"):** Seleccionada para los títulos y encabezados de la plataforma por su estilo geométrico moderno y su capacidad para captar la atención del usuario con un toque tecnológico y accesible. Se utiliza en pesos *Bold* y *Semi-Bold* para asegurar que los encabezados sean visualmente impactantes y de fácil lectura.* **Tipografía Principal ("Plus Jakarta Sans"):** Seleccionada para los títulos y encabezados de la plataforma por su estilo geométrico moderno y su capacidad para captar la atención del usuario con un toque tecnológico y accesible. Se utiliza en pesos *Bold* y *Semi-Bold* para asegurar que los encabezados sean visualmente impactantes y de fácil lectura.
+ * **Tipografía Principal ("Plus Jakarta Sans"):** Seleccionada para los títulos y encabezados de la plataforma por su estilo geométrico moderno y su capacidad para captar la atención del usuario con un toque tecnológico y accesible. Se utiliza en pesos *Bold* y *Semi-Bold* para asegurar que los encabezados sean visualmente impactantes y de fácil lectura.
 
 ![Tipografía Principal - Plus Jakarta Sans](./assets/images/Chapter4/Tipografia1.png)
 
-**Tipografía Secundaria ("DM Sans"):** Elegida para los textos de cuerpo, descripciones y componentes de navegación debido a su diseño legible, limpio y neutro. Garantiza una experiencia accesible, reduciendo la fatiga visual al leer información detallada sobre funciones, rutas o datos del alumno.
+* **Tipografía Secundaria ("DM Sans"):** Elegida para los textos de cuerpo, descripciones y componentes de navegación debido a su diseño legible, limpio y neutro. Garantiza una experiencia accesible, reduciendo la fatiga visual al leer información detallada sobre funciones, rutas o datos del alumno.
 
 ![Tipografía Secundaria - DM Sans](./assets/images/Chapter4/Tipografia2.png)
 
- **Jerarquía de Tamaños:** Se utiliza de forma consistente en toda la aplicación para resaltar títulos principales, botones de acción y texto de soporte. Los tamaños superiores en los encabezados guían al usuario rápidamente por los puntos clave, mientras que los tamaños reducidos en los párrafos aseguran la comprensión eficiente de detalles secundarios.
+ * **Jerarquía de Tamaños:** Se utiliza de forma consistente en toda la aplicación para resaltar títulos principales, botones de acción y texto de soporte. Los tamaños superiores en los encabezados guían al usuario rápidamente por los puntos clave, mientras que los tamaños reducidos en los párrafos aseguran la comprensión eficiente de detalles secundarios.
+ 
 ##### Branding
 La marca de **KidTrack** refleja simplicidad, confianza y profesionalismo. El logotipo y los íconos adoptan un enfoque minimalista con líneas claras que comunican el propósito de seguridad de la plataforma. La identidad integra una propuesta tipográfica sólida acompañada de un isotipo característico que fusiona la forma de un timón/brújula con la silueta de un vehículo escolar, simbolizando protección, dirección y monitoreo constante. Esta propuesta mantiene una apariencia limpia y reconocible tanto en entornos web como móviles.
+
 ![Branding y Logotipo KidTrack](./assets/images/Chapter4/Logo.jpg)
 
 ##### Espaciado
-El diseño de **KidTrack** utiliza una estrategia de espacios en blanco diseñada para transmitir orden y claridad, factores críticos en una herramienta de seguridad y transporte escolar. En lugar de saturar la vista, aprovechamos márgenes amplios en los laterales de cada sección para que el usuario pueda diferenciar rápidamente entre los módulos de padres, conductores y colegios. El contenido se mantiene estructurado mediante el uso de Flexbox y CSS Grid, lo que evita que la información se disperse y mantiene una jerarquía visual equilibrada que facilita la lectura de las características del servicio. Además, los rellenos (*padding*) en elementos como las tarjetas de planes, alertas y funciones garantizan una distribución adecuada del contenido.
-##### Dimensiones para el tono de comunicación y lenguaje aplicado
-El tono de voz en KidTrack está alineado con la misión de la plataforma: garantizar la seguridad y la tranquilidad en el transporte escolar. Se combina una comunicación clara, directa y highly profesional con un enfoque empático. 
 
-* **Formal pero Empático:** Permite que los padres de familia se sientan seguros al interactuar con funciones críticas como el monitoreo en vivo o las notificaciones de abordaje.
+El diseño de **KidTrack** utiliza una estrategia de espacios en blanco diseñada para transmitir orden y claridad, factores críticos en una herramienta de seguridad y transporte escolar. En lugar de saturar la vista, se emplean márgenes amplios en los laterales de cada sección para que el usuario pueda diferenciar rápidamente entre las vistas y flujos correspondientes a los roles de **Administrador**, **Conductor** y **Apoderado**. El contenido se mantiene estructurado mediante el uso de Flexbox y CSS Grid, lo que evita que la información se disperse y mantiene una jerarquía visual equilibrada que facilita la lectura de las características del servicio. Además, los rellenos (*padding*) en elementos como las tarjetas de planes, alertas y funciones garantizan una distribución adecuada del contenido.
+
+##### Dimensiones para el tono de comunicación y lenguaje aplicado
+
+El tono de voz en **KidTrack** está alineado con la misión de la plataforma: garantizar la seguridad y la tranquilidad en el transporte escolar. Se combina una comunicación clara, directa y altamente profesional con un enfoque empático.
+
+* **Formal pero Empático:** Permite que los padres de familia o apoderados se sientan seguros al interactuar con funciones críticas como las notificaciones de abordaje, el estado del recorrido o el seguimiento disponible según el plan contratado.
 * **Eficiente y Sereno:** Refleja puntualidad y orden en la gestión logística, asegurando que los usuarios perciban que el bienestar de los estudiantes es la prioridad absoluta.
 * **Consistencia:** Todos los mensajes de estado, etiquetas y textos del sistema mantienen una línea comunicativa uniforme, acelerando la curva de aprendizaje.
-* **Navegación Intuitiva:** Menús minimalistas y estructurados por rol para optimizar el tiempo de respuesta en entornos dinámicos.
+* **Navegación Intuitiva:** Menús minimalistas y estructurados por rol (**Administrador**, **Conductor** y **Apoderado**) para optimizar el tiempo de respuesta en entornos dinámicos.
 * **Accesibilidad:** Diseñado con etiquetas claras y maquetación *responsive* para garantizar lectura adecuada en ordenadores de escritorio y dispositivos móviles en movimiento.
 
 ##### Elementos de diseño
+
 * **Líneas:** Utilizadas de manera sutil para delimitar tarjetas de planes, módulos de roles y centros de alertas.
 * **Color:** Aplicado con intencionalidad funcional para transmitir autoridad (Azul Marino), acción/dinamismo (Naranja), alertas (Naranja Rojizo) y confirmaciones (Verde).
 * **Tamaño:** Escalar de manera jerárquica para enfocar la atención en el panel principal y desglosar especificaciones secundarias.
@@ -1586,15 +1588,17 @@ El tono de voz en KidTrack está alineado con la misión de la plataforma: garan
 * **Formas:** Geometrías con bordes redondeados en botones, paneles y tarjetas, transmitiendo cercanía, accesibilidad y cuidado escolar.
 
 ##### Principios de diseño
+
 * **Contraste:** Garantiza la visibilidad de elementos críticos (botones CTA, estado "Unidad en trayecto") sobre fondos neutros.
-* **Repetición:** Uso sistemático de la paleta corporativa y de una iconografía coherente (timones, vehículos, mapas) para reforzar la identidad del sistema.
+* **Repetición:** Uso sistemático de la paleta corporativa y de una iconografía coherente (timones, vehículos, rutas) para reforzar la identidad del sistema.
 * **Alineación:** Disposición estructurada en rejillas (Grid/Flexbox) que aporta solidez, profesionalismo y orden.
 * **Proximidad:** Agrupación lógica de elementos vinculados (íconos con descripciones, beneficios por rol) para facilitar la lectura rápida.
+
 #### 4.1.2. Web Style Guidelines
 
-El diseño web de KidTrack está optimizado para proporcionar una experiencia de usuario fluida y profesional. La estructura flexible organiza el contenido con claridad, empleando espacios en blanco estratégicos para evitar la saturación visual y priorizar la información crítica de seguridad. Las tarjetas de planes y secciones de roles mantienen proporciones equilibradas para guiarnos jerárquicamente.
+El diseño web de **KidTrack** está optimizado para proporcionar una experiencia de usuario fluida y profesional. La estructura flexible organiza el contenido con claridad, empleando espacios en blanco estratégicos para evitar la saturación visual y priorizar la información crítica de seguridad y operación (como el estado del trayecto, paradas, abordaje e incidencias dentro del alcance base del MVP, reservando el rastreo GPS continuo para planes superiores). Las tarjetas de planes y las secciones vinculadas a los roles de **Administrador**, **Conductor** y **Apoderado** mantienen proporciones equilibradas para guiar la lectura de forma jerárquica.
 
-En términos de interactividad, los botones de acción (*CTA*) destacan por el uso de colores contrastantes y estados visuales explícitos (*hover*, *focus* y *active*) que ofrecen retroalimentación inmediata. La navegación se apoya en transiciones suaves y una barra superior persistente (*Sticky Navigation*) que mantiene siempre accesible el selector de idiomas mediante el sistema de internacionalización (i18n).
+En términos de interactividad, los botones de acción (*CTA*) destacan por el uso de colores contrastantes y estados visuales explícitos (*hover*, *focus* y *active*) que ofrecen retroalimentación inmediata. La navegación se apoya en transiciones suaves y una barra superior persistente (*Sticky Navigation*) que mantiene siempre accesible el selector de idiomas mediante el sistema de internacionalización (*i18n*).
 
 ![Web Style Guidelines 1](./assets/images/Chapter4/Guidelines1.png)
 ![Web Style Guidelines 2](./assets/images/Chapter4/Guidelines2.png)
@@ -1604,33 +1608,41 @@ En términos de interactividad, los botones de acción (*CTA*) destacan por el u
 ### 4.2. Information Architecture
 #### 4.2.1. Organization Systems
 ---
-* **Organización Jerárquica:** Se prioriza la información de mayor valor operativo, como el mapa de monitoreo en tiempo real, las alertas de emergencia y los estados de abordaje, relegando detalles secundarios del perfil a niveles inferiores.
+* **Organización Jerárquica:** Se prioriza la información de mayor valor operativo, como el estado del trayecto, las alertas de incidencias y los estados de abordaje dentro del alcance base del MVP (ampliándose con monitoreo GPS en tiempo real en planes superiores), relegando detalles secundarios del perfil a niveles inferiores.
 * **Organización Secuencial (Paso a paso):** Aplicada en flujos estructurados. En la *Landing Page*, se aprecia en la sección *"¿Cómo funciona?"*; en la *Aplicación Web*, guía el registro progresivo de paradas y asistencia por parte del conductor.
-* **Organización Cronológica:** Empleada en la bitácora e historial de viajes, permitiendo a los padres revisar asistencias y horarios de llegada ordenados temporalmente.
-* **Organización por Audiencia:** Segmentación clara de interfaces según el rol del usuario: **Conductores** (enfocados en la gestión operativa de rutas) y **Padres de Familia** (orientados al seguimiento en vivo y recepción de notificaciones).
+* **Organización Cronológica:** Empleada en la bitácora e historial de viajes, permitiendo a los padres de familia o apoderados revisar asistencias, entregas y horarios ordenados temporalmente.
+* **Organización por Audiencia:** Segmentación clara de interfaces según los roles del sistema: **Administrador** (gestión de usuarios, rutas, vehículos, estudiantes y planes), **Conductor** (operación diaria de rutas y registro de asistencia/incidencias) y **Apoderado** (consulta del estado del trayecto, paradas y recepción de notificaciones).
+
+---
 
 #### 4.2.2. Labeling Systems
-El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio de funcionalidad operativa, buscando que cada término actúe como una señal clara que reduzca el esfuerzo cognitivo de los usuarios. Se han seleccionado etiquetas descriptivas que permiten una navegación intuitiva tanto en el proceso de descubrimiento (*Landing Page*) como en el uso crítico de la aplicación (*Web Application*).
+
+El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio de funcionalidad operativa, buscando que cada término actúe como una señal clara que reduzca el esfuerzo cognitivo de los usuarios. Se han seleccionado etiquetas descriptivas que permiten una navegación intuitiva tanto en el proceso de descubrimiento (*Landing Page*) como en el uso crítico de la aplicación (*Web Application*), diferenciando las funciones del alcance base (MVP) frente a las de planes superiores.
 
 ##### Landing Page
-* **Funciones:** Agrupa las capacidades técnicas y herramientas de la plataforma.
-* **Roles:** Define los accesos y beneficios específicos para cada perfil.
-* **Planes:** Estructura la oferta comercial según la escala de la flota.
-* **¿Cómo funciona?:** Guía explicativa sobre la adopción del servicio.
+
+* **Funciones:** Agrupa las capacidades y herramientas de la plataforma según el alcance de cada plan.
+* **Roles:** Define los accesos y beneficios específicos para **Administrador**, **Conductor** y **Apoderado**.
+* **Planes:** Estructura la oferta comercial (*Básico*, *Intermedio* y *Completo*) según la escala de la flota y el nivel de funcionalidades.
+* **¿Cómo funciona?:** Guía explicativa sobre la adopción y operación del servicio.
 * **Comenzar:** Llamado a la acción principal para el registro o contacto.
 
 ##### Aplicación Web – Conductores
+
 * **Mis Rutas:** Gestión de trayectos diarios asignados.
 * **Lista de Alumnos:** Relación de estudiantes organizados por paradas.
-* **Estado de Abordaje:** Etiquetas de registro rápido (*"Abordado"*, *"Ausente"*, *"En espera"*).
-* **Iniciar Ruta:** Botón de alta visibilidad que activa el rastreo GPS.
-* **Reportar Incidencia:** Acceso directo para registrar eventos imprevistos (tráfico, desviaciones, averías).
+* **Estado de Abordaje:** Etiquetas de registro rápido (*"Abordado"*, *"Ausente"*, *"Entregado"*, *"Pendiente"*).
+* **Iniciar Ruta:** Botón de alta visibilidad que habilita la ejecución y seguimiento del trayecto (con rastreo GPS continuo en el plan *Completo*).
+* **Reportar Incidencia:** Acceso directo para registrar eventos imprevistos (tráfico, desviaciones, averías o novedades).
 
 ##### Aplicación Web – Padres de Familia
-* **Monitoreo:** Centro de control con el mapa en tiempo real y la posición del vehículo.
-* **Historial de Viajes:** Registro cronológico de horas de recogida y entrega.
-* **Alertas:** Notificaciones de proximidad y confirmaciones de abordaje.
-* **Datos del Bus:** Información transparente sobre el vehículo y el conductor asignado.
+
+* **Estado del Trayecto / Monitoreo:** Centro de consulta del avance del viaje y paradas (con mapa en tiempo real disponible en el plan *Completo*).
+* **Historial de Viajes:** Registro cronológico de horas de recogida, abordaje y entrega.
+* **Alertas:** Notificaciones de eventos del recorrido y confirmaciones de abordaje o entrega.
+* **Datos de la Unidad:** Información transparente sobre el vehículo y el conductor asignado.
+
+---
 
 
 #### 4.2.3. SEO Tags and Meta Tags
@@ -1696,16 +1708,16 @@ Declara el idioma principal de la estructura del sitio. Su función es informar 
 
 #### 4.2.4. Searching Systems
 
-En esta sección se describen los mecanismos de asistencia y recuperación de información diseñados para **KidTrack**. El objetivo primordial es evitar la desorientación del usuario ante el flujo constante de datos logísticos, garantizando que la información sobre rutas y alumnos sea accesible de manera inmediata.
+En esta sección se describen los mecanismos de asistencia y recuperación de información diseñados para **KidTrack**. El objetivo primordial es evitar la desorientación del usuario ante el flujo constante de datos logísticos, garantizando que la información sobre rutas, paradas y alumnos sea accesible de manera inmediata dentro del alcance base del MVP y de las capacidades de planes superiores.
 
 ##### Vista del Conductor / Dueño de Unidad
 
-* **Barra de búsqueda operativa:** Disponible en "Rutas" y "Lista de Alumnos".
+* **Barra de búsqueda operativa:** Disponible en *"Mis Rutas"* y *"Lista de Alumnos"*.
   * **Autocompletado inteligente:** Sugiere nombres de estudiantes o paradas al escribir.
-  * **Búsqueda por proximidad:** Prioriza las paradas siguientes según la posición GPS.
+  * **Búsqueda por secuencia o proximidad:** Ordena paradas según la secuencia de la ruta (y por ubicación GPS en planes superiores con seguimiento en tiempo real).
   * **Mensajes contextuales:** Asistencia paso a paso ante búsquedas sin resultados.
-* **Filtros Disponibles:** Por nombre del alumno, estado de asistencia (*Abordado*, *Pendiente*, *Ausente*), punto de parada y turno (*Mañana* / *Tarde*).
-* **Visualización de Resultados:** Tarjetas con fotografía, grado, indicadores cromáticos de estado y botones de acción rápida (*Marcar Asistencia*, *Llamar Apoderado*, *Reportar Incidencia*).
+* **Filtros Disponibles:** Por nombre del alumno, estado de asistencia (*Abordado*, *Pendiente*, *Ausente*, *Entregado*), punto de parada y turno (*Mañana* / *Tarde*).
+* **Visualización de Resultados:** Tarjetas con datos del alumno, grado/grupo, indicadores cromáticos de estado y botones de acción rápida (*Marcar Asistencia*, *Contactar Apoderado*, *Reportar Incidencia*).
 
 ##### Vista del Padre de Familia
 
@@ -1713,13 +1725,16 @@ En esta sección se describen los mecanismos de asistencia y recuperación de in
   * **Buscador de historial:** Localización de eventos específicos en la bitácora.
   * **Calendario interactivo:** Selección de fechas específicas de consulta.
   * **Buscador de unidad:** Consulta rápida por placa o datos del conductor.
-* **Filtros Disponibles:** Por fecha, tipo de evento (*Proximidad*, *Abordaje*, *Llegada*) y estado del viaje (*Completado*, *En curso*, *Cancelado*).
-* **Visualización de Resultados:** *Timeline* cronológico con marcas horarias, mapa con el recorrido trazado e indicadores cromáticos de estado (Verde: *Completado*, Naranja: *Retraso*, Naranja Rojizo: *Inasistencia/Incidencia*).
+* **Filtros Disponibles:** Por fecha, tipo de evento (*Abordaje*, *Entrega*, *Incidencia*) y estado del viaje (*Completado*, *En curso*, *Cancelado*).
+* **Visualización de Resultados:** *Timeline* cronológico con marcas horarias, vista del estado del trayecto y paradas (con mapa en tiempo real en planes superiores) e indicadores cromáticos de estado (Verde: *Completado / Abordado*, Naranja: *Retraso / Pendiente*, Naranja Rojizo: *Inasistencia / Incidencia*).
+
+---
 
 #### 4.2.5. Navigation Systems
-La navegación en la **Landing Page** utiliza un desplazamiento vertical fluido (*Smooth Scroll*) acompañado de una barra superior fija (*Sticky Navigation*) con selector bilingüe (i18n).
 
-Dentro de la **Aplicación Web**, la estructura se basa en un menú lateral fijo (*Sidebar*) que brinda acceso directo a las secciones clave (*Monitoreo*, *Lista de Alumnos*, *Historial*, *Alertas* y *Configuración*). El diseño adapta dinámicamente sus controles al perfil del usuario, empleando pestañas (*tabs*) y accesos directos para ejecutar acciones operativas sin abandonar el contexto del mapa o la ruta activa.
+La navegación en la **Landing Page** utiliza un desplazamiento vertical fluido (*Smooth Scroll*) acompañado de una barra superior fija (*Sticky Navigation*) con selector bilingüe (*i18n*).
+
+Dentro de la **Aplicación Web**, la estructura se basa en un menú lateral fijo (*Sidebar*) que brinda acceso directo a las secciones clave según el perfil (*Estado del Trayecto / Monitoreo*, *Mis Rutas / Lista de Alumnos*, *Historial*, *Alertas* y *Configuración*). El diseño adapta dinámicamente sus controles a los roles operativos del sistema (**Administrador**, **Conductor** y **Apoderado**), empleando pestañas (*tabs*) y accesos directos para ejecutar acciones operativas (como el *checklist* de abordaje o el reporte de incidencias en el MVP) sin perder el contexto de la ruta o trayecto activo.
 
 ### 4.3. Landing Page UI Design
 
