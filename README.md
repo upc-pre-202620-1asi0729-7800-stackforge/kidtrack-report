@@ -1459,9 +1459,12 @@ El Impact Mapping de KidTrack relaciona los objetivos del negocio con los cambio
 ### Impact Mapping 1: Arturo Nuñez
 ![Impact Mapping - Captación de Transportistas](./assets/images/Chapter3/Impact1.png)
 
+* **Enfoque:** Conectar el objetivo de captación y adopción de la plataforma con la reducción de tareas manuales, el orden en rutas/asistencia y el registro de incidencias dentro del alcance base (MVP), diferenciando las capacidades avanzadas de planes superiores.
+
 ### Impact Mapping 2: Fernando Nery
 ![Impact Mapping - Consulta del Traslado](./assets/images/Chapter3/Impact2.png)
 
+* **Enfoque:** Vincular la confianza y retención del servicio con una menor incertidumbre del apoderado mediante la consulta del estado del trayecto, paradas, confirmación de abordaje/entrega y reporte de incidencias en el MVP, reservando el monitoreo GPS continuo en tiempo real para planes superiores.
 
 ### 3.3. Product Backlog
 
