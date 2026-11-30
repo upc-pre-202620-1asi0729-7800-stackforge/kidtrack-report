@@ -5185,6 +5185,48 @@ Para este sprint se tomaron como aspectos los tres bounded contexts que cambiaro
 | Ramirez Ruiz, Nickolas | Bynickram02 | C | C | C | C | C | C |
 | Su Caletti, Eddo | Asalreon520 | C | C | C | C | C | C |
 
+##### 5.2.4.3. Sprint Backlog 4
+
+El objetivo del Sprint 4 fue validar el Sprint 4 Goal mediante el registro de personas autorizadas, el registro de la entrega de cada alumno y el seguimiento de emergencias, todos con avisos a los padres.
+
+De los 13 Story Points comprometidos en el Sprint Planning se aceptaron los 13. La aceptación de cada historia se contrastó con sus escenarios y con la prueba automática que los verifica, como se muestra después de la tabla.
+
+**URL del Board:** [KidTrack](https://trello.com/b/SUgGiFTd/kidtrack)
+
+| Sprint # | Sprint 4 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **User Story** | | **Work-Item / Task** | | | | | |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US37 | Personas Autorizadas | T01 | Persona autorizada en el backend | Crear el agregado AuthorizedPerson con nombre, documento, parentesco y teléfono, su repositorio y los datos de prueba. | 3 | Mathias | Done |
+|  |  | T02 | Endpoints de personas autorizadas | Listar, registrar y eliminar personas autorizadas; solo el administrador registra y elimina, y se rechazan los duplicados. | 2 | Mathias | Done |
+|  |  | T03 | Gestión en el FrontEnd | Mostrar y administrar las personas autorizadas de cada alumno en la vista de gestión de la comunidad. | 2 | Mathias | Done |
+| US38 | Entrega a Persona Autorizada | T01 | Registro de entrega en el backend | Crear el agregado Handover con resultado entregado o no entregado; solo se registra durante un viaje en curso y una sola vez por alumno. | 4 | Mathias | Done |
+|  |  | T02 | Endpoints de entregas | Listar las entregas de un viaje y registrar una entrega; solo el conductor del viaje o un administrador pueden hacerlo. | 2 | Mathias | Done |
+|  |  | T03 | Avisos de entrega al padre | Generar en el backend los avisos ENTREGA y NO_ENTREGADO con el nombre de quien recibió al alumno. | 2 | Mathias | Done |
+|  |  | T04 | Entrega en el FrontEnd | Permitir al conductor elegir a la persona autorizada al entregar a cada alumno y mostrar al padre quién lo recibió. | 4 | Mathias | Done |
+| US39 | Seguimiento de Emergencias | T01 | Tipos de emergencia | Definir los tipos de emergencia con el servicio y el número que corresponde: SAMU 106, Policía 105 y Bomberos 116. | 2 | Mathias | Done |
+|  |  | T02 | Llamada al servicio y novedades | Registrar que el conductor llamó al servicio y permitir enviar novedades mientras la emergencia está abierta. | 3 | Mathias | Done |
+|  |  | T03 | Avisos de emergencia al padre | Avisar a los padres de los alumnos a bordo al declarar, actualizar y cerrar la emergencia, sin avisar por incidencias comunes. | 2 | Mathias | Done |
+|  |  | T04 | Panel de emergencia en el FrontEnd | Mostrar el panel de seguimiento de la emergencia al conductor y al administrador, y los avisos en el centro de alertas. | 4 | Mathias | Done |
+| — | Tareas generales del Sprint | T01 | Pruebas automáticas | Escribir las pruebas de personas autorizadas, entregas, emergencias e incidencias comunes contra la API. | 3 | Mathias | Done |
+|  |  | T02 | Despliegue | Publicar en Azure las nuevas versiones del backend y del FrontEnd mediante sus workflows. | 1 | Mathias | Done |
+|  |  | T03 | Correcciones de los capítulos I y II | Ajustar títulos, terminología y artefactos Lean UX según la retroalimentación de AV2. | 3 | Eddo | Done |
+|  |  | T04 | Conclusiones y bibliografía | Redactar la versión final de las conclusiones y completar las fuentes. | 3 | Jose | Done |
+|  |  | T05 | Documentar el Sprint 4 y cerrar observaciones | Redactar el Sprint 4, las matrices de trazabilidad y el cierre de observaciones de AV1 y AV2. | 6 | Salvador | Done |
+
+**Aceptación de las historias del Sprint 4**
+
+| Historia | Escenario | Prueba que lo verifica | Resultado esperado | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| US37 | S1 Registrar una persona autorizada | authorizedPersonsAreManagedByAdministrators | 201 Created con el nombre registrado; el conductor ve 2 autorizados del alumno | Aceptada |
+| US37 | S2 Registro duplicado | authorizedPersonsAreManagedByAdministrators | 409 Conflict | Aceptada |
+| US37 | S3 Solo el administrador | authorizedPersonsAreManagedByAdministrators | 403 Forbidden para el conductor al registrar y para el padre al listar; 204 al eliminar como administrador | Aceptada |
+| US38 | S1 Entrega a persona autorizada | aStudentIsOnlyHandedOverToARegisteredPerson | 201 Created con resultado DELIVERED y aviso ENTREGA al padre | Aceptada |
+| US38 | S2 Persona no autorizada o no entregado | aStudentIsOnlyHandedOverToARegisteredPerson | 400 si la persona es de otro alumno o el viaje no empezó; 403 para el padre y para otro conductor; NOT_DELIVERED con aviso NO_ENTREGADO | Aceptada |
+| US38 | S3 Entrega duplicada | aStudentIsOnlyHandedOverToARegisteredPerson | 409 Conflict | Aceptada |
+| US39 | S1 Declarar la emergencia | anEmergencyKeepsTheParentsInformedUntilItIsClosed | 201 Created con tipo EMERGENCIA, severidad HIGH y servicio "el SAMU" 106; un aviso para los padres de los alumnos a bordo | Aceptada |
+| US39 | S2 Llamada y novedades | anEmergencyKeepsTheParentsInformedUntilItIsClosed | 200 con la hora de la llamada y la novedad; aviso ACTUALIZACION al padre | Aceptada |
+| US39 | S3 Cierre e incidencia común | anEmergencyKeepsTheParentsInformedUntilItIsClosed y anOrdinaryIncidentDoesNotAlarmTheParents | 403 si el conductor intenta cerrar; 200 RESOLVED con el administrador; 400 al enviar novedades después del cierre; una avería no genera avisos | Aceptada |
 
 ### 5.3. Validation Interviews
 
