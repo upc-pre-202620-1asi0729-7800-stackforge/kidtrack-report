@@ -1616,27 +1616,31 @@ En términos de interactividad, los botones de acción (*CTA*) destacan por el u
 ---
 
 #### 4.2.2. Labeling Systems
-El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio de funcionalidad operativa, buscando que cada término actúe como una señal clara que reduzca el esfuerzo cognitivo de los usuarios. Se han seleccionado etiquetas descriptivas que permiten una navegación intuitiva tanto en el proceso de descubrimiento (*Landing Page*) como en el uso crítico de la aplicación (*Web Application*).
+
+El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio de funcionalidad operativa, buscando que cada término actúe como una señal clara que reduzca el esfuerzo cognitivo de los usuarios. Se han seleccionado etiquetas descriptivas que permiten una navegación intuitiva tanto en el proceso de descubrimiento (*Landing Page*) como en el uso crítico de la aplicación (*Web Application*), diferenciando las funciones del alcance base (MVP) frente a las de planes superiores.
 
 ##### Landing Page
-* **Funciones:** Agrupa las capacidades técnicas y herramientas de la plataforma.
-* **Roles:** Define los accesos y beneficios específicos para cada perfil.
-* **Planes:** Estructura la oferta comercial según la escala de la flota.
-* **¿Cómo funciona?:** Guía explicativa sobre la adopción del servicio.
+
+* **Funciones:** Agrupa las capacidades y herramientas de la plataforma según el alcance de cada plan.
+* **Roles:** Define los accesos y beneficios específicos para **Administrador**, **Conductor** y **Apoderado**.
+* **Planes:** Estructura la oferta comercial (*Básico*, *Intermedio* y *Completo*) según la escala de la flota y el nivel de funcionalidades.
+* **¿Cómo funciona?:** Guía explicativa sobre la adopción y operación del servicio.
 * **Comenzar:** Llamado a la acción principal para el registro o contacto.
 
 ##### Aplicación Web – Conductores
+
 * **Mis Rutas:** Gestión de trayectos diarios asignados.
 * **Lista de Alumnos:** Relación de estudiantes organizados por paradas.
-* **Estado de Abordaje:** Etiquetas de registro rápido (*"Abordado"*, *"Ausente"*, *"En espera"*).
-* **Iniciar Ruta:** Botón de alta visibilidad que activa el rastreo GPS.
-* **Reportar Incidencia:** Acceso directo para registrar eventos imprevistos (tráfico, desviaciones, averías).
+* **Estado de Abordaje:** Etiquetas de registro rápido (*"Abordado"*, *"Ausente"*, *"Entregado"*, *"Pendiente"*).
+* **Iniciar Ruta:** Botón de alta visibilidad que habilita la ejecución y seguimiento del trayecto (con rastreo GPS continuo en el plan *Completo*).
+* **Reportar Incidencia:** Acceso directo para registrar eventos imprevistos (tráfico, desviaciones, averías o novedades).
 
 ##### Aplicación Web – Padres de Familia
-* **Monitoreo:** Centro de control con el mapa en tiempo real y la posición del vehículo.
-* **Historial de Viajes:** Registro cronológico de horas de recogida y entrega.
-* **Alertas:** Notificaciones de proximidad y confirmaciones de abordaje.
-* **Datos del Bus:** Información transparente sobre el vehículo y el conductor asignado.
+
+* **Estado del Trayecto / Monitoreo:** Centro de consulta del avance del viaje y paradas (con mapa en tiempo real disponible en el plan *Completo*).
+* **Historial de Viajes:** Registro cronológico de horas de recogida, abordaje y entrega.
+* **Alertas:** Notificaciones de eventos del recorrido y confirmaciones de abordaje o entrega.
+* **Datos de la Unidad:** Información transparente sobre el vehículo y el conductor asignado.
 
 
 #### 4.2.3. SEO Tags and Meta Tags
