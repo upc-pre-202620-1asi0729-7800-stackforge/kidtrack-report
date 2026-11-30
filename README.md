@@ -5363,6 +5363,73 @@ En este sprint se agregaron siete operaciones a la documentación OpenAPI, que p
 
 ![Swagger UI con los recursos del Sprint 4](assets/images/Chapter-5/Sprint4/swagger-sprint4-endpoints.png)
 
+##### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 no se crearon recursos nuevos en Azure. Las nuevas versiones se publicaron con los mismos workflows del Sprint 3, que se ejecutan al subir cambios a la rama main.
+
+**Web Services**
+
+- Los commits del 25/11/2026 en main activaron el workflow "Build and deploy JAR app to Azure Web App - kidtrack-platform", que compila con Maven, ejecuta las pruebas y publica el archivo .jar en Azure App Service.
+- La documentación publicada pasó de 61 operaciones (Sprint 3) a 68 operaciones en 31 rutas, e incluye los recursos Authorized persons y Handovers.
+- La ejecución #2 del workflow, con el commit `3ca9881` del 25/11/2026 a las 14:23, terminó correctamente en 1 min 43 s.
+
+![Ejecución del workflow de despliegue de los Web Services en el Sprint 4](assets/images/Chapter-5/Sprint4/actions-platform-sprint4.png)
+
+**URL:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/api/v1
+
+![Swagger UI del backend publicado con los recursos del Sprint 4](assets/images/Chapter-5/Sprint4/swagger-sprint4-overview.png)
+
+**FrontEnd**
+
+- Los commits del 25/11/2026 en `main` activaron el workflow de Azure Static Web Apps, que compila la aplicación Angular y publica la nueva versión con la gestión de personas autorizadas, el registro de entregas y el panel de emergencia.
+- La ejecución #5 del workflow "Azure Static Web Apps CI/CD", con el commit `61a37b1` del 25/11/2026 a las 14:26, terminó correctamente en 1 min 33 s.
+
+![Ejecución del workflow de despliegue del FrontEnd en el Sprint 4](assets/images/Chapter-5/Sprint4/actions-webapp-sprint4.png)
+
+**URL:** https://victorious-tree-02a19840f.6.azurestaticapps.net
+
+**Landing Page**
+
+- El 11/11/2026 se integró en `main` el Pull Request #10, que incrusta el video About-the-Product en la sección "Conoce KidTrack en video". GitHub Pages publicó el cambio automáticamente.
+
+![Pull Requests de la Landing Page con el #10 del video About-the-Product](assets/images/Chapter-5/Sprint4/landing-prs-sprint4.png)
+
+**URL:** https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/#about
+
+##### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En este sprint el desarrollo del backend y del FrontEnd lo integró Mathias, mientras que el informe se trabajó en ramas por tema con Pull Requests. Para responder a la observación de AV2 sobre trazabilidad, la siguiente matriz resume cómo se integró cada producto en todo el proyecto. Los datos salen del historial de Git de cada repositorio.
+
+| Producto | Bounded context o tema | Rama de trabajo | Integración | Autor | Integró |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| FrontEnd (Sprint 2) | Subscription & Plan Management | feature/subscription-and-plan-management | PR #1 y #2 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Trip Execution & Monitoring | feature/trip-execution-and-monitoring | PR #3 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Notifications & Communication | feature/notifications-and-communication | PR #4 | Salvador | Salvador Chamorro |
+| FrontEnd (Sprint 2) | Identity & Access Management | feature/identity-and-access-management | PR #5 | Jose | Argox16 |
+| FrontEnd (Sprint 2) | Fleet & Route Planning | feature/fleet-and-route-planning | PR #6 | Eddo | Eddo Su Caletti |
+| FrontEnd (Sprint 2) | Shared | feature/shared | PR #7 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Stakeholder & Asset Management | stakeholder-and-asset-management | PR #8 | Mathias | Dela0405 |
+| FrontEnd (Sprint 2) | Release a main | develop → main | PR #9 | Equipo | Dela050406 |
+| FrontEnd (Sprint 3 y 4) | Conexión con el backend, entregas y emergencias | main | Commits directos | Nickolas, Mathias | — |
+| Web Services (Sprint 3 y 4) | Los seis bounded contexts | develop y main | Commits directos con el autor de cada parte | Mathias, Nickolas, Eddo, Salvador | — |
+| Landing Page | Secciones de la página | feature/Nav-layout-base, feature/hero-stats, feature/cta-footer, feature/plans-how | PR #1 a #4 | Mathias, Nickolas, Jose, Salvador | Cada autor |
+| Landing Page | Releases y video | develop → main, feature/video-about-the-product | PR #5 a #10 | Equipo, Salvador | Dela0405, Dela050406, Salvador Chamorro |
+| Informe | Capítulos, sprints y cierre | feature/chapter-*, feature/sprint3, feature/report-updates, feature/final-report-closure | PR #1 a #87 | Equipo | El autor de cada rama |
+
+El historial muestra que el FrontEnd del Sprint 2, la Landing Page y el informe siguieron el flujo de GitFlow con ramas y Pull Requests, mientras que el backend y los cambios del FrontEnd de los Sprints 3 y 4 se integraron con commits directos. En esos commits cada aporte conserva a su autor, pero no hay una revisión registrada en un Pull Request. El equipo lo reconoce como una oportunidad de mejora del proceso (ver "Cierre de observaciones de AV1 y AV2" en Conclusiones).
+
+En el repositorio de los Web Services, la gráfica de contribuciones de noviembre muestra los commits del Sprint 3 (semana del 9 de noviembre) y los del Sprint 4 (semana del 23 de noviembre), con el detalle por autor.
+
+![Insights de los Web Services en el Sprint 4](assets/images/Chapter-5/Sprint4/insights-platform-sprint4.png)
+
+En el FrontEnd, la gráfica de la rama `main` muestra los commits de Nickolas en la semana del 9 de noviembre (Sprint 3) y los de Mathias en la semana del 23 de noviembre (Sprint 4).
+
+![Insights del FrontEnd en el Sprint 4](assets/images/Chapter-5/Sprint4/insights-webapp-sprint4.png)
+
+En el informe, el trabajo del Sprint 4 se integró a `develop` con los Pull Requests #86 (conclusiones y recomendaciones) y #87 (bibliografía), ambos de Jose.
+
+![Pull Requests del informe en el Sprint 4](assets/images/Chapter-5/Sprint4/report-prs-sprint4.png)
+
 ### 5.3. Validation Interviews
 
 La validación con usuarios es una fase crítica dentro del ciclo de desarrollo ágil de **KidTrack**, la cual permite contrastar los artefactos de software implementados (Landing Page y WebApp) frente a las expectativas, necesidades y fricciones reales de nuestros stakeholders clave. Esta sección detalla el diseño metodológico de los instrumentos de recolección de datos qualitativos, el registro de las sesiones de prueba en entornos controlados y la síntesis de los hallazgos para orientar las iteraciones del producto de cara a la entrega final.
