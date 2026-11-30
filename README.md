@@ -141,6 +141,21 @@ El equipo ha utilizado un flujo de trabajo en github: [https://github.com/upc-pr
 **Insights - Platform** 
 ![KidTrack Landing Page](assets/images/Chapter-5/Sprint3/Insights-Platform.png)
 
+### Sprint 4
+
+**Insights - Report** 
+![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Report.png)
+
+**Insights - Landing Page** 
+![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Landing-Page.png)
+
+**Insights - Front End** 
+![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Front-End.png)
+
+**Insights - Platform** 
+![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Platform.png)
+
+
 <br><br>
 <br><br><br>
 <br><br><br>
