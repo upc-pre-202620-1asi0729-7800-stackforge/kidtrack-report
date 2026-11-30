@@ -1642,6 +1642,8 @@ El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio d
 * **Alertas:** Notificaciones de eventos del recorrido y confirmaciones de abordaje o entrega.
 * **Datos de la Unidad:** Información transparente sobre el vehículo y el conductor asignado.
 
+---
+
 
 #### 4.2.3. SEO Tags and Meta Tags
 
@@ -1706,16 +1708,16 @@ Declara el idioma principal de la estructura del sitio. Su función es informar 
 
 #### 4.2.4. Searching Systems
 
-En esta sección se describen los mecanismos de asistencia y recuperación de información diseñados para **KidTrack**. El objetivo primordial es evitar la desorientación del usuario ante el flujo constante de datos logísticos, garantizando que la información sobre rutas y alumnos sea accesible de manera inmediata.
+En esta sección se describen los mecanismos de asistencia y recuperación de información diseñados para **KidTrack**. El objetivo primordial es evitar la desorientación del usuario ante el flujo constante de datos logísticos, garantizando que la información sobre rutas, paradas y alumnos sea accesible de manera inmediata dentro del alcance base del MVP y de las capacidades de planes superiores.
 
 ##### Vista del Conductor / Dueño de Unidad
 
-* **Barra de búsqueda operativa:** Disponible en "Rutas" y "Lista de Alumnos".
+* **Barra de búsqueda operativa:** Disponible en *"Mis Rutas"* y *"Lista de Alumnos"*.
   * **Autocompletado inteligente:** Sugiere nombres de estudiantes o paradas al escribir.
-  * **Búsqueda por proximidad:** Prioriza las paradas siguientes según la posición GPS.
+  * **Búsqueda por secuencia o proximidad:** Ordena paradas según la secuencia de la ruta (y por ubicación GPS en planes superiores con seguimiento en tiempo real).
   * **Mensajes contextuales:** Asistencia paso a paso ante búsquedas sin resultados.
-* **Filtros Disponibles:** Por nombre del alumno, estado de asistencia (*Abordado*, *Pendiente*, *Ausente*), punto de parada y turno (*Mañana* / *Tarde*).
-* **Visualización de Resultados:** Tarjetas con fotografía, grado, indicadores cromáticos de estado y botones de acción rápida (*Marcar Asistencia*, *Llamar Apoderado*, *Reportar Incidencia*).
+* **Filtros Disponibles:** Por nombre del alumno, estado de asistencia (*Abordado*, *Pendiente*, *Ausente*, *Entregado*), punto de parada y turno (*Mañana* / *Tarde*).
+* **Visualización de Resultados:** Tarjetas con datos del alumno, grado/grupo, indicadores cromáticos de estado y botones de acción rápida (*Marcar Asistencia*, *Contactar Apoderado*, *Reportar Incidencia*).
 
 ##### Vista del Padre de Familia
 
@@ -1723,10 +1725,13 @@ En esta sección se describen los mecanismos de asistencia y recuperación de in
   * **Buscador de historial:** Localización de eventos específicos en la bitácora.
   * **Calendario interactivo:** Selección de fechas específicas de consulta.
   * **Buscador de unidad:** Consulta rápida por placa o datos del conductor.
-* **Filtros Disponibles:** Por fecha, tipo de evento (*Proximidad*, *Abordaje*, *Llegada*) y estado del viaje (*Completado*, *En curso*, *Cancelado*).
-* **Visualización de Resultados:** *Timeline* cronológico con marcas horarias, mapa con el recorrido trazado e indicadores cromáticos de estado (Verde: *Completado*, Naranja: *Retraso*, Naranja Rojizo: *Inasistencia/Incidencia*).
+* **Filtros Disponibles:** Por fecha, tipo de evento (*Abordaje*, *Entrega*, *Incidencia*) y estado del viaje (*Completado*, *En curso*, *Cancelado*).
+* **Visualización de Resultados:** *Timeline* cronológico con marcas horarias, vista del estado del trayecto y paradas (con mapa en tiempo real en planes superiores) e indicadores cromáticos de estado (Verde: *Completado / Abordado*, Naranja: *Retraso / Pendiente*, Naranja Rojizo: *Inasistencia / Incidencia*).
+
+---
 
 #### 4.2.5. Navigation Systems
+
 La navegación en la **Landing Page** utiliza un desplazamiento vertical fluido (*Smooth Scroll*) acompañado de una barra superior fija (*Sticky Navigation*) con selector bilingüe (i18n).
 
 Dentro de la **Aplicación Web**, la estructura se basa en un menú lateral fijo (*Sidebar*) que brinda acceso directo a las secciones clave (*Monitoreo*, *Lista de Alumnos*, *Historial*, *Alertas* y *Configuración*). El diseño adapta dinámicamente sus controles al perfil del usuario, empleando pestañas (*tabs*) y accesos directos para ejecutar acciones operativas sin abandonar el contexto del mapa o la ruta activa.
