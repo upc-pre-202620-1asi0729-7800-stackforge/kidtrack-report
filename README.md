@@ -5571,3 +5571,39 @@ Los tiempos de inicio se completarán según la edición final del video.
 - springdoc.org. (s. f.). *springdoc-openapi v2* [Documentación]. Recuperado el 29 de noviembre de 2026, de https://springdoc.org/v2/
 
 - Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías. (2025). *Sutran (MTC) sensibilizó a más de 47 000 escolares sobre seguridad vial*. Gob.pe. Recuperado el 9 de abril de 2026, de https://www.gob.pe/institucion/sutran/noticias/1255228-sutran-mtc-sensibilizo-a-mas-de-47-000-escolares-sobre-seguridad-vial-en-lo-que-va-del-2025
+
+## Anexos
+
+### Anexo A. Videos de Exposiciones
+
+Este anexo reúne los videos de exposición de las entregas de KidTrack. Cada grabación corresponde a la presentación del avance del proyecto en su respectiva evaluación.
+
+| Entrega | Título de la exposición | Enlace en Microsoft Stream/Clipchamp |
+| :--- | :--- | :--- |
+| AV1 | KidTrack — Presentación del avance AV1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQBNudyFiYXxSqPRFRGg7AiUAXp1LDNVazZ_1cUZgJ8aHnI?e=8juzWn |
+| TB1 | KidTrack — Presentación del trabajo parcial TB1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQCgPO1qFFCQSKdJTAHao0MzAczQ4e6nsgZzrmt22sTofdk?e=mkaje0 |
+| AV2 | KidTrack — Presentación del avance AV2 | https://1drv.ms/v/c/a3bda66c80e2095c/IQARxO77lEZEQqdmkjRpWHcqAahGNzoX7OM0of6AtH5OPc0?e=fSz2gi |
+| TB2 | KidTrack — Presentación final del proyecto | Pendiente  |
+
+### Anexo B. Repositorios del proyecto
+
+Los siguientes repositorios contienen el informe y el código fuente de los componentes de KidTrack. Permiten consultar los archivos del proyecto y el historial de cambios registrado por el equipo.
+
+| Componente | Contenido | Repositorio |
+| :--- | :--- | :--- |
+| Project Report | Documentación del proyecto y archivos de evidencias. | [kidtrack-report](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report) |
+| Landing Page | Código del sitio informativo del producto. | [kidtrack-website](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-website) |
+| Web Application | Código del frontend y de las interfaces por rol. | [kidtrack-webapp](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp) |
+| Backend Services | Código de los servicios, reglas de negocio y persistencia. | [kidtrack-platform](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform) |
+
+### Anexo C. Acceso a los productos y documentación de la API
+
+Este anexo centraliza las direcciones de los productos publicadas en el informe. Las evidencias de implementación, ejecución y despliegue se desarrollan en el capítulo V.
+
+| Recurso | Descripción | Enlace |
+| :--- | :--- | :--- |
+| Landing Page | Presentación de KidTrack, sus características y propuesta de valor. | [Landing Page](https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/) |
+| Web Application | Acceso a la aplicación para administradores, conductores y apoderados. | [Acceder a KidTrack](https://victorious-tree-02a19840f.6.azurestaticapps.net) |
+| Swagger UI | Consulta de las operaciones y contratos de los servicios backend. | [Consultar la documentación de la API](https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/swagger-ui.html) |
+
+
