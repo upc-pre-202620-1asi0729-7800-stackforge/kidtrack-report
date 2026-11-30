@@ -1608,10 +1608,12 @@ En términos de interactividad, los botones de acción (*CTA*) destacan por el u
 ### 4.2. Information Architecture
 #### 4.2.1. Organization Systems
 ---
-* **Organización Jerárquica:** Se prioriza la información de mayor valor operativo, como el mapa de monitoreo en tiempo real, las alertas de emergencia y los estados de abordaje, relegando detalles secundarios del perfil a niveles inferiores.
+* **Organización Jerárquica:** Se prioriza la información de mayor valor operativo, como el estado del trayecto, las alertas de incidencias y los estados de abordaje dentro del alcance base del MVP (ampliándose con monitoreo GPS en tiempo real en planes superiores), relegando detalles secundarios del perfil a niveles inferiores.
 * **Organización Secuencial (Paso a paso):** Aplicada en flujos estructurados. En la *Landing Page*, se aprecia en la sección *"¿Cómo funciona?"*; en la *Aplicación Web*, guía el registro progresivo de paradas y asistencia por parte del conductor.
-* **Organización Cronológica:** Empleada en la bitácora e historial de viajes, permitiendo a los padres revisar asistencias y horarios de llegada ordenados temporalmente.
-* **Organización por Audiencia:** Segmentación clara de interfaces según el rol del usuario: **Conductores** (enfocados en la gestión operativa de rutas) y **Padres de Familia** (orientados al seguimiento en vivo y recepción de notificaciones).
+* **Organización Cronológica:** Empleada en la bitácora e historial de viajes, permitiendo a los padres de familia o apoderados revisar asistencias, entregas y horarios ordenados temporalmente.
+* **Organización por Audiencia:** Segmentación clara de interfaces según los roles del sistema: **Administrador** (gestión de usuarios, rutas, vehículos, estudiantes y planes), **Conductor** (operación diaria de rutas y registro de asistencia/incidencias) y **Apoderado** (consulta del estado del trayecto, paradas y recepción de notificaciones).
+
+---
 
 #### 4.2.2. Labeling Systems
 El sistema de etiquetado de **KidTrack** ha sido desarrollado bajo un criterio de funcionalidad operativa, buscando que cada término actúe como una señal clara que reduzca el esfuerzo cognitivo de los usuarios. Se han seleccionado etiquetas descriptivas que permiten una navegación intuitiva tanto en el proceso de descubrimiento (*Landing Page*) como en el uso crítico de la aplicación (*Web Application*).
