@@ -1732,9 +1732,9 @@ En esta sección se describen los mecanismos de asistencia y recuperación de in
 
 #### 4.2.5. Navigation Systems
 
-La navegación en la **Landing Page** utiliza un desplazamiento vertical fluido (*Smooth Scroll*) acompañado de una barra superior fija (*Sticky Navigation*) con selector bilingüe (i18n).
+La navegación en la **Landing Page** utiliza un desplazamiento vertical fluido (*Smooth Scroll*) acompañado de una barra superior fija (*Sticky Navigation*) con selector bilingüe (*i18n*).
 
-Dentro de la **Aplicación Web**, la estructura se basa en un menú lateral fijo (*Sidebar*) que brinda acceso directo a las secciones clave (*Monitoreo*, *Lista de Alumnos*, *Historial*, *Alertas* y *Configuración*). El diseño adapta dinámicamente sus controles al perfil del usuario, empleando pestañas (*tabs*) y accesos directos para ejecutar acciones operativas sin abandonar el contexto del mapa o la ruta activa.
+Dentro de la **Aplicación Web**, la estructura se basa en un menú lateral fijo (*Sidebar*) que brinda acceso directo a las secciones clave según el perfil (*Estado del Trayecto / Monitoreo*, *Mis Rutas / Lista de Alumnos*, *Historial*, *Alertas* y *Configuración*). El diseño adapta dinámicamente sus controles a los roles operativos del sistema (**Administrador**, **Conductor** y **Apoderado**), empleando pestañas (*tabs*) y accesos directos para ejecutar acciones operativas (como el *checklist* de abordaje o el reporte de incidencias en el MVP) sin perder el contexto de la ruta o trayecto activo.
 
 ### 4.3. Landing Page UI Design
 
