@@ -5228,6 +5228,29 @@ De los 13 Story Points comprometidos en el Sprint Planning se aceptaron los 13. 
 | US39 | S2 Llamada y novedades | anEmergencyKeepsTheParentsInformedUntilItIsClosed | 200 con la hora de la llamada y la novedad; aviso ACTUALIZACION al padre | Aceptada |
 | US39 | S3 Cierre e incidencia común | anEmergencyKeepsTheParentsInformedUntilItIsClosed y anOrdinaryIncidentDoesNotAlarmTheParents | 403 si el conductor intenta cerrar; 200 RESOLVED con el administrador; 400 al enviar novedades después del cierre; una avería no genera avisos | Aceptada |
 
+##### 5.2.4.4. Development Evidence for Sprint Review
+
+En el Sprint 4 los cambios del backend se hicieron en tres bounded contexts. En Stakeholder & Asset Management se agregó el agregado AuthorizedPerson con su controlador /api/v1/authorized-persons. En Trip Execution & Monitoring se agregó el agregado Handover con su controlador /api/v1/handovers y se amplió Incident con los tipos de emergencia, la llamada al servicio y las novedades. En Notifications & Communication, el manejador de eventos del viaje genera los avisos de entrega y de emergencia sin depender del FrontEnd. Las reglas se comprobaron con cuatro pruebas automáticas que llaman a la API con las cuentas de prueba. En el FrontEnd se agregaron la gestión de personas autorizadas, el registro de entregas y el panel de emergencia.
+
+| Repository | Branch | Commit Id | Commit Message | Committed By | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 708eb57 | docs(readme): describe the KidTrack backend on its own | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | a3400c2 | feat(stakeholder): add the persons authorized to receive each student | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 7c49368 | feat(trip): add student handovers and force majeure emergencies | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 4be481a | feat(notifications): inform parents about handovers and emergencies | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 3ca9881 | test: cover the handover and emergency scenarios | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 30916cc | fix: update README title | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 1029780 | feat(stakeholder): manage the persons authorized to receive each student | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 14d7702 | feat(trip): record who receives each student and follow up emergencies | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 61a37b1 | feat(notifications): show delivery and emergency alerts | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-website | feature/video-about-the-product | 3846e5d | Merge pull request #10: add about-the-product video | Salvador Chamorro | 11/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/final-report-closure | c711fed | docs(conclusions): finalize project conclusions and recommendations | Argox16 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/final-report-closure | b574193 | docs(references): add methodological and technical sources | Argox16 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | e5e84c4 | docs(chapter1): refine problem background and align actor roles with AV2 feedback. | Asaltron520 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | 0a65029 | docs(chapter2): fix heading hierarchy and align guardian terminology in strategy. | Asaltron520 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | efc3b44 | docs(chapter2): standardize plan names to Basic, Intermediate, and Complete in glossary. | Asaltron520 | 29/11/2026 |
+
+
 ### 5.3. Validation Interviews
 
 La validación con usuarios es una fase crítica dentro del ciclo de desarrollo ágil de **KidTrack**, la cual permite contrastar los artefactos de software implementados (Landing Page y WebApp) frente a las expectativas, necesidades y fricciones reales de nuestros stakeholders clave. Esta sección detalla el diseño metodológico de los instrumentos de recolección de datos qualitativos, el registro de las sesiones de prueba en entornos controlados y la síntesis de los hallazgos para orientar las iteraciones del producto de cara a la entrega final.
