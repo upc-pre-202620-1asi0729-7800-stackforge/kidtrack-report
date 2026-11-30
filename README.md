@@ -5158,7 +5158,6 @@ En el Sprint 4 el equipo completó la version final de KidTrack, el administrado
 
 ##### 5.2.4.1. Sprint Planning 4
 
-
 | Sprint # | Sprint 4 |
 | :--- | :--- |
 | **Sprint Planning Background** | |
@@ -5174,6 +5173,17 @@ En el Sprint 4 el equipo completó la version final de KidTrack, el administrado
 | Sprint 4 Velocity | 13 Story Points. Es la cantidad de puntos que el equipo acepta para este sprint. |
 | Sum of Story Points | 13 Story Points de 3 historias: US37 (3), US38 (5) y US39 (5). Las tres historias nacen de la retroalimentación del docente y de la tarea crítica "Registrar la entrega del alumno al responsable" de la User Task Matrix (sección 2.3.2). |
 
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+Para este sprint se tomaron como aspectos los tres bounded contexts que cambiaron, las pruebas automáticas, el despliegue y el informe.
+
+| Team Member (Last Name, First Name) | GitHub Username | Stakeholder & Asset Management (L/C) | Trip Execution & Monitoring (L/C) | Notifications & Communication (L/C) | Pruebas automáticas (L/C) | Despliegue (L/C) | Informe (L/C) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chamorro Acero, Salvador Edward | SALVA1704 | C | C | C | C | C | L |
+| De la Cruz De los Santos, Mathias Marcelo | Dela050406 | L | L | L | L | L | C |
+| Ortega Quintana, Jose Zacarias | Argox16 | C | C | C | C | C | C |
+| Ramirez Ruiz, Nickolas | Bynickram02 | C | C | C | C | C | C |
+| Su Caletti, Eddo | Asalreon520 | C | C | C | C | C | C |
 
 
 ### 5.3. Validation Interviews
