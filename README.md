@@ -5250,6 +5250,86 @@ En el Sprint 4 los cambios del backend se hicieron en tres bounded contexts. En 
 | upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | 0a65029 | docs(chapter2): fix heading hierarchy and align guardian terminology in strategy. | Asaltron520 | 29/11/2026 |
 | upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | efc3b44 | docs(chapter2): standardize plan names to Basic, Intermediate, and Complete in glossary. | Asaltron520 | 29/11/2026 |
 
+##### 5.2.4.5. Execution Evidence for Sprint Review
+
+En este sprint la evidencia de ejecución se separa en cuatro partes, para distinguir lo que se publicó de lo que se probó: las pruebas automáticas de las reglas nuevas, las pruebas HTTP hechas contra el backend publicado en Azure, la navegación desde la Landing Page hasta la aplicación en distintos tamaños de pantalla, las funciones nuevas vistas en la aplicación publicada con cada rol y el manejo de errores.
+
+**URL del FrontEnd:** https://victorious-tree-02a19840f.6.azurestaticapps.net
+
+**1. Pruebas automáticas de las reglas del Sprint 4**
+
+Las cuatro pruebas están en src/test/java/com/stackforge/kidtrack/platform/SadPathApiTests.java. Inician sesión con las cuentas de prueba y llaman a la API como lo haría la aplicación. El workflow de despliegue ejecuta mvn clean install, que corre estas pruebas antes de publicar; si alguna fallara, la nueva versión no se publicaría. Por eso, que el backend publicado ya muestre los nuevos endpoints (ver 5.2.4.7) confirma que las pruebas pasaron.
+
+| ID | Prueba | Qué comprueba |
+| :--- | :--- | :--- |
+| AT-01 | authorizedPersonsAreManagedByAdministrators | Solo el administrador registra y elimina personas autorizadas, los duplicados se rechazan y el padre no puede listarlas. |
+| AT-02 | aStudentIsOnlyHandedOverToARegisteredPerson | No hay entregas antes de iniciar el viaje ni a personas de otro alumno; se registra el "no entregado"; no se repite una entrega; el padre recibe el aviso. |
+| AT-03 | anEmergencyKeepsTheParentsInformedUntilItIsClosed | La emergencia indica el servicio y su número, avisa a los padres de los alumnos a bordo, registra la llamada y las novedades, y solo el administrador la cierra. |
+| AT-04 | anOrdinaryIncidentDoesNotAlarmTheParents | Una incidencia común, como una avería, no genera avisos de emergencia. |
+
+**2. Prueba funcional HTTP del backend publicado en Azure**
+
+Estas solicitudes se enviaron el 29/11/2026 a las 23:43 (hora de Lima) al backend publicado, sin usar datos simulados. Su objetivo es comprobar que el servicio responde y protege sus recursos, lo cual es distinto de comprobar que el despliegue terminó (sección 5.2.4.7).
+
+| ID | Solicitud | Resultado esperado | Resultado obtenido | Tiempo |
+| :--- | :--- | :--- | :--- | :--- |
+| HTTP-01 | GET /v3/api-docs` | 200 con la especificación OpenAPI | 200 application/json, 31 rutas y 68 operaciones | 198 ms |
+| HTTP-02 | GET /api/v1/plans` (sin token) | 200, porque los planes son públicos | 200 con los planes Básico, Intermedio y Completo | 196 ms |
+| HTTP-03 | GET /api/v1/handovers (sin token) | 401, porque las entregas son privadas | 401 con cabecera WWW-Authenticate: Bearer | 71 ms |
+| HTTP-04 | GET /api/v1/authorized-persons (sin token) | 401 | 401 con cabecera WWW-Authenticate: Bearer | 73 ms |
+| HTTP-05 | POST /api/v1/incidents/1/updates (sin token) | 401 | 401 con cabecera WWW-Authenticate: Bearer | 84 ms |
+| HTTP-06 | POST /api/v1/authentication/sign-in con cuerpo vacío | 400 con el detalle de la validación | 400 application/problem+json: "password: no debe estar vacío; email: no debe estar vacío" | 383 ms |
+
+La misma prueba se hizo desde Swagger UI con el endpoint GET /api/v1/handovers, sin autorizarse. La respuesta muestra el 401 y las cabeceras de seguridad del servidor (HSTS, X-Frame-Options: DENY y X-Content-Type-Options: nosniff).
+
+![HTTP-03: GET /api/v1/handovers sin token responde 401 desde Swagger UI](assets/images/Chapter-5/Sprint4/swagger-sprint4-handovers-401.png)
+
+
+**3. Funciones nuevas en la aplicación publicada**
+
+El 30/11/2026, entre las 00:31 y las 00:37 (hora de Lima), se ingresó a la aplicación publicada con las cuentas de prueba de cada rol. Las pantallas muestran los datos de prueba del entorno publicado, incluida una emergencia abierta el 25/11/2026 durante las pruebas del equipo. Para no alterar esos datos, en esta revisión no se registraron entregas ni se cerró la emergencia; esos pasos están cubiertos por las pruebas AT-02 y AT-03.
+
+| ID | Rol | Pantalla | Qué se comprueba |
+| :--- | :--- | :--- | :--- |
+| APP-01 | Administrador | Gestión de Comunidad → Alumnos → Personas autorizadas | Cada alumno tiene su lista de personas que pueden recibirlo, con parentesco, documento y teléfono, y un formulario para registrar otra. |
+| APP-02 | Administrador | Monitor de Viajes | La emergencia abierta aparece arriba con los alumnos a bordo, el servicio que corresponde (Policía 105), el envío de novedades y el cierre, que solo ve el administrador. |
+| APP-03 | Conductor | Viajes → viaje en curso | El conductor ve la emergencia con los botones para llamar y registrar la llamada, y cada alumno tiene el botón "Entregar". |
+| APP-04 | Conductor | Entregar a un alumno | Solo se puede elegir a una persona autorizada o marcar que la persona no está registrada; en ese caso el alumno no se entrega y se avisa al padre. |
+| APP-05 | Padre de familia | Seguir Bus | El padre ve qué pasó, que sus hijos están bien, quién está a cargo y a qué servicio se está contactando, sin ver los nombres de alumnos de otras familias. |
+| APP-06 | Padre de familia | Alertas → Notificaciones | Llega el aviso "Emergencia en ruta" con el estado de sus hijos, el conductor, el vehículo y el servicio que se va a contactar. |
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-admin-personas-autorizadas.png" width="380" alt="APP-01: personas autorizadas para recibir a un alumno">
+  <img src="assets/images/Chapter-5/Sprint4/app-admin-emergencia.png" width="380" alt="APP-02: emergencia en el Monitor de Viajes del administrador">
+</p>
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-conductor-emergencia-entregas.png" width="380" alt="APP-03: emergencia y botones de entrega en el viaje del conductor">
+  <img src="assets/images/Chapter-5/Sprint4/app-conductor-entrega.png" width="380" alt="APP-04: el conductor elige quién recibe al alumno">
+</p>
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-padre-emergencia.png" width="380" alt="APP-05: el padre sigue la emergencia en Seguir Bus">
+  <img src="assets/images/Chapter-5/Sprint4/app-padre-notificaciones.png" width="380" alt="APP-06: aviso de emergencia en las notificaciones del padre">
+</p>
+
+**4. Manejo de errores en la aplicación**
+
+| ID | Caso | Resultado esperado | Resultado obtenido |
+| :--- | :--- | :--- | :--- |
+| ERR-01 | Abrir la aplicación con una sesión vencida (token expirado el 19/11/2026) | La aplicación detecta el 401 y lleva al usuario a iniciar sesión | El backend responde 401, pero la aplicación muestra el inicio con todos los contadores en 0 y sin aviso (Problema #4, sección 5.3.3) |
+
+<img src="assets/images/Chapter-5/Sprint4/webapp-sesion-expirada-mobile.png" width="320" alt="ERR-01: inicio del padre con la sesión vencida">
+
+**Validación del Sprint 4 Goal**
+
+| Condición del Sprint Goal | Evidencia | Resultado |
+| :--- | :--- | :--- |
+| El backend rechaza una entrega a una persona no autorizada o duplicada | AT-02 | Cumplida |
+| Una emergencia informa a los padres hasta que el administrador la cierra, sin alarmarlos por una incidencia común | AT-03 y AT-04 | Cumplida |
+| Las pruebas automáticas de esos escenarios pasan | Workflow mvn clean install previo al despliegue | Cumplida |
+| El backend y el FrontEnd publicados muestran las funciones nuevas | HTTP-01 (68 operaciones, incluidas /authorized-persons y /handovers), APP-01 a APP-06 y 5.2.4.7 | Cumplida |
+
 
 ### 5.3. Validation Interviews
 
