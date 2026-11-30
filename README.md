@@ -5330,6 +5330,38 @@ El 30/11/2026, entre las 00:31 y las 00:37 (hora de Lima), se ingresó a la apli
 | Las pruebas automáticas de esos escenarios pasan | Workflow mvn clean install previo al despliegue | Cumplida |
 | El backend y el FrontEnd publicados muestran las funciones nuevas | HTTP-01 (68 operaciones, incluidas /authorized-persons y /handovers), APP-01 a APP-06 y 5.2.4.7 | Cumplida |
 
+##### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En este sprint se agregaron siete operaciones a la documentación OpenAPI, que pasó de 61 a 68 operaciones. Siguen las mismas convenciones del Sprint 3: recursos en plural bajo /api/v1, verbos HTTP según la acción, respuestas en JSON y errores con el formato ProblemDetail.
+
+- **URL base:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/api/v1
+- **Swagger UI:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/swagger-ui.html
+
+**Stakeholder & Asset Management – Personas autorizadas**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /authorized-persons | Listar las personas autorizadas (administrador y conductor) | GET | GET {base}/authorized-persons?childId={id} | Query: childId (opcional) | 200 con la lista. 403 para el padre. |
+| /authorized-persons | Registrar una persona autorizada (administrador) | POST | POST {base}/authorized-persons | Body: childId, fullName, documentNumber, relationship, phone | 201 con el recurso creado. 409 si ya está registrada para ese alumno. 403 si no es administrador. |
+| /authorized-persons/{authorizedPersonId} | Eliminar una persona autorizada (administrador) | DELETE | DELETE {base}/authorized-persons/{id} | Path: id | 204 sin cuerpo. |
+
+**Trip Execution & Monitoring – Entregas**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /handovers | Listar las entregas, de la más antigua a la más reciente | GET | GET {base}/handovers?tripId={id} | Query: tripId (opcional) | 200 con la lista. |
+| /handovers | Registrar la entrega de un alumno (conductor del viaje o administrador) | POST | POST {base}/handovers | Body: tripId, childId, authorizedPersonId (si se entregó) o receiverName (si no se entregó) | 201 con outcome DELIVERED o NOT_DELIVERED. 400 si el viaje no está en curso o la persona es de otro alumno. 403 para el padre u otro conductor. 409 si el alumno ya fue entregado. |
+
+**Trip Execution & Monitoring – Emergencias**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /incidents | Reportar una incidencia o declarar una emergencia | POST | POST {base}/incidents | Body: tripId, type, severity, description, emergencyType (ACCIDENTE, ASALTO, MEDICA o INCENDIO), location, studentIds | 201 con serviceName y servicePhone si es emergencia. 409 si el viaje ya tiene una emergencia abierta. |
+| /incidents/{incidentId}/service-calls | Registrar la llamada al servicio de emergencia (conductor) | POST | POST {base}/incidents/{id}/service-calls | Path: id | 200 con serviceContactedAt. 400 si no la registra el conductor del viaje. |
+| /incidents/{incidentId}/updates | Enviar una novedad de la emergencia | POST | POST {base}/incidents/{id}/updates | Path: id. Body: message, studentsSafe | 200 con la lista de novedades. 400 si la emergencia ya está cerrada. |
+| /incidents/{incidentId} | Cerrar la emergencia (administrador) | PATCH | PATCH {base}/incidents/{id} | Path: id. Body: status RESOLVED, resolution | 200 con status RESOLVED y resolvedAt. 403 para el conductor. |
+
+![Swagger UI con los recursos del Sprint 4](assets/images/Chapter-5/Sprint4/swagger-sprint4-endpoints.png)
 
 ### 5.3. Validation Interviews
 
