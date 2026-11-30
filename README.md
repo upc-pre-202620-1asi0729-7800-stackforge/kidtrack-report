@@ -92,6 +92,7 @@ Proyecto
 | AV1    | 17/09/2026 | De La Cruz De Los Santos, Mathias Marcelo; Ortega Quintana, Jose Zacarias; Su Caletti Eddo; Ramirez Ruiz, Nickolas; Chamorro Acero, Salvador Edward | Se desarrolló el Sprint Review correspondiente a la Semana 4, incluyendo la elaboración del Final Project Documentation Report, la presentación del Final Project Keynote y el reporte individual de desempeño de los integrantes. A nivel de implementación, se desarrolló y desplegó la primera versión del Landing Page. El informe incorpora la carátula, registro de versiones, insights de colaboración, student outcome, y los capítulos I al V, abarcando desde la introducción, levantamiento y especificación de requerimientos, diseño del producto, hasta la implementación, validación y despliegue. Además, se documenta la gestión de configuración del software, el entorno de desarrollo, control de código fuente, convenciones de estilo y configuración de despliegue. Finalmente, se incluye la evidencia completa del Sprint 1: planificación, backlog, desarrollo, ejecución, documentación de servicios, despliegue y análisis de la colaboración del equipo, junto con conclusiones, bibliografía y anexos. |
 | TB1    | 06/10/2026 | De La Cruz De Los Santos, Mathias Marcelo; Ortega Quintana, Jose Zacarias; Su Caletti Eddo; Ramirez Ruiz, Nickolas; Chamorro Acero, Salvador Edward | Se desarrolló el Stage Review correspondiente a la Semana 7. Se corrigieron las observaciones recibidas en la revisión del AV1, entre ellas la coherencia entre el Product Backlog y el Sprint Backlog, la velocity del sprint, la evidencia de validación del Sprint Goal y la evidencia de commits del repositorio del software. A nivel de implementación, se desarrolló y desplegó la primera versión del FrontEnd de KidTrack en Angular, organizado en seis bounded contexts (Identity & Access Management, Subscription & Plan Management, Stakeholder & Asset Management, Fleet & Route Planning, Trip Execution & Monitoring y Notifications & Communication), junto con una Fake API en json-server que reemplaza al backend en esta entrega. El FrontEnd se publicó en Azure Static Web Apps y la Fake API en Azure App Service. También se desplegó una nueva versión del Landing Page, que ahora lleva al FrontEnd. El informe incorpora la evidencia completa del Sprint 2: planificación, líderes y colaboradores por bounded context, backlog con 17 historias y 79 Story Points, evidencia de desarrollo con commits y Pull Requests, evidencia de ejecución, documentación de los recursos de la Fake API, despliegue y análisis de la colaboración del equipo. |
 | AV2 | 10/11/2026 | De La Cruz De Los Santos, Mathias Marcelo; Ortega Quintana, Jose Zacarias; Su Caletti Eddo; Ramirez Ruiz, Nickolas; Chamorro Acero, Salvador Edward | Se incorporó la documentación del Sprint 3, correspondiente a la implementación de la primera versión de los Web Services de KidTrack con Java y Spring Boot, su despliegue en Azure y la integración de la aplicación web con el backend, reemplazando la API simulada utilizada en TB1. Se documentaron las operaciones de los servicios mediante Swagger/OpenAPI, sus parámetros, ejemplos de respuesta y evidencias de interacción. Asimismo, se incorporaron las evidencias de desarrollo, ejecución, despliegue y colaboración correspondientes al sprint. Se actualizaron las conclusiones y recomendaciones según el avance de AV2, diferenciando los resultados técnicos de las hipótesis que requieren medición con usuarios, y se añadió la estructura de la sección Video About-the-Team. |
+| TB2 | 30/11/2026 | De La Cruz De Los Santos, Mathias Marcelo; Ortega Quintana, Jose Zacarias; Su Caletti Eddo; Ramirez Ruiz, Nickolas; Chamorro Acero, Salvador Edward | Se incorporó la documentación del Sprint 4 junto con el levantamiento y resolución de correcciones técnicas en el backend y el frontend para estabilizar la plataforma. Asimismo, se refinaron los contenidos previos del informe para alinear los roles operativos (Administrador, Conductor y Apoderado) y delimitar el alcance base del MVP frente a planes superiores. Finalmente, se integraron las evidencias de cierre del ciclo de vida del producto, las conclusiones finales, la bibliografía, los anexos, el Project Report Collaboration Insights, la actualización del Student Outcome y las secciones Video About-the-Product y About-the-Team para la entrega final. |
 
 <br><br><br>
 <br><br><br>
@@ -140,21 +141,6 @@ El equipo ha utilizado un flujo de trabajo en github: [https://github.com/upc-pr
 
 **Insights - Platform** 
 ![KidTrack Landing Page](assets/images/Chapter-5/Sprint3/Insights-Platform.png)
-
-### Sprint 4
-
-**Insights - Report** 
-![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Report.png)
-
-**Insights - Landing Page** 
-![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Landing-Page.png)
-
-**Insights - Front End** 
-![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Front-End.png)
-
-**Insights - Platform** 
-![KidTrack Landing Page](assets/images/Chapter-5/Sprint4/Insights-Platform.png)
-
 
 <br><br>
 <br><br><br>
@@ -5863,39 +5849,3 @@ Los tiempos de inicio se completarán según la edición final del video.
 - springdoc.org. (s. f.). *springdoc-openapi v2* [Documentación]. Recuperado el 29 de noviembre de 2026, de https://springdoc.org/v2/
 
 - Superintendencia de Transporte Terrestre de Personas, Carga y Mercancías. (2025). *Sutran (MTC) sensibilizó a más de 47 000 escolares sobre seguridad vial*. Gob.pe. Recuperado el 9 de abril de 2026, de https://www.gob.pe/institucion/sutran/noticias/1255228-sutran-mtc-sensibilizo-a-mas-de-47-000-escolares-sobre-seguridad-vial-en-lo-que-va-del-2025
-
-## Anexos
-
-### Anexo A. Videos de Exposiciones
-
-Este anexo reúne los videos de exposición de las entregas de KidTrack. Cada grabación corresponde a la presentación del avance del proyecto en su respectiva evaluación.
-
-| Entrega | Título de la exposición | Enlace en Microsoft Stream/Clipchamp |
-| :--- | :--- | :--- |
-| AV1 | KidTrack — Presentación del avance AV1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQBNudyFiYXxSqPRFRGg7AiUAXp1LDNVazZ_1cUZgJ8aHnI?e=8juzWn |
-| TB1 | KidTrack — Presentación del trabajo parcial TB1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQCgPO1qFFCQSKdJTAHao0MzAczQ4e6nsgZzrmt22sTofdk?e=mkaje0 |
-| AV2 | KidTrack — Presentación del avance AV2 | https://1drv.ms/v/c/a3bda66c80e2095c/IQARxO77lEZEQqdmkjRpWHcqAahGNzoX7OM0of6AtH5OPc0?e=fSz2gi |
-| TB2 | KidTrack — Presentación final del proyecto | Pendiente  |
-
-### Anexo B. Repositorios del proyecto
-
-Los siguientes repositorios contienen el informe y el código fuente de los componentes de KidTrack. Permiten consultar los archivos del proyecto y el historial de cambios registrado por el equipo.
-
-| Componente | Contenido | Repositorio |
-| :--- | :--- | :--- |
-| Project Report | Documentación del proyecto y archivos de evidencias. | [kidtrack-report](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report) |
-| Landing Page | Código del sitio informativo del producto. | [kidtrack-website](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-website) |
-| Web Application | Código del frontend y de las interfaces por rol. | [kidtrack-webapp](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp) |
-| Backend Services | Código de los servicios, reglas de negocio y persistencia. | [kidtrack-platform](https://github.com/upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform) |
-
-### Anexo C. Acceso a los productos y documentación de la API
-
-Este anexo centraliza las direcciones de los productos publicadas en el informe. Las evidencias de implementación, ejecución y despliegue se desarrollan en el capítulo V.
-
-| Recurso | Descripción | Enlace |
-| :--- | :--- | :--- |
-| Landing Page | Presentación de KidTrack, sus características y propuesta de valor. | [Landing Page](https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/) |
-| Web Application | Acceso a la aplicación para administradores, conductores y apoderados. | [Acceder a KidTrack](https://victorious-tree-02a19840f.6.azurestaticapps.net) |
-| Swagger UI | Consulta de las operaciones y contratos de los servicios backend. | [Consultar la documentación de la API](https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/swagger-ui.html) |
-
-
