@@ -5152,6 +5152,283 @@ En las siguientes capturas se ve la participación de cada integrante en los rep
 **Report**
 ![KidTrack Landing Page](assets/images/Chapter-5/Sprint3/Insights-Report.png)
 
+#### 5.2.4. Sprint 4
+
+En el Sprint 4 el equipo completó la version final de KidTrack, el administrador registra a las personas autorizadas para recoger a cada alumno, el conductor deja constancia de a quién entregó a cada alumno y hace el seguimiento de las emergencias, y el padre recibe un aviso en cada paso.
+
+##### 5.2.4.1. Sprint Planning 4
+
+| Sprint # | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-23 |
+| Time | 10:00 AM |
+| Location | Reunión virtual por Microsoft Teams, con seguimiento por Discord |
+| Prepared By | Salvador Chamorro Acero |
+| Attendees (to planning meeting) | Chamorro Acero, Salvador Edward / De la Cruz De los Santos, Mathias Marcelo / Ortega Quintana, Jose Zacarias / Ramirez Ruiz, Nickolas / Su Caletti, Eddo |
+| Sprint 3 Review Summary | En el Sprint 3 se publicó la primera versión de los Web Services de KidTrack en Java y Spring Boot, desplegados en Azure App Service, con su documentación en Swagger, y el FrontEnd dejó de usar la Fake API. Se aceptaron los 32 Story Points comprometidos. La retroalimentación de AV2 reconoció el despliegue y la documentación, y pidió pruebas HTTP reales, trazabilidad por historia, una matriz de hallazgos de validación y el cierre de las observaciones de AV1. |
+| Sprint 3 Retrospective Summary | **Lo que salió bien:** mantener las mismas rutas de la API permitió cambiar la Fake API por el backend sin rehacer las vistas, y el despliegue automático con GitHub Actions publicó cada cambio sin pasos manuales. **Lo que se debe mejorar:** en el backend se integró el código con commits directos, sin Pull Requests, y las pruebas de aceptación no quedaron enlazadas a cada historia en el informe. **Acciones:** describir cada escenario nuevo con una prueba automática, registrar en el informe la prueba de cada historia y documentar con honestidad cómo se integró cada repositorio. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | **Nuestro enfoque es** que KidTrack controle a quién se entrega cada alumno y acompañe a la familia durante una emergencia: el administrador registra a las personas autorizadas, el conductor registra cada entrega y el seguimiento de la emergencia, y el padre recibe un aviso en cada paso. **Creemos que esto les da** a los padres la certeza de quién recibió a su hijo y de qué está pasando si ocurre una emergencia, y a los transportistas un respaldo de que cumplieron el procedimiento. **Lo confirmaremos cuando** el backend rechace una entrega a una persona no autorizada o duplicada, cuando una emergencia informe a los padres hasta que el administrador la cierre sin alarmarlos por una incidencia común, cuando las pruebas automáticas de esos escenarios pasen y cuando el backend y el FrontEnd publicados en Azure muestren estas funciones. |
+| Sprint 4 Velocity | 13 Story Points. Es la cantidad de puntos que el equipo acepta para este sprint. |
+| Sum of Story Points | 13 Story Points de 3 historias: US37 (3), US38 (5) y US39 (5). Las tres historias nacen de la retroalimentación del docente y de la tarea crítica "Registrar la entrega del alumno al responsable" de la User Task Matrix (sección 2.3.2). |
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+Para este sprint se tomaron como aspectos los tres bounded contexts que cambiaron, las pruebas automáticas, el despliegue y el informe.
+
+| Team Member (Last Name, First Name) | GitHub Username | Stakeholder & Asset Management (L/C) | Trip Execution & Monitoring (L/C) | Notifications & Communication (L/C) | Pruebas automáticas (L/C) | Despliegue (L/C) | Informe (L/C) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Chamorro Acero, Salvador Edward | SALVA1704 | C | C | C | C | C | L |
+| De la Cruz De los Santos, Mathias Marcelo | Dela050406 | L | L | L | L | L | C |
+| Ortega Quintana, Jose Zacarias | Argox16 | C | C | C | C | C | C |
+| Ramirez Ruiz, Nickolas | Bynickram02 | C | C | C | C | C | C |
+| Su Caletti, Eddo | Asalreon520 | C | C | C | C | C | C |
+
+##### 5.2.4.3. Sprint Backlog 4
+
+El objetivo del Sprint 4 fue validar el Sprint 4 Goal mediante el registro de personas autorizadas, el registro de la entrega de cada alumno y el seguimiento de emergencias, todos con avisos a los padres.
+
+De los 13 Story Points comprometidos en el Sprint Planning se aceptaron los 13. La aceptación de cada historia se contrastó con sus escenarios y con la prueba automática que los verifica, como se muestra después de la tabla.
+
+**URL del Board:** [KidTrack](https://trello.com/b/SUgGiFTd/kidtrack)
+
+| Sprint # | Sprint 4 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **User Story** | | **Work-Item / Task** | | | | | |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| US37 | Personas Autorizadas | T01 | Persona autorizada en el backend | Crear el agregado AuthorizedPerson con nombre, documento, parentesco y teléfono, su repositorio y los datos de prueba. | 3 | Mathias | Done |
+|  |  | T02 | Endpoints de personas autorizadas | Listar, registrar y eliminar personas autorizadas; solo el administrador registra y elimina, y se rechazan los duplicados. | 2 | Mathias | Done |
+|  |  | T03 | Gestión en el FrontEnd | Mostrar y administrar las personas autorizadas de cada alumno en la vista de gestión de la comunidad. | 2 | Mathias | Done |
+| US38 | Entrega a Persona Autorizada | T01 | Registro de entrega en el backend | Crear el agregado Handover con resultado entregado o no entregado; solo se registra durante un viaje en curso y una sola vez por alumno. | 4 | Mathias | Done |
+|  |  | T02 | Endpoints de entregas | Listar las entregas de un viaje y registrar una entrega; solo el conductor del viaje o un administrador pueden hacerlo. | 2 | Mathias | Done |
+|  |  | T03 | Avisos de entrega al padre | Generar en el backend los avisos ENTREGA y NO_ENTREGADO con el nombre de quien recibió al alumno. | 2 | Mathias | Done |
+|  |  | T04 | Entrega en el FrontEnd | Permitir al conductor elegir a la persona autorizada al entregar a cada alumno y mostrar al padre quién lo recibió. | 4 | Mathias | Done |
+| US39 | Seguimiento de Emergencias | T01 | Tipos de emergencia | Definir los tipos de emergencia con el servicio y el número que corresponde: SAMU 106, Policía 105 y Bomberos 116. | 2 | Mathias | Done |
+|  |  | T02 | Llamada al servicio y novedades | Registrar que el conductor llamó al servicio y permitir enviar novedades mientras la emergencia está abierta. | 3 | Mathias | Done |
+|  |  | T03 | Avisos de emergencia al padre | Avisar a los padres de los alumnos a bordo al declarar, actualizar y cerrar la emergencia, sin avisar por incidencias comunes. | 2 | Mathias | Done |
+|  |  | T04 | Panel de emergencia en el FrontEnd | Mostrar el panel de seguimiento de la emergencia al conductor y al administrador, y los avisos en el centro de alertas. | 4 | Mathias | Done |
+| — | Tareas generales del Sprint | T01 | Pruebas automáticas | Escribir las pruebas de personas autorizadas, entregas, emergencias e incidencias comunes contra la API. | 3 | Mathias | Done |
+|  |  | T02 | Despliegue | Publicar en Azure las nuevas versiones del backend y del FrontEnd mediante sus workflows. | 1 | Mathias | Done |
+|  |  | T03 | Correcciones de los capítulos I y II | Ajustar títulos, terminología y artefactos Lean UX según la retroalimentación de AV2. | 3 | Eddo | Done |
+|  |  | T04 | Conclusiones y bibliografía | Redactar la versión final de las conclusiones y completar las fuentes. | 3 | Jose | Done |
+|  |  | T05 | Documentar el Sprint 4 y cerrar observaciones | Redactar el Sprint 4, las matrices de trazabilidad y el cierre de observaciones de AV1 y AV2. | 6 | Salvador | Done |
+
+**Aceptación de las historias del Sprint 4**
+
+| Historia | Escenario | Prueba que lo verifica | Resultado esperado | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| US37 | S1 Registrar una persona autorizada | authorizedPersonsAreManagedByAdministrators | 201 Created con el nombre registrado; el conductor ve 2 autorizados del alumno | Aceptada |
+| US37 | S2 Registro duplicado | authorizedPersonsAreManagedByAdministrators | 409 Conflict | Aceptada |
+| US37 | S3 Solo el administrador | authorizedPersonsAreManagedByAdministrators | 403 Forbidden para el conductor al registrar y para el padre al listar; 204 al eliminar como administrador | Aceptada |
+| US38 | S1 Entrega a persona autorizada | aStudentIsOnlyHandedOverToARegisteredPerson | 201 Created con resultado DELIVERED y aviso ENTREGA al padre | Aceptada |
+| US38 | S2 Persona no autorizada o no entregado | aStudentIsOnlyHandedOverToARegisteredPerson | 400 si la persona es de otro alumno o el viaje no empezó; 403 para el padre y para otro conductor; NOT_DELIVERED con aviso NO_ENTREGADO | Aceptada |
+| US38 | S3 Entrega duplicada | aStudentIsOnlyHandedOverToARegisteredPerson | 409 Conflict | Aceptada |
+| US39 | S1 Declarar la emergencia | anEmergencyKeepsTheParentsInformedUntilItIsClosed | 201 Created con tipo EMERGENCIA, severidad HIGH y servicio "el SAMU" 106; un aviso para los padres de los alumnos a bordo | Aceptada |
+| US39 | S2 Llamada y novedades | anEmergencyKeepsTheParentsInformedUntilItIsClosed | 200 con la hora de la llamada y la novedad; aviso ACTUALIZACION al padre | Aceptada |
+| US39 | S3 Cierre e incidencia común | anEmergencyKeepsTheParentsInformedUntilItIsClosed y anOrdinaryIncidentDoesNotAlarmTheParents | 403 si el conductor intenta cerrar; 200 RESOLVED con el administrador; 400 al enviar novedades después del cierre; una avería no genera avisos | Aceptada |
+
+##### 5.2.4.4. Development Evidence for Sprint Review
+
+En el Sprint 4 los cambios del backend se hicieron en tres bounded contexts. En Stakeholder & Asset Management se agregó el agregado AuthorizedPerson con su controlador /api/v1/authorized-persons. En Trip Execution & Monitoring se agregó el agregado Handover con su controlador /api/v1/handovers y se amplió Incident con los tipos de emergencia, la llamada al servicio y las novedades. En Notifications & Communication, el manejador de eventos del viaje genera los avisos de entrega y de emergencia sin depender del FrontEnd. Las reglas se comprobaron con cuatro pruebas automáticas que llaman a la API con las cuentas de prueba. En el FrontEnd se agregaron la gestión de personas autorizadas, el registro de entregas y el panel de emergencia.
+
+| Repository | Branch | Commit Id | Commit Message | Committed By | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 708eb57 | docs(readme): describe the KidTrack backend on its own | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | a3400c2 | feat(stakeholder): add the persons authorized to receive each student | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 7c49368 | feat(trip): add student handovers and force majeure emergencies | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 4be481a | feat(notifications): inform parents about handovers and emergencies | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-platform | main | 3ca9881 | test: cover the handover and emergency scenarios | Mathias De la Cruz | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 30916cc | fix: update README title | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 1029780 | feat(stakeholder): manage the persons authorized to receive each student | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 14d7702 | feat(trip): record who receives each student and follow up emergencies | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-webapp | main | 61a37b1 | feat(notifications): show delivery and emergency alerts | Dela0405 | 25/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-website | feature/video-about-the-product | 3846e5d | Merge pull request #10: add about-the-product video | Salvador Chamorro | 11/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/final-report-closure | c711fed | docs(conclusions): finalize project conclusions and recommendations | Argox16 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/final-report-closure | b574193 | docs(references): add methodological and technical sources | Argox16 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | e5e84c4 | docs(chapter1): refine problem background and align actor roles with AV2 feedback. | Asaltron520 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | 0a65029 | docs(chapter2): fix heading hierarchy and align guardian terminology in strategy. | Asaltron520 | 29/11/2026 |
+| upc-pre-202620-1asi0729-7800-stackforge/kidtrack-report | feature/Corrections-and-improvements-for-chapters-1-through-4 | efc3b44 | docs(chapter2): standardize plan names to Basic, Intermediate, and Complete in glossary. | Asaltron520 | 29/11/2026 |
+
+##### 5.2.4.5. Execution Evidence for Sprint Review
+
+En este sprint la evidencia de ejecución se separa en cuatro partes, para distinguir lo que se publicó de lo que se probó: las pruebas automáticas de las reglas nuevas, las pruebas HTTP hechas contra el backend publicado en Azure, la navegación desde la Landing Page hasta la aplicación en distintos tamaños de pantalla, las funciones nuevas vistas en la aplicación publicada con cada rol y el manejo de errores.
+
+**URL del FrontEnd:** https://victorious-tree-02a19840f.6.azurestaticapps.net
+
+**1. Pruebas automáticas de las reglas del Sprint 4**
+
+Las cuatro pruebas están en src/test/java/com/stackforge/kidtrack/platform/SadPathApiTests.java. Inician sesión con las cuentas de prueba y llaman a la API como lo haría la aplicación. El workflow de despliegue ejecuta mvn clean install, que corre estas pruebas antes de publicar; si alguna fallara, la nueva versión no se publicaría. Por eso, que el backend publicado ya muestre los nuevos endpoints (ver 5.2.4.7) confirma que las pruebas pasaron.
+
+| ID | Prueba | Qué comprueba |
+| :--- | :--- | :--- |
+| AT-01 | authorizedPersonsAreManagedByAdministrators | Solo el administrador registra y elimina personas autorizadas, los duplicados se rechazan y el padre no puede listarlas. |
+| AT-02 | aStudentIsOnlyHandedOverToARegisteredPerson | No hay entregas antes de iniciar el viaje ni a personas de otro alumno; se registra el "no entregado"; no se repite una entrega; el padre recibe el aviso. |
+| AT-03 | anEmergencyKeepsTheParentsInformedUntilItIsClosed | La emergencia indica el servicio y su número, avisa a los padres de los alumnos a bordo, registra la llamada y las novedades, y solo el administrador la cierra. |
+| AT-04 | anOrdinaryIncidentDoesNotAlarmTheParents | Una incidencia común, como una avería, no genera avisos de emergencia. |
+
+**2. Prueba funcional HTTP del backend publicado en Azure**
+
+Estas solicitudes se enviaron el 29/11/2026 a las 23:43 (hora de Lima) al backend publicado, sin usar datos simulados. Su objetivo es comprobar que el servicio responde y protege sus recursos, lo cual es distinto de comprobar que el despliegue terminó (sección 5.2.4.7).
+
+| ID | Solicitud | Resultado esperado | Resultado obtenido | Tiempo |
+| :--- | :--- | :--- | :--- | :--- |
+| HTTP-01 | GET /v3/api-docs` | 200 con la especificación OpenAPI | 200 application/json, 31 rutas y 68 operaciones | 198 ms |
+| HTTP-02 | GET /api/v1/plans` (sin token) | 200, porque los planes son públicos | 200 con los planes Básico, Intermedio y Completo | 196 ms |
+| HTTP-03 | GET /api/v1/handovers (sin token) | 401, porque las entregas son privadas | 401 con cabecera WWW-Authenticate: Bearer | 71 ms |
+| HTTP-04 | GET /api/v1/authorized-persons (sin token) | 401 | 401 con cabecera WWW-Authenticate: Bearer | 73 ms |
+| HTTP-05 | POST /api/v1/incidents/1/updates (sin token) | 401 | 401 con cabecera WWW-Authenticate: Bearer | 84 ms |
+| HTTP-06 | POST /api/v1/authentication/sign-in con cuerpo vacío | 400 con el detalle de la validación | 400 application/problem+json: "password: no debe estar vacío; email: no debe estar vacío" | 383 ms |
+
+La misma prueba se hizo desde Swagger UI con el endpoint GET /api/v1/handovers, sin autorizarse. La respuesta muestra el 401 y las cabeceras de seguridad del servidor (HSTS, X-Frame-Options: DENY y X-Content-Type-Options: nosniff).
+
+![HTTP-03: GET /api/v1/handovers sin token responde 401 desde Swagger UI](assets/images/Chapter-5/Sprint4/swagger-sprint4-handovers-401.png)
+
+
+**3. Funciones nuevas en la aplicación publicada**
+
+El 30/11/2026, entre las 00:31 y las 00:37 (hora de Lima), se ingresó a la aplicación publicada con las cuentas de prueba de cada rol. Las pantallas muestran los datos de prueba del entorno publicado, incluida una emergencia abierta el 25/11/2026 durante las pruebas del equipo. Para no alterar esos datos, en esta revisión no se registraron entregas ni se cerró la emergencia; esos pasos están cubiertos por las pruebas AT-02 y AT-03.
+
+| ID | Rol | Pantalla | Qué se comprueba |
+| :--- | :--- | :--- | :--- |
+| APP-01 | Administrador | Gestión de Comunidad → Alumnos → Personas autorizadas | Cada alumno tiene su lista de personas que pueden recibirlo, con parentesco, documento y teléfono, y un formulario para registrar otra. |
+| APP-02 | Administrador | Monitor de Viajes | La emergencia abierta aparece arriba con los alumnos a bordo, el servicio que corresponde (Policía 105), el envío de novedades y el cierre, que solo ve el administrador. |
+| APP-03 | Conductor | Viajes → viaje en curso | El conductor ve la emergencia con los botones para llamar y registrar la llamada, y cada alumno tiene el botón "Entregar". |
+| APP-04 | Conductor | Entregar a un alumno | Solo se puede elegir a una persona autorizada o marcar que la persona no está registrada; en ese caso el alumno no se entrega y se avisa al padre. |
+| APP-05 | Padre de familia | Seguir Bus | El padre ve qué pasó, que sus hijos están bien, quién está a cargo y a qué servicio se está contactando, sin ver los nombres de alumnos de otras familias. |
+| APP-06 | Padre de familia | Alertas → Notificaciones | Llega el aviso "Emergencia en ruta" con el estado de sus hijos, el conductor, el vehículo y el servicio que se va a contactar. |
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-admin-personas-autorizadas.png" width="380" alt="APP-01: personas autorizadas para recibir a un alumno">
+  <img src="assets/images/Chapter-5/Sprint4/app-admin-emergencia.png" width="380" alt="APP-02: emergencia en el Monitor de Viajes del administrador">
+</p>
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-conductor-emergencia-entregas.png" width="380" alt="APP-03: emergencia y botones de entrega en el viaje del conductor">
+  <img src="assets/images/Chapter-5/Sprint4/app-conductor-entrega.png" width="380" alt="APP-04: el conductor elige quién recibe al alumno">
+</p>
+
+<p>
+  <img src="assets/images/Chapter-5/Sprint4/app-padre-emergencia.png" width="380" alt="APP-05: el padre sigue la emergencia en Seguir Bus">
+  <img src="assets/images/Chapter-5/Sprint4/app-padre-notificaciones.png" width="380" alt="APP-06: aviso de emergencia en las notificaciones del padre">
+</p>
+
+**4. Manejo de errores en la aplicación**
+
+| ID | Caso | Resultado esperado | Resultado obtenido |
+| :--- | :--- | :--- | :--- |
+| ERR-01 | Abrir la aplicación con una sesión vencida (token expirado el 19/11/2026) | La aplicación detecta el 401 y lleva al usuario a iniciar sesión | El backend responde 401, pero la aplicación muestra el inicio con todos los contadores en 0 y sin aviso (Problema #4, sección 5.3.3) |
+
+<img src="assets/images/Chapter-5/Sprint4/webapp-sesion-expirada-mobile.png" width="320" alt="ERR-01: inicio del padre con la sesión vencida">
+
+**Validación del Sprint 4 Goal**
+
+| Condición del Sprint Goal | Evidencia | Resultado |
+| :--- | :--- | :--- |
+| El backend rechaza una entrega a una persona no autorizada o duplicada | AT-02 | Cumplida |
+| Una emergencia informa a los padres hasta que el administrador la cierra, sin alarmarlos por una incidencia común | AT-03 y AT-04 | Cumplida |
+| Las pruebas automáticas de esos escenarios pasan | Workflow mvn clean install previo al despliegue | Cumplida |
+| El backend y el FrontEnd publicados muestran las funciones nuevas | HTTP-01 (68 operaciones, incluidas /authorized-persons y /handovers), APP-01 a APP-06 y 5.2.4.7 | Cumplida |
+
+##### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+En este sprint se agregaron siete operaciones a la documentación OpenAPI, que pasó de 61 a 68 operaciones. Siguen las mismas convenciones del Sprint 3: recursos en plural bajo /api/v1, verbos HTTP según la acción, respuestas en JSON y errores con el formato ProblemDetail.
+
+- **URL base:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/api/v1
+- **Swagger UI:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/swagger-ui.html
+
+**Stakeholder & Asset Management – Personas autorizadas**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /authorized-persons | Listar las personas autorizadas (administrador y conductor) | GET | GET {base}/authorized-persons?childId={id} | Query: childId (opcional) | 200 con la lista. 403 para el padre. |
+| /authorized-persons | Registrar una persona autorizada (administrador) | POST | POST {base}/authorized-persons | Body: childId, fullName, documentNumber, relationship, phone | 201 con el recurso creado. 409 si ya está registrada para ese alumno. 403 si no es administrador. |
+| /authorized-persons/{authorizedPersonId} | Eliminar una persona autorizada (administrador) | DELETE | DELETE {base}/authorized-persons/{id} | Path: id | 204 sin cuerpo. |
+
+**Trip Execution & Monitoring – Entregas**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /handovers | Listar las entregas, de la más antigua a la más reciente | GET | GET {base}/handovers?tripId={id} | Query: tripId (opcional) | 200 con la lista. |
+| /handovers | Registrar la entrega de un alumno (conductor del viaje o administrador) | POST | POST {base}/handovers | Body: tripId, childId, authorizedPersonId (si se entregó) o receiverName (si no se entregó) | 201 con outcome DELIVERED o NOT_DELIVERED. 400 si el viaje no está en curso o la persona es de otro alumno. 403 para el padre u otro conductor. 409 si el alumno ya fue entregado. |
+
+**Trip Execution & Monitoring – Emergencias**
+
+| Endpoint | Acción | Verbo HTTP | Sintaxis de llamada | Parámetros | Respuesta |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| /incidents | Reportar una incidencia o declarar una emergencia | POST | POST {base}/incidents | Body: tripId, type, severity, description, emergencyType (ACCIDENTE, ASALTO, MEDICA o INCENDIO), location, studentIds | 201 con serviceName y servicePhone si es emergencia. 409 si el viaje ya tiene una emergencia abierta. |
+| /incidents/{incidentId}/service-calls | Registrar la llamada al servicio de emergencia (conductor) | POST | POST {base}/incidents/{id}/service-calls | Path: id | 200 con serviceContactedAt. 400 si no la registra el conductor del viaje. |
+| /incidents/{incidentId}/updates | Enviar una novedad de la emergencia | POST | POST {base}/incidents/{id}/updates | Path: id. Body: message, studentsSafe | 200 con la lista de novedades. 400 si la emergencia ya está cerrada. |
+| /incidents/{incidentId} | Cerrar la emergencia (administrador) | PATCH | PATCH {base}/incidents/{id} | Path: id. Body: status RESOLVED, resolution | 200 con status RESOLVED y resolvedAt. 403 para el conductor. |
+
+![Swagger UI con los recursos del Sprint 4](assets/images/Chapter-5/Sprint4/swagger-sprint4-endpoints.png)
+
+##### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+En el Sprint 4 no se crearon recursos nuevos en Azure. Las nuevas versiones se publicaron con los mismos workflows del Sprint 3, que se ejecutan al subir cambios a la rama main.
+
+**Web Services**
+
+- Los commits del 25/11/2026 en main activaron el workflow "Build and deploy JAR app to Azure Web App - kidtrack-platform", que compila con Maven, ejecuta las pruebas y publica el archivo .jar en Azure App Service.
+- La documentación publicada pasó de 61 operaciones (Sprint 3) a 68 operaciones en 31 rutas, e incluye los recursos Authorized persons y Handovers.
+- La ejecución #2 del workflow, con el commit `3ca9881` del 25/11/2026 a las 14:23, terminó correctamente en 1 min 43 s.
+
+![Ejecución del workflow de despliegue de los Web Services en el Sprint 4](assets/images/Chapter-5/Sprint4/actions-platform-sprint4.png)
+
+**URL:** https://kidtrack-platform-amfpcyand9b8hrdz.chilecentral-01.azurewebsites.net/api/v1
+
+![Swagger UI del backend publicado con los recursos del Sprint 4](assets/images/Chapter-5/Sprint4/swagger-sprint4-overview.png)
+
+**FrontEnd**
+
+- Los commits del 25/11/2026 en `main` activaron el workflow de Azure Static Web Apps, que compila la aplicación Angular y publica la nueva versión con la gestión de personas autorizadas, el registro de entregas y el panel de emergencia.
+- La ejecución #5 del workflow "Azure Static Web Apps CI/CD", con el commit `61a37b1` del 25/11/2026 a las 14:26, terminó correctamente en 1 min 33 s.
+
+![Ejecución del workflow de despliegue del FrontEnd en el Sprint 4](assets/images/Chapter-5/Sprint4/actions-webapp-sprint4.png)
+
+**URL:** https://victorious-tree-02a19840f.6.azurestaticapps.net
+
+**Landing Page**
+
+- El 11/11/2026 se integró en `main` el Pull Request #10, que incrusta el video About-the-Product en la sección "Conoce KidTrack en video". GitHub Pages publicó el cambio automáticamente.
+
+![Pull Requests de la Landing Page con el #10 del video About-the-Product](assets/images/Chapter-5/Sprint4/landing-prs-sprint4.png)
+
+**URL:** https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/#about
+
+##### 5.2.4.8. Team Collaboration Insights during Sprint
+
+En este sprint el desarrollo del backend y del FrontEnd lo integró Mathias, mientras que el informe se trabajó en ramas por tema con Pull Requests. Para responder a la observación de AV2 sobre trazabilidad, la siguiente matriz resume cómo se integró cada producto en todo el proyecto. Los datos salen del historial de Git de cada repositorio.
+
+| Producto | Bounded context o tema | Rama de trabajo | Integración | Autor | Integró |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| FrontEnd (Sprint 2) | Subscription & Plan Management | feature/subscription-and-plan-management | PR #1 y #2 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Trip Execution & Monitoring | feature/trip-execution-and-monitoring | PR #3 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Notifications & Communication | feature/notifications-and-communication | PR #4 | Salvador | Salvador Chamorro |
+| FrontEnd (Sprint 2) | Identity & Access Management | feature/identity-and-access-management | PR #5 | Jose | Argox16 |
+| FrontEnd (Sprint 2) | Fleet & Route Planning | feature/fleet-and-route-planning | PR #6 | Eddo | Eddo Su Caletti |
+| FrontEnd (Sprint 2) | Shared | feature/shared | PR #7 | Nickolas | Bynickram02 |
+| FrontEnd (Sprint 2) | Stakeholder & Asset Management | stakeholder-and-asset-management | PR #8 | Mathias | Dela0405 |
+| FrontEnd (Sprint 2) | Release a main | develop → main | PR #9 | Equipo | Dela050406 |
+| FrontEnd (Sprint 3 y 4) | Conexión con el backend, entregas y emergencias | main | Commits directos | Nickolas, Mathias | — |
+| Web Services (Sprint 3 y 4) | Los seis bounded contexts | develop y main | Commits directos con el autor de cada parte | Mathias, Nickolas, Eddo, Salvador | — |
+| Landing Page | Secciones de la página | feature/Nav-layout-base, feature/hero-stats, feature/cta-footer, feature/plans-how | PR #1 a #4 | Mathias, Nickolas, Jose, Salvador | Cada autor |
+| Landing Page | Releases y video | develop → main, feature/video-about-the-product | PR #5 a #10 | Equipo, Salvador | Dela0405, Dela050406, Salvador Chamorro |
+| Informe | Capítulos, sprints y cierre | feature/chapter-*, feature/sprint3, feature/report-updates, feature/final-report-closure | PR #1 a #87 | Equipo | El autor de cada rama |
+
+El historial muestra que el FrontEnd del Sprint 2, la Landing Page y el informe siguieron el flujo de GitFlow con ramas y Pull Requests, mientras que el backend y los cambios del FrontEnd de los Sprints 3 y 4 se integraron con commits directos. En esos commits cada aporte conserva a su autor, pero no hay una revisión registrada en un Pull Request. El equipo lo reconoce como una oportunidad de mejora del proceso (ver "Cierre de observaciones de AV1 y AV2" en Conclusiones).
+
+En el repositorio de los Web Services, la gráfica de contribuciones de noviembre muestra los commits del Sprint 3 (semana del 9 de noviembre) y los del Sprint 4 (semana del 23 de noviembre), con el detalle por autor.
+
+![Insights de los Web Services en el Sprint 4](assets/images/Chapter-5/Sprint4/insights-platform-sprint4.png)
+
+En el FrontEnd, la gráfica de la rama `main` muestra los commits de Nickolas en la semana del 9 de noviembre (Sprint 3) y los de Mathias en la semana del 23 de noviembre (Sprint 4).
+
+![Insights del FrontEnd en el Sprint 4](assets/images/Chapter-5/Sprint4/insights-webapp-sprint4.png)
+
+En el informe, el trabajo del Sprint 4 se integró a `develop` con los Pull Requests #86 (conclusiones y recomendaciones) y #87 (bibliografía), ambos de Jose.
+
+![Pull Requests del informe en el Sprint 4](assets/images/Chapter-5/Sprint4/report-prs-sprint4.png)
 
 ### 5.3. Validation Interviews
 
