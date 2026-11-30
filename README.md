@@ -1596,9 +1596,9 @@ El tono de voz en **KidTrack** está alineado con la misión de la plataforma: g
 
 #### 4.1.2. Web Style Guidelines
 
-El diseño web de KidTrack está optimizado para proporcionar una experiencia de usuario fluida y profesional. La estructura flexible organiza el contenido con claridad, empleando espacios en blanco estratégicos para evitar la saturación visual y priorizar la información crítica de seguridad. Las tarjetas de planes y secciones de roles mantienen proporciones equilibradas para guiarnos jerárquicamente.
+El diseño web de **KidTrack** está optimizado para proporcionar una experiencia de usuario fluida y profesional. La estructura flexible organiza el contenido con claridad, empleando espacios en blanco estratégicos para evitar la saturación visual y priorizar la información crítica de seguridad y operación (como el estado del trayecto, paradas, abordaje e incidencias dentro del alcance base del MVP, reservando el rastreo GPS continuo para planes superiores). Las tarjetas de planes y las secciones vinculadas a los roles de **Administrador**, **Conductor** y **Apoderado** mantienen proporciones equilibradas para guiar la lectura de forma jerárquica.
 
-En términos de interactividad, los botones de acción (*CTA*) destacan por el uso de colores contrastantes y estados visuales explícitos (*hover*, *focus* y *active*) que ofrecen retroalimentación inmediata. La navegación se apoya en transiciones suaves y una barra superior persistente (*Sticky Navigation*) que mantiene siempre accesible el selector de idiomas mediante el sistema de internacionalización (i18n).
+En términos de interactividad, los botones de acción (*CTA*) destacan por el uso de colores contrastantes y estados visuales explícitos (*hover*, *focus* y *active*) que ofrecen retroalimentación inmediata. La navegación se apoya en transiciones suaves y una barra superior persistente (*Sticky Navigation*) que mantiene siempre accesible el selector de idiomas mediante el sistema de internacionalización (*i18n*).
 
 ![Web Style Guidelines 1](./assets/images/Chapter4/Guidelines1.png)
 ![Web Style Guidelines 2](./assets/images/Chapter4/Guidelines2.png)
