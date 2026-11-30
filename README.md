@@ -5152,6 +5152,29 @@ En las siguientes capturas se ve la participación de cada integrante en los rep
 **Report**
 ![KidTrack Landing Page](assets/images/Chapter-5/Sprint3/Insights-Report.png)
 
+#### 5.2.4. Sprint 4
+
+En el Sprint 4 el equipo completó la version final de KidTrack, el administrador registra a las personas autorizadas para recoger a cada alumno, el conductor deja constancia de a quién entregó a cada alumno y hace el seguimiento de las emergencias, y el padre recibe un aviso en cada paso.
+
+##### 5.2.4.1. Sprint Planning 4
+
+
+| Sprint # | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| Date | 2026-11-23 |
+| Time | 10:00 AM |
+| Location | Reunión virtual por Microsoft Teams, con seguimiento por Discord |
+| Prepared By | Salvador Chamorro Acero |
+| Attendees (to planning meeting) | Chamorro Acero, Salvador Edward / De la Cruz De los Santos, Mathias Marcelo / Ortega Quintana, Jose Zacarias / Ramirez Ruiz, Nickolas / Su Caletti, Eddo |
+| Sprint 3 Review Summary | En el Sprint 3 se publicó la primera versión de los Web Services de KidTrack en Java y Spring Boot, desplegados en Azure App Service, con su documentación en Swagger, y el FrontEnd dejó de usar la Fake API. Se aceptaron los 32 Story Points comprometidos. La retroalimentación de AV2 reconoció el despliegue y la documentación, y pidió pruebas HTTP reales, trazabilidad por historia, una matriz de hallazgos de validación y el cierre de las observaciones de AV1. |
+| Sprint 3 Retrospective Summary | **Lo que salió bien:** mantener las mismas rutas de la API permitió cambiar la Fake API por el backend sin rehacer las vistas, y el despliegue automático con GitHub Actions publicó cada cambio sin pasos manuales. **Lo que se debe mejorar:** en el backend se integró el código con commits directos, sin Pull Requests, y las pruebas de aceptación no quedaron enlazadas a cada historia en el informe. **Acciones:** describir cada escenario nuevo con una prueba automática, registrar en el informe la prueba de cada historia y documentar con honestidad cómo se integró cada repositorio. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | **Nuestro enfoque es** que KidTrack controle a quién se entrega cada alumno y acompañe a la familia durante una emergencia: el administrador registra a las personas autorizadas, el conductor registra cada entrega y el seguimiento de la emergencia, y el padre recibe un aviso en cada paso. **Creemos que esto les da** a los padres la certeza de quién recibió a su hijo y de qué está pasando si ocurre una emergencia, y a los transportistas un respaldo de que cumplieron el procedimiento. **Lo confirmaremos cuando** el backend rechace una entrega a una persona no autorizada o duplicada, cuando una emergencia informe a los padres hasta que el administrador la cierre sin alarmarlos por una incidencia común, cuando las pruebas automáticas de esos escenarios pasen y cuando el backend y el FrontEnd publicados en Azure muestren estas funciones. |
+| Sprint 4 Velocity | 13 Story Points. Es la cantidad de puntos que el equipo acepta para este sprint. |
+| Sum of Story Points | 13 Story Points de 3 historias: US37 (3), US38 (5) y US39 (5). Las tres historias nacen de la retroalimentación del docente y de la tarea crítica "Registrar la entrega del alumno al responsable" de la User Task Matrix (sección 2.3.2). |
+
+
 
 ### 5.3. Validation Interviews
 
