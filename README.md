@@ -5827,7 +5827,7 @@ La reflexión grupal abordará los logros alcanzados, las dificultades encontrad
 
 ### URL del video
 
-- **Microsoft Stream:** pendiente de incorporar el enlace del video de KidTrack.
+- **Microsoft Stream:** [https://1drv.ms/v/c/f647ccc757f760c7/IQBjZxuzZULvTaWSjgidJ6k1ASXNGGZIrEKN-8Q7iWKw4xk?e=WQOodd](https://1drv.ms/v/c/f647ccc757f760c7/IQBjZxuzZULvTaWSjgidJ6k1ASXNGGZIrEKN-8Q7iWKw4xk?e=Uu7L82)
 - **YouTube:** [https://youtu.be/y9mOWniedc4](https://youtu.be/y9mOWniedc4)
 - **Duración:** 6:39
 - **Landing Page:** https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/
