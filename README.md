@@ -5520,47 +5520,45 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 | **P4** | Completada sin ayuda | 6 | Seguimiento correcto de los puntos de recojo y retorno. |
 | **P5** | Completada sin ayuda | 6 | Los colores no son fluorescentes y se distinguen muy bien bajo la luz solar directa. |
 
-
 ##### Entrevista 2
 
 | Campo | Detalle |
 |---|---|
-| **Nombres** | Renzo|
-| **Apellidos** |Arévalo |
-| **Edad** |27 |
-| **Distrito** |Surco |
-| **Ocupación** | Conductor de movilidad escolar|
-| **Entrevistador** | Jose Zacarias Ortega|
+| **Nombres** | Renzo |
+| **Apellidos** | Arévalo |
+| **Edad** | 27 |
+| **Distrito** | Surco |
+| **Ocupación** | Conductor de movilidad escolar |
+| **Entrevistador** | Jose Zacarias Ortega |
 | **Inicio en el video** | 12:16 |
 | **Fin en el video** | 24:04 |
 | **URL** | [Validation](https://1drv.ms/v/c/a3bda66c80e2095c/IQCvTO_P1wNxRZiq_ycfS5KhAUr919Xetdm4GTSSD5VLfyw?e=UqDVDa) |
 
 ![Entrevista 2](assets/images/Chapter-5/validation/interview2.png)
 
-**Resumen:** El conductor Renzo destacó la agilidad para alternar entre las paradas de los escolares y la claridad de la interfaz principal Home. Señaló que los elementos visuales son precisos y reducen la distracción mientras conduce. Como sugerencia, indicó que sería útil incorporar un acceso directo para ver la hora de llegada en posibles casos de tráfico..
-
+**Resumen:** El conductor Renzo destacó la agilidad para alternar entre las paradas de los escolares y la claridad de la interfaz principal Home. Señaló que los elementos visuales son precisos y reducen la distracción mientras conduce. Como sugerencia, indicó que sería útil incorporar un acceso directo para ver la hora de llegada en posibles casos de tráfico.
 | Tarea | Resultado | Facilidad (1-7) | Observación principal |
 |---|---|---|---|
 | **L1** | Completada sin ayuda | 7 | Estructura limpia y fácil de comprender de inicio a fin. |
-| **L2** | Completada sin ayuda | 6 | Visualización adecuada de las zonas de cobertura |
+| **L2** | Completada sin ayuda | 6 | Visualización adecuada de las zonas de cobertura. |
 | **L3** | Completada sin ayuda | 7 | Acceso ordenado a la configuración general del viaje. |
 | **L4** | Completada sin ayuda | 7 | Notificaciones claras sin saturar la pantalla principal. |
 | **P1** | Completada sin ayuda | 6 | Reporte rápido de incidencias operativas en la vía. |
-| **P2** | Completada con ayuda | 6 | Identifico el botón exacto para confirmar asistencia múltiple. |
+| **P2** | Completada con ayuda | 6 | Identificó el botón exacto para confirmar asistencia múltiple. |
 | **P3** | Completada sin ayuda | 7 | Datos del vehículo y documentos en regla presentados con claridad. |
 | **P4** | Completada sin ayuda | 6 | Buen seguimiento de la ruta planeada en el distrito. |
-| **P5** | Completada sin ayuda | 7 | Sistema de alertas entendido con exito |
+| **P5** | Completada sin ayuda | 7 | Sistema de alertas entendido con éxito. |
 
 ##### Entrevista 3
 
 | Campo | Detalle |
 |---|---|
-| **Nombres** | Victor|
-| **Apellidos** | Gutierrez|
-| **Edad** |23 |
-| **Distrito** | San Borja|
-| **Ocupación** | Conductor de movilidad escolar|
-| **Entrevistador** |Jose Zacarias Ortega |
+| **Nombres** | Victor |
+| **Apellidos** | Gutierrez |
+| **Edad** | 23 |
+| **Distrito** | San Borja |
+| **Ocupación** | Conductor de movilidad escolar |
+| **Entrevistador** | Jose Zacarias Ortega |
 | **Inicio en el video** | 24:06 |
 | **Fin en el video** | 32:56 |
 | **URL** | [Validation](https://1drv.ms/v/c/a3bda66c80e2095c/IQCvTO_P1wNxRZiq_ycfS5KhAUr919Xetdm4GTSSD5VLfyw?e=UqDVDa) |
@@ -5581,6 +5579,7 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 | **P4** | Completada sin ayuda | 7 | Monitoreo constante y estable de los puntos de control. |
 | **P5** | Completada sin ayuda | 6 | Textos con tamaño legible incluso con iluminación exterior fuerte. |
 
+---
 
 #### Segmento 2: Padre de familia
 
@@ -5589,20 +5588,20 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 
 | Campo | Detalle |
 |---|---|
-| **Nombres** | Esmeralda|
-| **Apellidos** | Andrade|
-| **Edad** | 25|
-| **Distrito** | Surco|
-| **Ocupación** | Madre de familia|
-| **Hijos** |1 |
-| **Entrevistador** | Jose Zacarias Ortega|
+| **Nombres** | Esmeralda |
+| **Apellidos** | Andrade |
+| **Edad** | 25 |
+| **Distrito** | Surco |
+| **Ocupación** | Madre de familia |
+| **Hijos** | 1 |
+| **Entrevistador** | Jose Zacarias Ortega |
 | **Inicio en el video** | 33:01 |
-| **Fin en el video** | 43:43|
+| **Fin en el video** | 43:43 |
 | **URL** | [Validation](https://1drv.ms/v/c/a3bda66c80e2095c/IQCvTO_P1wNxRZiq_ycfS5KhAUr919Xetdm4GTSSD5VLfyw?e=UqDVDa)|
 
 ![Entrevista 4](assets/images/Chapter-5/validation/interview4.png)
 
-**Resumen:** La madre de familia destacó la tranquilidad que le otorga ver la ubicación en tiempo real del vehículo de movilidad escolar. Consideró que el panel de seguimiento es amigable y le permite reportar y ver las inasistencias de manera anticipada sin complicaciones. 
+**Resumen:** La madre de familia destacó la tranquilidad que le otorga ver la ubicación en tiempo real del vehículo de movilidad escolar. Consideró que el panel de seguimiento es amigable y le permite reportar y ver las inasistencias de manera anticipada sin complicaciones.
 
 | Tarea | Resultado | Facilidad (1-7) | Observación principal |
 |---|---|---|---|
@@ -5619,19 +5618,19 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 
 | Campo | Detalle |
 |---|---|
-| **Nombres** | Jesus Denilson|
-| **Apellidos** | Quiroz Tarqui|
-| **Edad** |28 |
-| **Distrito** | San Borja|
-| **Ocupación** | Padre de familia|
-| **Entrevistador** |Salvador Chamorro |
+| **Nombres** | Jesus Denilson |
+| **Apellidos** | Quiroz Tarqui |
+| **Edad** | 28 |
+| **Distrito** | San Borja |
+| **Ocupación** | Padre de familia |
+| **Entrevistador** | Salvador Chamorro |
 | **Inicio en el video** | 43:43 |
 | **Fin en el video** | 51:04 |
 | **URL** | [Validation](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201914367_upc_edu_pe/IQB1Z8pqNy_GR7Kpt1kQiHdtAVt6FZj6ysySHZxEBzZn5Uc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=VwG7WE) |
 
 ![Entrevista 3](assets/images/Chapter-5/validation/Entrevista_jesus_padre_de_familia.png)
 
-**Resumen:** El entrevistado comento que las herramientas son de mucha utilidad, el mapa funciona correctamente, le parece importante el tema de las notificaciones y en cuanto al diseño le parecio que todo es bastante facilde intuir es una plataforma que tiene lo necesario, quiza se podria corregir alguna que otra cosa visualmente , pero en general, su apreciacion en cuanto a la parte tecnia fue bastante favorable.
+**Resumen:** El entrevistado comentó que las herramientas son de mucha utilidad, el mapa funciona correctamente, le parece importante el tema de las notificaciones y en cuanto al diseño le pareció que todo es bastante fácil de intuir; es una plataforma que tiene lo necesario, quizá se podría corregir alguna que otra cosa visualmente, pero en general su apreciación en cuanto a la parte técnica fue bastante favorable.
 
 | Tarea | Resultado | Facilidad (1-7) | Observación principal |
 |---|---|---|---|
@@ -5645,8 +5644,8 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 | **P4** | Completada sin ayuda | 7 | Accedió al historial sin dificultad. |
 | **P5** | Completada sin ayuda | 5 | Accedió a los datos, pero considera que falta más información del conductor. |
 
+---
 #### Resultados generales
-
 | Tarea | Completada sin ayuda | Completada con ayuda | No completada | Facilidad promedio (1-7) |
 |---|:---:|:---:|:---:|:---:|
 | **L1** | 4 | 0 | 0 | 7.0 |
@@ -5663,8 +5662,7 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 | **P4** | 3 | 1 | 0 | 6.0 |
 | **P5** | 4 | 0 | 0 | 6.5 |
 
-En términos generales, las evaluaciones de usabilidad demostraron que los flujos principales de la plataforma son intuitivos y de fácil adopción para los usuarios. Las tareas relacionadas con la exploración en la Landing Page (L1), el registro de cuentas (A2), la visualización de detalles principales (A3) y el envío de notificaciones (A4) obtuvieron las calificaciones más altas de facilidad (promedio de 7.0), destacando la claridad de los botones principales y la calidad visual de las interfaces. Sin embargo, se identifican problemas recurrentes en tareas de alta complejidad temporal o de personalización, como la selección de fechas no consecutivas o parámetros avanzados en módulos específicos (A3/P4) y ciertas dificultades con el tamaño de tipografías iniciales para usuarios con fatiga visual. Las principales diferencias entre segmentos radicaron en que los apoderados priorizan la agilidad y transparencia en la ubicación de recojo y alertas en tiempo real, mientras que los conductores exigen mayor control sobre la marcación rápida y el estado de disponibilidad del vehículo.
-
+En términos generales, las evaluaciones de usabilidad demostraron que los flujos principales de la plataforma son intuitivos y de fácil adopción para los usuarios. Las tareas relacionadas con la exploración en la *Landing Page* (**L1**), el registro de cuentas (**A2**), la visualización de detalles principales (**A3**) y el envío de notificaciones (**A4**) obtuvieron las calificaciones más altas de facilidad (promedio de 7.0), destacando la claridad de los botones principales y la calidad visual de las interfaces. Sin embargo, se identifican problemas recurrentes en tareas de alta complejidad temporal o de personalización, como la selección de fechas no consecutivas o parámetros avanzados en módulos específicos (**A3/P4**) y ciertas dificultades con el tamaño de tipografías iniciales para usuarios con fatiga visual. Las principales diferencias entre segmentos radicaron en que los apoderados priorizan la agilidad y transparencia en la ubicación de recojo y alertas en tiempo real, mientras que los conductores exigen mayor control sobre la marcación rápida y el estado de disponibilidad del vehículo.
 
 #### 5.3.3. Evaluaciones según heurísticas
 
