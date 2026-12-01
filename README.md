@@ -5225,7 +5225,7 @@ El objetivo del Sprint 4 fue validar el Sprint 4 Goal mediante el registro de pe
 
 De los 13 Story Points comprometidos en el Sprint Planning se aceptaron los 13. La aceptación de cada historia se contrastó con sus escenarios y con la prueba automática que los verifica, como se muestra después de la tabla.
 
-**URL del Board:** [KidTrack](https://trello.com/b/SUgGiFTd/kidtrack)
+**URL del Board:** [KidTrack](https://trello.com/invite/b/6b0e2f1b1dc1ee0186860de3/ATTI8550999e57934886cbd57ed83facd64fB6C7C7A9/kidtrack-sprint-4)
 
 | Sprint # | Sprint 4 | | | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
