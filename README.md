@@ -1271,13 +1271,15 @@ La elaboración de estas fichas es el resultado de una síntesis detallada entre
 
 #### Persona 1: Drivers
 
-![Conductor - Arturo Núñez](assets/images/Chapter2/Arturo%20Núñez%20Segmento.png)
----
+<img src="assets/images/Chapter2/Arturo%20Núñez%20Segmento.png" alt="Conductor - Arturo Núñez" width="450">
+
+<div style="page-break-before: always;"></div>
+
 #### Persona 2: Parents
 
 ---
 
-![Padre - Fernando Nery](assets/images/Chapter2/Fernando%20Nery%20Segmento.png)
+<img src="assets/images/Chapter2/Fernando%20Nery%20Segmento.png" alt="Padre - Fernando Nery" width="450">
 
 #### 2.3.2. User Task Matrix
 En esta sección se presenta la matriz de tareas de usuario, la cual consolida las actividades fundamentales que tanto el conductor (**Arturo Núñez**) como el padre de familia/apoderado (**Fernando Nery**) ejecutan para asegurar un traslado escolar exitoso, junto con las tareas de gestión administrativa que en la plataforma corresponden al rol de **Administrador**.
@@ -3355,6 +3357,8 @@ La inclusión de un tipo de dominio en el Shared Kernel requiere justificar que 
 
 ![kidtrack-shared](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/upc-pre-202610-1asi0729-11896-fivetech/saferoute-platform/refs/heads/develop/saferoute-platform/docs/java-saferoute-shared-ddd.puml)
 
+<br><br><br><br>
+
 ### 4.8. Database Design
 **- Identity & Access Management (IAM)**
 
@@ -4420,7 +4424,7 @@ Para probar la aplicación se dejaron tres cuentas de prueba, una por cada rol:
 | Conductor | driver@kidtrack.pe | driver123 |
 | Padre | parent@kidtrack.pe | parent123 |
 
-Se realizó un video donde se puede ver la ejecución en tiempo real:[Video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201914367_upc_edu_pe/IQC5iYdGclAPSbuO62U1IWQUAWGoSNWx-T13gvSgEI270sI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Ne6kWr) 
+Se realizó un video donde se puede ver la ejecución en tiempo real: [Video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201914367_upc_edu_pe/IQC5iYdGclAPSbuO62U1IWQUAWGoSNWx-T13gvSgEI270sI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Ne6kWr) 
 
 **Validación del Sprint 2 Goal:**
 
@@ -5450,7 +5454,7 @@ En este sprint el desarrollo del backend y del FrontEnd lo integró Mathias, mie
 | Landing Page | Releases y video | develop → main, feature/video-about-the-product | PR #5 a #10 | Equipo, Salvador | Dela0405, Dela050406, Salvador Chamorro |
 | Informe | Capítulos, sprints y cierre | feature/chapter-*, feature/sprint3, feature/report-updates, feature/final-report-closure | PR #1 a #87 | Equipo | El autor de cada rama |
 
-El historial muestra que el FrontEnd del Sprint 2, la Landing Page y el informe siguieron el flujo de GitFlow con ramas y Pull Requests, mientras que el backend y los cambios del FrontEnd de los Sprints 3 y 4 se integraron con commits directos. En esos commits cada aporte conserva a su autor, pero no hay una revisión registrada en un Pull Request. El equipo lo reconoce como una oportunidad de mejora del proceso (ver "Cierre de observaciones de AV1 y AV2" en Conclusiones).
+El historial muestra que el FrontEnd del Sprint 2, la Landing Page y el informe siguieron el flujo de GitFlow con ramas y Pull Requests, mientras que el backend y los cambios del FrontEnd de los Sprints 3 y 4 se integraron con commits directos. En esos commits cada aporte conserva a su autor, pero no hay una revisión registrada en un Pull Request. El equipo lo reconoce como una oportunidad de mejora del proceso.
 
 En el repositorio de los Web Services, la gráfica de contribuciones de noviembre muestra los commits del Sprint 3 (semana del 9 de noviembre) y los del Sprint 4 (semana del 23 de noviembre), con el detalle por autor.
 
@@ -5817,9 +5821,7 @@ Finalmente, el proyecto permitió reconocer la importancia de mantener coherenci
 
 El video About-the-Team de TB2 tiene como propósito presentar el trabajo del equipo StackForge durante el desarrollo de KidTrack y reflexionar sobre los aprendizajes obtenidos hasta el Sprint 4.
 
-La presentación se organiza alrededor de la evolución del proyecto: identificación de necesidades, definición de requisitos, diseño de la experiencia de usuario y de la arquitectura, implementación de los componentes y publicación de la solución. Cada integrante explicará las actividades en las que participó y las relacionará con evidencias concretas del informe o de los repositorios.
-
-La reflexión grupal abordará los logros alcanzados, las dificultades encontradas y las oportunidades de mejora en la coordinación del equipo. Asimismo, se destacará la importancia de comunicar las decisiones técnicas, mantener consistencia entre los entregables y distinguir el funcionamiento implementado de los beneficios que todavía requieren validación con usuarios.
+En el video, cada integrante presenta las actividades en las que participó y los aprendizajes que obtuvo durante el proyecto. El equipo reconoce como oportunidad de mejora la comunicación y la organización de los tiempos, y cierra con un balance del trabajo realizado.
 
 ### Video representativo
 
@@ -5832,17 +5834,17 @@ La reflexión grupal abordará los logros alcanzados, las dificultades encontrad
 - **Duración:** 6:39
 - **Landing Page:** https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/
 
-### Pauta propuesta de secuencias de contenido
+### Secuencias de contenido
 
-Los tiempos de inicio se completarán según la edición final del video.
-
-| Tiempo de inicio | Sección | Contenido previsto |
+| Tiempo de inicio | Sección | Contenido |
 | :--- | :--- | :--- |
-| Por completar | Presentación del equipo y del proyecto | Identificación de StackForge, propósito de KidTrack y alcance alcanzado en AV2. |
-| Por completar | Evolución y reflexión grupal | Principales avances, dificultades de coordinación, decisiones adoptadas y oportunidades de mejora. |
-| Por completar | Participación de cada integrante | Explicación individual de los aportes realizados, sus evidencias y las competencias fortalecidas durante el proyecto. |
-| Por completar | Cierre | Aprendizajes compartidos y prioridades para continuar la implementación y validación de KidTrack. |
-  
+| 0:00 | Participación de Jose Ortega | Identity & Access Management (registro, inicio de sesión y perfil), documentación de requisitos y evidencia de servicios, y entrevistas de validación. Aprendizajes sobre comunicación y documentación. |
+| 1:14 | Participación de Eddo Su | Análisis de segmentos, Fleet & Route Planning, diseño de entrevistas, evaluación heurística y correcciones del informe con su Registro de Versiones. |
+| 2:59 | Participación de Nickolas Ramirez | Guía del equipo en el FrontEnd y el backend, segmentación de usuarios y apoyo en el modelado de pantallas. Aprendizajes sobre GitFlow, trabajo colaborativo y liderazgo. |
+| 4:19 | Participación de Mathias De la Cruz | Wireframes y mock-ups, diagramas y base de datos, desarrollo del backend y el FrontEnd y despliegue en Azure. Reflexión sobre la comunicación y los tiempos. |
+| 5:24 | Participación de Salvador Chamorro | Documentación de los sprints y apoyo en el FrontEnd, el backend y la base de datos. Aprendizaje de la entrevista de validación con un padre de familia. |
+| 6:22 | Cierre | Balance general: el proyecto final se completó cumpliendo los puntos indicados. |
+
 ## Bibliografía
 
 - Angular. (s. f.). *What is Angular?* Recuperado el 29 de noviembre de 2026, de https://angular.dev/overview
@@ -5873,10 +5875,10 @@ Este anexo reúne los videos de exposición de las entregas de KidTrack. Cada gr
 
 | Entrega | Título de la exposición | Enlace en Microsoft Stream/Clipchamp |
 | :--- | :--- | :--- |
-| AV1 | KidTrack — Presentación del avance AV1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQBNudyFiYXxSqPRFRGg7AiUAXp1LDNVazZ_1cUZgJ8aHnI?e=8juzWn |
-| TB1 | KidTrack — Presentación del trabajo parcial TB1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQCgPO1qFFCQSKdJTAHao0MzAczQ4e6nsgZzrmt22sTofdk?e=mkaje0 |
-| AV2 | KidTrack — Presentación del avance AV2 | https://1drv.ms/v/c/a3bda66c80e2095c/IQARxO77lEZEQqdmkjRpWHcqAahGNzoX7OM0of6AtH5OPc0?e=fSz2gi |
-| TB2 | KidTrack — Presentación final del proyecto | https://1drv.ms/v/c/a3bda66c80e2095c/IQBQ3LmFQWNYRIoiKb-Dad-DAQkXSNh2DzjJisUC2LXTExY?e=Xo7xrz  |
+| AV1 | KidTrack — Presentación del avance AV1 | [Ver video](https://1drv.ms/v/c/a3bda66c80e2095c/IQBNudyFiYXxSqPRFRGg7AiUAXp1LDNVazZ_1cUZgJ8aHnI?e=8juzWn) |
+| TB1 | KidTrack — Presentación del trabajo parcial TB1 | [Ver video](https://1drv.ms/v/c/a3bda66c80e2095c/IQCgPO1qFFCQSKdJTAHao0MzAczQ4e6nsgZzrmt22sTofdk?e=mkaje0) |
+| AV2 | KidTrack — Presentación del avance AV2 | [Ver video](https://1drv.ms/v/c/a3bda66c80e2095c/IQARxO77lEZEQqdmkjRpWHcqAahGNzoX7OM0of6AtH5OPc0?e=fSz2gi) |
+| TB2 | KidTrack — Presentación final del proyecto | [Ver video](https://1drv.ms/v/c/a3bda66c80e2095c/IQBQ3LmFQWNYRIoiKb-Dad-DAQkXSNh2DzjJisUC2LXTExY?e=Xo7xrz)  |
 
 ### Anexo B. Repositorios del proyecto
 
