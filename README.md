@@ -5823,14 +5823,13 @@ La reflexión grupal abordará los logros alcanzados, las dificultades encontrad
 
 ### Video representativo
 
-**Estado:** pendiente de incorporar la evidencia audiovisual correspondiente a AV2.
-
-<!-- Insertar aquí una captura del video About-the-Team de KidTrack una vez disponible. -->
+[![Video About-the-Team](https://i.ytimg.com/vi/y9mOWniedc4/hqdefault.jpg)](https://youtu.be/y9mOWniedc4)
 
 ### URL del video
 
 - **Microsoft Stream:** pendiente de incorporar el enlace del video de KidTrack.
-- **YouTube:** pendiente de incorporar el enlace del video de KidTrack.
+- **YouTube:** [https://youtu.be/y9mOWniedc4](https://youtu.be/y9mOWniedc4)
+- **Duración:** 6:39
 - **Landing Page:** https://upc-pre-202620-1asi0729-7800-stackforge.github.io/kidtrack-website/
 
 ### Pauta propuesta de secuencias de contenido
