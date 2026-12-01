@@ -5876,7 +5876,7 @@ Este anexo reúne los videos de exposición de las entregas de KidTrack. Cada gr
 | AV1 | KidTrack — Presentación del avance AV1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQBNudyFiYXxSqPRFRGg7AiUAXp1LDNVazZ_1cUZgJ8aHnI?e=8juzWn |
 | TB1 | KidTrack — Presentación del trabajo parcial TB1 | https://1drv.ms/v/c/a3bda66c80e2095c/IQCgPO1qFFCQSKdJTAHao0MzAczQ4e6nsgZzrmt22sTofdk?e=mkaje0 |
 | AV2 | KidTrack — Presentación del avance AV2 | https://1drv.ms/v/c/a3bda66c80e2095c/IQARxO77lEZEQqdmkjRpWHcqAahGNzoX7OM0of6AtH5OPc0?e=fSz2gi |
-| TB2 | KidTrack — Presentación final del proyecto | Pendiente  |
+| TB2 | KidTrack — Presentación final del proyecto | https://1drv.ms/v/c/a3bda66c80e2095c/IQBQ3LmFQWNYRIoiKb-Dad-DAQkXSNh2DzjJisUC2LXTExY?e=Xo7xrz  |
 
 ### Anexo B. Repositorios del proyecto
 
