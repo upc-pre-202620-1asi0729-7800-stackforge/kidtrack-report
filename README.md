@@ -5815,7 +5815,7 @@ Finalmente, el proyecto permitió reconocer la importancia de mantener coherenci
 
 ### Resumen
 
-El video About-the-Team de AV2 tiene como propósito presentar el trabajo del equipo StackForge durante el desarrollo de KidTrack y reflexionar sobre los aprendizajes obtenidos hasta el Sprint 3.
+El video About-the-Team de TB2 tiene como propósito presentar el trabajo del equipo StackForge durante el desarrollo de KidTrack y reflexionar sobre los aprendizajes obtenidos hasta el Sprint 4.
 
 La presentación se organiza alrededor de la evolución del proyecto: identificación de necesidades, definición de requisitos, diseño de la experiencia de usuario y de la arquitectura, implementación de los componentes y publicación de la solución. Cada integrante explicará las actividades en las que participó y las relacionará con evidencias concretas del informe o de los repositorios.
 
