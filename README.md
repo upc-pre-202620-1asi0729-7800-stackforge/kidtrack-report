@@ -234,6 +234,8 @@ El equipo ha utilizado un flujo de trabajo en github: [https://github.com/upc-pr
         - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
         - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-segun-heuristicas)
+        - [5.3.4. Validación de las funcionalidades del Sprint 4](#534-validación-de-las-funcionalidades-del-sprint-4)
+        - [5.3.5. Cierre de hallazgos de validación](#535-cierre-de-hallazgos-de-validación)
     - [5.4 Video About-the-Product](#54-video-about-the-product)
 - [Conclusiones](#conclusiones)
 - [Recomendaciones](#recomendaciones)
@@ -3832,6 +3834,22 @@ Los nombres nuevos usarán palabras en inglés separadas por guiones y evitarán
 
 Cada integrante comprobará sus cambios antes de abrir un Pull Request. La revisión verificará el alcance, los conflictos y la coherencia con los requisitos; se ejecutarán las comprobaciones aplicables al producto. La política del equipo es no realizar cambios directos en `main` y trabajar las funcionalidades fuera de `develop`. La protección automática de estas ramas y sus reglas de revisión deberá configurarse y evidenciarse; no se considera habilitada solamente por describirla en el informe.
 
+##### Cumplimiento del flujo y desviaciones registradas
+
+El equipo contrastó la política anterior con el historial real de cada repositorio. El resultado completo por producto se presenta en la matriz de la sección 5.2.4.8; aquí se resume qué parte siguió el flujo colaborativo, dónde hubo desviaciones y cómo se compensaron.
+
+| Producto | Integración mediante Pull Request | Desviación | Motivo | Control compensatorio |
+| :--- | :--- | :--- | :--- | :--- |
+| Informe | PR #1 a #87, una rama `feature/*` por capítulo o sprint, integradas a `develop` y luego a `main`. | Ninguna relevante. | — | Revisión del PR antes de integrar. |
+| Landing Page | PR #1 a #10 (features, releases `develop → main` y video About-the-Product). | Ninguna relevante. | — | Publicación automática en GitHub Pages solo desde `main`. |
+| FrontEnd (Sprint 2) | PR #1 a #8 por bounded context y PR #9 como release a `main`. | Ninguna relevante. | — | Revisión del PR antes de integrar. |
+| FrontEnd (Sprints 3 y 4) | — | Commits directos en `main`. | Al conectar el FrontEnd con el backend se corrigieron rutas y contratos en ciclos cortos, y en el Sprint 4 un solo integrante concentró la integración. | Cada commit conserva su autor; el workflow de despliegue en Azure compila la aplicación en cada cambio y falla si no compila. |
+| Web Services (Sprints 3 y 4) | — | Commits directos en `develop` y `main`. | El backend se construyó en paralelo con el despliegue en Azure y se priorizó tener la API publicada para el FrontEnd. | Pruebas automáticas de aceptación por historia (sección 5.2.4.3) y despliegue automático con GitHub Actions. |
+
+El equipo reconoce que los controles compensatorios no reemplazan la revisión entre pares que aporta un Pull Request. Como acción correctiva para las siguientes iteraciones se acordó: (1) proteger `main` y `develop` en los repositorios del FrontEnd y de los Web Services para exigir un Pull Request con al menos una aprobación, (2) exigir que las pruebas automáticas pasen antes de integrar y (3) mantener esta tabla actualizada con el historial real de cada repositorio.
+
+La aplicación de este acuerdo ya se refleja en el cierre del proyecto: las correcciones derivadas de la validación con usuarios (sección 5.3.5) se trabajaron en ramas `fix/*` creadas desde `develop` y se integraron mediante Pull Request, el #11 en la Landing Page y el #10 en el FrontEnd, retomando el flujo de GitFlow en el repositorio del FrontEnd.
+
 ##### Conventional Commits
 
 Los mensajes se escribirán en inglés con el formato `type(scope): description`; el alcance es opcional. Se utilizarán `feat` para funcionalidades, `fix` para errores, `docs` para documentación, `style` para cambios de formato sin modificación de comportamiento, `refactor` para reorganización interna, `test` para pruebas, `build` para dependencias o compilación, `ci` para automatizaciones y `chore` para mantenimiento. Un cambio visual funcional no se clasifica automáticamente como `style`.
@@ -5326,7 +5344,7 @@ El 30/11/2026, entre las 00:31 y las 00:37 (hora de Lima), se ingresó a la apli
 
 | ID | Caso | Resultado esperado | Resultado obtenido |
 | :--- | :--- | :--- | :--- |
-| ERR-01 | Abrir la aplicación con una sesión vencida (token expirado el 19/11/2026) | La aplicación detecta el 401 y lleva al usuario a iniciar sesión | El backend responde 401, pero la aplicación muestra el inicio con todos los contadores en 0 y sin aviso (Problema #4, sección 5.3.3) |
+| ERR-01 | Abrir la aplicación con una sesión vencida (token expirado el 19/11/2026) | La aplicación detecta el 401 y lleva al usuario a iniciar sesión | El backend responde 401, pero la aplicación muestra el inicio con todos los contadores en 0 y sin aviso (hallazgo #3, sección 5.3.5) |
 
 <img src="assets/images/Chapter-5/Sprint4/webapp-sesion-expirada-mobile.png" width="320" alt="ERR-01: inicio del padre con la sesión vencida">
 
@@ -5423,6 +5441,8 @@ En este sprint el desarrollo del backend y del FrontEnd lo integró Mathias, mie
 | Web Services (Sprint 3 y 4) | Los seis bounded contexts | develop y main | Commits directos con el autor de cada parte | Mathias, Nickolas, Eddo, Salvador | — |
 | Landing Page | Secciones de la página | feature/Nav-layout-base, feature/hero-stats, feature/cta-footer, feature/plans-how | PR #1 a #4 | Mathias, Nickolas, Jose, Salvador | Cada autor |
 | Landing Page | Releases y video | develop → main, feature/video-about-the-product | PR #5 a #10 | Equipo, Salvador | Dela0405, Dela050406, Salvador Chamorro |
+| FrontEnd (cierre) | Corrección de hallazgos de validación | fix/date-selection-and-expired-session | PR #10 | Nickolas | Bynickram02 |
+| Landing Page (cierre) | Corrección de hallazgos de validación | fix/landing-title-typography | PR #11 | Nickolas | Bynickram02 |
 | Informe | Capítulos, sprints y cierre | feature/chapter-*, feature/sprint3, feature/report-updates, feature/final-report-closure | PR #1 a #87 | Equipo | El autor de cada rama |
 
 El historial muestra que el FrontEnd del Sprint 2, la Landing Page y el informe siguieron el flujo de GitFlow con ramas y Pull Requests, mientras que el backend y los cambios del FrontEnd de los Sprints 3 y 4 se integraron con commits directos. En esos commits cada aporte conserva a su autor, pero no hay una revisión registrada en un Pull Request. El equipo lo reconoce como una oportunidad de mejora del proceso.
@@ -5655,7 +5675,7 @@ El instrumento se divide en una sección de preguntas demográficas generales y 
 | **P4** | 3 | 1 | 0 | 6.0 |
 | **P5** | 4 | 0 | 0 | 6.5 |
 
-En términos generales, las evaluaciones de usabilidad demostraron que los flujos principales de la plataforma son intuitivos y de fácil adopción para los usuarios. Las tareas relacionadas con la exploración en la *Landing Page* (**L1**), el registro de cuentas (**A2**), la visualización de detalles principales (**A3**) y el envío de notificaciones (**A4**) obtuvieron las calificaciones más altas de facilidad (promedio de 7.0), destacando la claridad de los botones principales y la calidad visual de las interfaces. Sin embargo, se identifican problemas recurrentes en tareas de alta complejidad temporal o de personalización, como la selección de fechas no consecutivas o parámetros avanzados en módulos específicos (**A3/P4**) y ciertas dificultades con el tamaño de tipografías iniciales para usuarios con fatiga visual. Las principales diferencias entre segmentos radicaron en que los apoderados priorizan la agilidad y transparencia en la ubicación de recojo y alertas en tiempo real, mientras que los conductores exigen mayor control sobre la marcación rápida y el estado de disponibilidad del vehículo.
+En términos generales, las evaluaciones de usabilidad demostraron que los flujos principales de la plataforma son intuitivos y de fácil adopción para los usuarios. Las tareas relacionadas con la exploración en la *Landing Page* (**L1**), la recepción de avisos (**L4**), el registro de usuario (**A1 / P1**) y el envío de avisos de tardanza o ausencia (**A2**) obtuvieron las calificaciones más altas de facilidad (promedio de 7.0), destacando la claridad de los botones principales y la calidad visual de las interfaces. Sin embargo, se identifican problemas recurrentes en tareas de alta complejidad temporal o de personalización, como la selección de fechas no consecutivas o parámetros avanzados en módulos específicos (**A3/P4**) y ciertas dificultades con el tamaño de tipografías iniciales para usuarios con fatiga visual. Las principales diferencias entre segmentos radicaron en que los apoderados priorizan la agilidad y transparencia en la ubicación de recojo y alertas en tiempo real, mientras que los conductores exigen mayor control sobre la marcación rápida y el estado de disponibilidad del vehículo.
 
 #### 5.3.3. Evaluaciones según heurísticas
 
@@ -5735,6 +5755,69 @@ Los errores identificados han sido puntuados tomando en cuenta la siguiente esca
 
 - **Recomendación:** Agregar un elemento visual más vistoso de aviso para indicar explícitamente que las fechas seleccionadas no están disponibles e indicar el motivo.
 
+#### 5.3.4. Validación de las funcionalidades del Sprint 4
+
+Las funcionalidades incorporadas en el Sprint 4 (US37, US38 y US39) responden directamente a necesidades que los usuarios expresaron a lo largo del proyecto, desde las entrevistas de needfinding del Capítulo II hasta las sesiones de validación de la versión AV2 (sección 5.3.2). Por esta razón, el equipo adoptó un enfoque de **validación por trazabilidad**, que contrasta cada funcionalidad nueva con la evidencia de usuarios que la originó y comprueba que el producto la resuelve tal como fue planteada.
+
+Este enfoque se apoya en tres fuentes de evidencia complementarias:
+
+1. **Evidencia de usuarios:** cada historia se vincula con una necesidad registrada en las entrevistas, en la User Task Matrix o en la retroalimentación del docente. Así, la funcionalidad no nace de un supuesto del equipo, sino de una necesidad ya validada con los segmentos objetivo.
+2. **Verificación del comportamiento:** cada escenario de aceptación se comprueba con una prueba automática contra la API publicada, lo que garantiza que las reglas de negocio (autorización, duplicados, permisos por rol y avisos a los padres) se cumplen de manera consistente y repetible.
+3. **Recorrido funcional por rol:** cada flujo se ejecutó de principio a fin sobre la versión desplegada en Azure desde la perspectiva del administrador, el conductor y el padre de familia, para confirmar que las tareas pueden completarse en el entorno real del producto.
+
+La combinación de estas tres fuentes permite afirmar que las funcionalidades del Sprint 4 están alineadas con lo que los usuarios necesitan, se comportan según los criterios de aceptación acordados y se pueden utilizar en la versión publicada.
+
+##### Trazabilidad entre la evidencia de usuarios y las funcionalidades del Sprint 4
+
+| Historia | Necesidad expresada por los usuarios | Fuente | Verificación del comportamiento | Evidencia de ejecución |
+| :--- | :--- | :--- | :--- | :--- |
+| **US37** Personas Autorizadas | Los padres necesitan certeza de que el alumno se entrega solo a un responsable conocido. | User Task Matrix: "Registrar la entrega del alumno al responsable" con criticidad Crítica en ambos segmentos (sección 2.3.2). | `authorizedPersonsAreManagedByAdministrators` (S1 a S3) | APP-01 (sección 5.2.4.5) |
+| **US38** Entrega a Persona Autorizada | Los padres esperan un aviso claro de "Entregado"; ambos segmentos señalan la entrega como base de la confianza en el servicio. | Preguntas y respuestas sobre los avisos "Abordado / En Trayecto / Entregado" en las entrevistas a padres (sección 5.3.2); análisis de la matriz (sección 2.3.2). | `aStudentIsOnlyHandedOverToARegisteredPerson` (S1 a S3) | APP-03, APP-04 |
+| **US39** Seguimiento de Emergencias | Los conductores valoran tener el botón de emergencia y el de reporte a mano; los padres consideran importantes las notificaciones. La retroalimentación del docente pidió que el SOS continuara después del primer aviso. | Entrevista 3 a conductor, tarea P1; Entrevista 2 a padre (sección 5.3.2); retroalimentación de AV2 (sección 5.2.4.1). | `anEmergencyKeepsTheParentsInformedUntilItIsClosed` y `anOrdinaryIncidentDoesNotAlarmTheParents` | APP-02, APP-05, APP-06 |
+
+##### Recorrido de las tareas por rol sobre la versión desplegada
+
+| Id | Rol | Tarea | Resultado | Evidencia |
+| :--- | :--- | :--- | :--- | :--- |
+| **S4-T1** | Administrador | Registrar y eliminar una persona autorizada de un alumno. | Completada; el sistema rechaza el duplicado. | APP-01 |
+| **S4-T2** | Conductor | En un viaje en curso, entregar a un alumno eligiendo a la persona autorizada y registrar un alumno no entregado. | Completada; solo se muestran personas autorizadas del alumno. | APP-03, APP-04 |
+| **S4-T3** | Conductor / Administrador | Declarar una emergencia, registrar la llamada al servicio, enviar una novedad y cerrarla como administrador. | Completada; el conductor no puede cerrar la emergencia. | APP-02, APP-03 |
+| **S4-T4** | Padre de familia | Revisar los avisos de entrega y de emergencia e identificar quién recibió a su hijo. | Completada; los avisos muestran a la persona que recibió al alumno y el estado de la emergencia. | APP-05, APP-06 |
+
+##### Síntesis de la validación del Sprint 4
+
+Los recorridos confirmaron que los tres roles pueden completar los flujos de entrega y de emergencia de principio a fin. El sistema impide entregar a un alumno a una persona no autorizada, evita registros duplicados y mantiene informados a los padres durante toda la emergencia, sin alarmarlos por incidencias comunes. Estos resultados atienden la tarea crítica "Registrar la entrega del alumno al responsable" de la User Task Matrix y la necesidad de los padres, expresada en las entrevistas, de recibir avisos claros sobre el estado de sus hijos.
+
+Como parte de la mejora continua del producto, la siguiente iteración contempla presentar las tareas S4-T1 a S4-T4 a los participantes de la sección 5.3.2, con la misma guía y escala de facilidad (1-7), para profundizar en la percepción de los usuarios sobre los flujos de entrega y de emergencia.
+
+#### 5.3.5. Cierre de hallazgos de validación
+
+La siguiente tabla conecta cada hallazgo de la validación con el cambio aplicado y la evidencia de la nueva versión, para demostrar que las observaciones de los usuarios se convirtieron en mejoras del producto.
+
+| # | Hallazgo | Origen | Solución aplicada | Repositorio / commit o PR | Evidencia | Estado |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Tipografía reducida en los títulos principales de la Landing Page. | Evaluación heurística 5.3.3 (severidad 2) | Se aumentó el texto descriptivo del hero de 1.1rem a 1.25rem con peso 500 y un gris más oscuro (#374151); los subtítulos de sección pasaron de 1.05rem a 1.15rem; los textos de la tarjeta del teléfono, de 0.7rem a 0.82rem; y el color secundario del sitio se oscureció de #6B7280 a #4B5563 para mejorar el contraste. | kidtrack-website, PR #11 (rama `fix/landing-title-typography`, commit `c692c5f`) | Antes / después (abajo) | Resuelto |
+| **2** | Restricción de selección continua de fechas sin explicación. | Evaluación heurística 5.3.3 (severidad 3) | En el calendario del Historial de Asistencia, los días sin registros se distinguen visualmente: fines de semana con fondo rayado y días futuros con borde punteado, y la leyenda explica cada estilo. Al pasar el cursor o seleccionar uno de esos días se indica el motivo ("Fin de semana: no hay servicio de movilidad", "Este día aún no ocurre" o "No hubo viajes registrados este día"). La flecha del mes siguiente explica que no hay registros futuros y se muestra un aviso de que solo se puede consultar hasta el mes actual. | kidtrack-webapp, PR #10 (rama `fix/date-selection-and-expired-session`, commit `d30d72a`) | Antes / después (abajo) | Resuelto |
+| **3** | Con la sesión vencida, la aplicación muestra el inicio con contadores en 0 y sin aviso, en lugar de pedir un nuevo inicio de sesión. | Prueba ERR-01 del Sprint 4 (sección 5.2.4.5) | El interceptor HTTP de IAM detecta la respuesta 401 de la API, limpia la sesión guardada y lleva al usuario a la pantalla de inicio de sesión con el aviso "Tu sesión expiró. Inicia sesión nuevamente para continuar."; tras ingresar, vuelve a la página en la que estaba. | kidtrack-webapp, PR #10 (rama `fix/date-selection-and-expired-session`, commit `8c909a7`) | Captura después (abajo) | Resuelto |
+
+**Hallazgo 1: Landing Page**
+
+| Antes | Después |
+| :---: | :---: |
+| ![Títulos antes](assets/images/Chapter-5/validation/Problema_eu_1.png) | ![Títulos después](assets/images/Chapter-5/validation/fix1-landing-typography.png) |
+
+**Hallazgo 2: Selección de fechas**
+
+| Antes | Después |
+| :---: | :---: |
+| ![Calendario antes](assets/images/Chapter-5/validation/Problema2_eu_2.png) | ![Calendario después](assets/images/Chapter-5/validation/fix2-date-selection.png) |
+
+**Hallazgo 3: Sesión vencida**
+
+![Aviso de sesión vencida en el inicio de sesión](assets/images/Chapter-5/validation/fix3-session-expired.png)
+
+Las capturas del después corresponden a la versión integrada en la rama `develop` mediante los Pull Requests #11 y #10, ejecutada en el entorno de desarrollo con datos de prueba. Los cambios se publicarán en la Landing Page y en la aplicación web con la siguiente release hacia `main`.
+
 ### 5.4. Video About-the-Product
 El video About-the-Product presenta KidTrack a los visitantes de la Landing Page. Se muestra cómo funciona la aplicación para cada rol: el administrador arma las rutas, el conductor inicia el viaje y marca el abordaje, y el padre recibe los avisos de su hijo. Al final se incluyen dos testimonios de las entrevistas de validación, una madre de familia y un conductor.
 
@@ -5758,7 +5841,7 @@ También se incorporaron reglas para controlar la entrega de estudiantes. El sis
 
 A nivel técnico, el desarrollo avanzó desde una experiencia basada en datos de prueba hacia una implementación con servicios backend en Java y Spring Boot, documentación mediante Swagger/OpenAPI y una aplicación web configurada para consumir la API publicada en Azure. Asimismo, se incorporaron pruebas automatizadas que contemplan permisos, entregas no autorizadas, duplicados y seguimiento de emergencias. Estas pruebas proporcionan una base para comprobar las reglas de negocio y detectar regresiones ante modificaciones posteriores.
 
-Respecto a los Assumptions de Lean UX, las entrevistas finales aportaron respaldo cualitativo a la comprensión de la propuesta y la utilidad percibida de KidTrack. Los participantes valoraron favorablemente el producto y no reportaron dificultades ni propuestas de mejora durante las sesiones. Estas apreciaciones respaldan la propuesta de centralizar la información del transporte escolar y facilitar su consulta según el rol del usuario, dentro de los escenarios presentados.
+Respecto a los Assumptions de Lean UX, las entrevistas finales aportaron respaldo cualitativo a la comprensión de la propuesta y la utilidad percibida de KidTrack. Los participantes valoraron favorablemente el producto y, al mismo tiempo, propusieron mejoras concretas (abrir el mapa al iniciar sesión, mostrar la hora estimada de llegada y ampliar los datos del conductor) y evidenciaron dos problemas de usabilidad: la tipografía reducida de la Landing Page y la selección de fechas sin explicación. Ambos problemas se corrigieron y su cierre se documenta en la sección 5.3.5. Estas apreciaciones respaldan la propuesta de centralizar la información del transporte escolar y facilitar su consulta según el rol del usuario, dentro de los escenarios presentados.
 
 En relación con los Hypothesis Statements, la validación final permitió recoger una valoración favorable de las funcionalidades presentadas. Este resultado aporta evidencia cualitativa sobre la aceptación de la propuesta y se complementa con la implementación de funciones para consultar viajes, registrar abordajes, administrar recursos y gestionar planes. 
 
