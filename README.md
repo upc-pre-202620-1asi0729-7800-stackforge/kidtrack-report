@@ -1,79 +1,50 @@
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" width="100" alt="Logo UPC">
-<br>
+<img src="assets/logo-upc.png" alt="Logo UPC" width="90">
+
 Universidad Peruana de Ciencias Aplicadas
-<br>
-Facultad de Ingeniería
-<br>
+
 Carrera de Ingeniería de Software
-<br>
 
 **1ASI0729**
-<br>
+
 **Desarrollo de Aplicaciones Open Source**
-<br>
+
 NRC
-<br>
+
 **7800**
-<br>
-**Informe TB2**
-<br>
+
+**Informe del Trabajo Final**
+
 Docente
-<br>
+
 **Robles Fernandez, Ivan**
-<br>
+
 Equipo
-<br>
+
 **StackForge**
 
-<br>
-
 Proyecto
-<br>
-**KidTrack**
 
-<br><br><br>
+**KidTrack**
 
 **Integrantes**
 
-
-
-<table border="0" style="border-collapse: collapse; border: none; margin: 0 auto;">
-
- <tr style="border: none;">
-    <td style="border: none; text-align: center; padding: 5px 15px;">U201914367</td>
-    <td style="border: none; text-align: left; padding: 5px 15px;">Chamorro Acero, Salvador Edward</td>
-  </tr>
-<tr style="border: none;">
-    <td style="border: none; text-align: center; padding: 5px 15px;">U202424059</td>
-    <td style="border: none; text-align: left; padding: 5px 15px;">De la Cruz De los Santos, Mathias Marcelo</td>
-  </tr>  
-<tr style="border: none;">
-    <td style="border: none; text-align: center; padding: 5px 15px;">U202415551</td>
-    <td style="border: none; text-align: left; padding: 5px 15px;">Ramirez Ruiz, Nickolas</td>
-  </tr>
-    <tr style="border: none;">
-    <td style="border: none; text-align: center; padding: 5px 15px;">U202316852</td>
-    <td style="border: none; text-align: left; padding: 5px 15px;">Ortega Quintana, Jose Zacarias</td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none; text-align: center; padding: 5px 15px;">U20221A390</td>
-    <td style="border: none; text-align: left; padding: 5px 15px;">Su Caletti Eddo</td>
-  </tr>
- 
- 
-</table>
-
-<br><br><br><br><br><br>
+| Código | Apellidos y Nombres |
+|:------:|:--------------------|
+| U201914367 | Chamorro Acero, Salvador Edward |
+| U202424059 | De la Cruz De los Santos, Mathias Marcelo |
+| U202415551 | Ramirez Ruiz, Nickolas |
+| U202316852 | Ortega Quintana, Jose Zacarias |
+| U20221A390 | Su Caletti, Eddo |
 
 **Período 202620**
-<br>
 
-**Noviembre, 2026**
-<br><br><br><br><br><br><br>
+**Diciembre 2026**
 
 </div>
+
+<div style="page-break-after: always;"></div>
 
 
 <br><br><br>
