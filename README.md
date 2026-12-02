@@ -1308,6 +1308,8 @@ En esta sección se presenta el análisis de empatía realizado para nuestros se
 
 ![Arturo Núñez Empathy Map](./assets/images/Chapter2/Arturo%20Núñez%20Empaty%20map.png)
 
+El mapa se construyó a partir de la User Persona Arturo Núñez (sección 2.3.1) y de los pain points registrados en las entrevistas a conductores (sección 2.2.2): la presión por cumplir horarios, las llamadas y mensajes de los padres mientras maneja, el control manual de la lista de alumnos, los retrasos por tráfico y la responsabilidad de entregar a cada alumno de forma segura.
+
 ---
 
 #### Segmento Objetivo 2: Parents
@@ -3848,6 +3850,15 @@ El equipo contrastó la política anterior con el historial real de cada reposit
 
 El equipo reconoce que los controles compensatorios no reemplazan la revisión entre pares que aporta un Pull Request. Como acción correctiva para las siguientes iteraciones se acordó: (1) proteger `main` y `develop` en los repositorios del FrontEnd y de los Web Services para exigir un Pull Request con al menos una aprobación, (2) exigir que las pruebas automáticas pasen antes de integrar y (3) mantener esta tabla actualizada con el historial real de cada repositorio.
 
+**Balance del cumplimiento del flujo de trabajo**
+
+| Aspecto | Resultado |
+| :--- | :--- |
+| Se cumplió | Ramas por funcionalidad y Pull Requests en el informe (PR #1 a #87), en la Landing Page (PR #1 a #12) y en el FrontEnd del Sprint 2 (PR #1 a #9); Conventional Commits en los mensajes. |
+| No se cumplió | Integración sin Pull Request en los Web Services (Sprints 3 y 4) y en el FrontEnd (Sprints 3 y 4), por lo que esos cambios no tuvieron revisión entre pares registrada. |
+| Controles compensatorios | Pruebas automáticas de aceptación, compilación y despliegue automáticos con GitHub Actions, y autoría registrada en cada commit. |
+| Acción correctiva aplicada | Las correcciones finales del FrontEnd y de la Landing Page volvieron a integrarse con ramas `fix/*` y Pull Requests, y su publicación en `main` se hizo mediante un Pull Request de release (FrontEnd PR #11, Landing Page PR #12). |
+
 La aplicación de este acuerdo ya se refleja en el cierre del proyecto: las correcciones derivadas de la validación con usuarios (sección 5.3.5) se trabajaron en ramas `fix/*` creadas desde `develop` y se integraron mediante Pull Request, el #11 en la Landing Page y el #10 en el FrontEnd, retomando el flujo de GitFlow en el repositorio del FrontEnd.
 
 ##### Conventional Commits
@@ -4753,6 +4764,8 @@ Se desplegó en Azure App Service.
 
 **URL:** https://kidtrack-mockapi-abh4gyegc5byhbb7.centralus-01.azurewebsites.net/api/v1
 
+> **Nota:** este despliegue corresponde a la Fake API del Sprint 2. En el Sprint 3 fue reemplazado por los Web Services en Java y Spring Boot (sección 5.2.3.7), por lo que esta URL ya no está activa.
+
 ![Configuración de la Fake API](assets/images/Chapter-5/Sprint2/deploy-fake-api-config.png)
 
 ![Fake API respondiendo](assets/images/Chapter-5/Sprint2/deploy-fake-api-live.png)
@@ -4766,6 +4779,8 @@ Se desplegó en Azure Static Web Apps.
 - Se integró develop a main  y se publicó la aplicación.
 
 **URL:** https://salmon-bush-078a34410.3.azurestaticapps.net
+
+> **Nota:** este despliegue corresponde a la primera versión del FrontEnd del Sprint 2. En el Sprint 3 la aplicación se migró a https://victorious-tree-02a19840f.6.azurestaticapps.net y el workflow anterior se eliminó (commit `30aedf3`), por lo que esta URL ya no está activa.
 
 ![Configuración del despliegue de la aplicación](assets/images/Chapter-5/Sprint2/deploy-webapp-config.png)
 
@@ -5463,6 +5478,19 @@ En el informe, el trabajo del Sprint 4 se integró a `develop` con los Pull Requ
 
 La validación con usuarios es una fase crítica dentro del ciclo de desarrollo ágil de **KidTrack**, la cual permite contrastar los artefactos de software implementados (Landing Page y WebApp) frente a las expectativas, necesidades y fricciones reales de nuestros stakeholders clave. Esta sección detalla el diseño metodológico de los instrumentos de recolección de datos qualitativos, el registro de las sesiones de prueba en entornos controlados y la síntesis de los hallazgos para orientar las iteraciones del producto de cara a la entrega final.
 
+##### Tipos de evidencia de validación
+
+Para evitar confundir evidencias de distinta naturaleza, la validación del producto se organiza en cuatro tipos complementarios. Solo las entrevistas corresponden a sesiones con usuarios reales; las demás son verificaciones realizadas por el equipo.
+
+| Tipo de evidencia | Quién la realiza | Versión evaluada | Qué demuestra | Sección |
+| :--- | :--- | :--- | :--- | :--- |
+| Entrevistas de validación | 3 conductores y 2 padres de familia (usuarios reales) | AV2 desplegada | Comprensión de la propuesta y facilidad de las tareas (escala 1-7) | 5.3.2 |
+| Evaluación heurística | Equipo StackForge | AV2 desplegada | Problemas de usabilidad, inclusión y arquitectura de información | 5.3.3 |
+| Pruebas automáticas de aceptación | Equipo StackForge, contra la API | Sprint 4 | Cumplimiento de las reglas de negocio de cada escenario | 5.2.4.3 |
+| Recorrido funcional por rol | Equipo StackForge | Sprint 4 desplegada | Que cada flujo nuevo se completa de principio a fin | 5.3.4 |
+
+Los participantes de las entrevistas representan a las User Personas definidas en la sección 2.3.1: los tres conductores corresponden al segmento **Drivers** (Arturo Núñez) y los dos padres de familia al segmento **Parents** (Fernando Nery). Las tareas L1 a L4 evaluaron la Landing Page y las tareas P1 a P5 y A1 a A3 la aplicación web.
+
 #### 5.3.1. Diseño de Entrevistas
 Con el objetivo de validar la usabilidad, arquitectura de información y propuesta de valor de la plataforma **KidTrack** (Web & App) en su fase de entrega AV2, se diseñó una guía de entrevistas cualitativas estructurada. El diseño del instrumento responde a la necesidad de evaluar el comportamiento de los usuarios en tiempo real ante las interfaces desplegadas, garantizando preguntas abiertas, sin sesgos ni lenguaje inducido.
 
@@ -5799,6 +5827,18 @@ La siguiente tabla conecta cada hallazgo de la validación con el cambio aplicad
 | **1** | Tipografía reducida en los títulos principales de la Landing Page. | Evaluación heurística 5.3.3 (severidad 2) | Se aumentó el texto descriptivo del hero de 1.1rem a 1.25rem con peso 500 y un gris más oscuro (#374151); los subtítulos de sección pasaron de 1.05rem a 1.15rem; los textos de la tarjeta del teléfono, de 0.7rem a 0.82rem; y el color secundario del sitio se oscureció de #6B7280 a #4B5563 para mejorar el contraste. | kidtrack-website, PR #11 (rama `fix/landing-title-typography`, commit `c692c5f`) | Antes / después (abajo) | Resuelto |
 | **2** | Restricción de selección continua de fechas sin explicación. | Evaluación heurística 5.3.3 (severidad 3) | En el calendario del Historial de Asistencia, los días sin registros se distinguen visualmente: fines de semana con fondo rayado y días futuros con borde punteado, y la leyenda explica cada estilo. Al pasar el cursor o seleccionar uno de esos días se indica el motivo ("Fin de semana: no hay servicio de movilidad", "Este día aún no ocurre" o "No hubo viajes registrados este día"). La flecha del mes siguiente explica que no hay registros futuros y se muestra un aviso de que solo se puede consultar hasta el mes actual. | kidtrack-webapp, PR #10 (rama `fix/date-selection-and-expired-session`, commit `d30d72a`) | Antes / después (abajo) | Resuelto |
 | **3** | Con la sesión vencida, la aplicación muestra el inicio con contadores en 0 y sin aviso, en lugar de pedir un nuevo inicio de sesión. | Prueba ERR-01 del Sprint 4 (sección 5.2.4.5) | El interceptor HTTP de IAM detecta la respuesta 401 de la API, limpia la sesión guardada y lleva al usuario a la pantalla de inicio de sesión con el aviso "Tu sesión expiró. Inicia sesión nuevamente para continuar."; tras ingresar, vuelve a la página en la que estaba. | kidtrack-webapp, PR #10 (rama `fix/date-selection-and-expired-session`, commit `8c909a7`) | Captura después (abajo) | Resuelto |
+
+##### Sugerencias de los usuarios y decisión del equipo
+
+Además de los problemas de usabilidad, los participantes propusieron mejoras durante las entrevistas. El equipo analizó cada una y priorizó las funcionalidades críticas de entrega y emergencia del Sprint 4, por lo que las demás quedan registradas con su decisión y justificación.
+
+| Sugerencia | Participante | Decisión | Justificación |
+| :--- | :--- | :--- | :--- |
+| Abrir el mapa directamente al iniciar sesión | Juan Diego León (conductor) | Pendiente para la siguiente iteración | Se priorizaron las funcionalidades críticas del Sprint 4 (personas autorizadas, entrega y emergencias). |
+| Alerta de tráfico en tiempo real con el color de las vías | Juan Diego León (conductor) | Pendiente; requiere un proveedor de datos de tráfico | El mapa usa OpenStreetMap con rutas de OpenRouteService, que no entrega información de tráfico en tiempo real. |
+| Acceso directo a la hora estimada de llegada | Renzo Arévalo (conductor) | Pendiente; depende de la ubicación real | El desplazamiento del vehículo es simulado; un cálculo confiable requiere la integración con GPS planteada en las Recomendaciones. |
+| Ampliar la información del conductor | Jesus Quiroz (padre de familia) | Atendida parcialmente | En una emergencia el padre ve al conductor y el vehículo a cargo (APP-05 y APP-06); ampliar el perfil del conductor queda para la siguiente iteración. |
+| Retirar elementos innecesarios de la pantalla | Jesus Quiroz (padre de familia) | Pendiente de detallar | La sugerencia no identificó elementos concretos; se revisará en la próxima ronda de validación. |
 
 **Hallazgo 1: Landing Page**
 
