@@ -4778,7 +4778,7 @@ Se desplegó en Azure Static Web Apps.
 - Se creó en Azure un Static Web App y se conectó con el repositorio kidtrack-webapp. 
 - Se integró develop a main  y se publicó la aplicación.
 
-**URL:** https://salmon-bush-078a34410.3.azurestaticapps.net
+**URL:** https://victorious-tree-02a19840f.6.azurestaticapps.net
 
 > **Nota:** este despliegue corresponde a la primera versión del FrontEnd del Sprint 2. En el Sprint 3 la aplicación se migró a https://victorious-tree-02a19840f.6.azurestaticapps.net y el workflow anterior se eliminó (commit `30aedf3`), por lo que esta URL ya no está activa.
 
